@@ -37,6 +37,7 @@
   "10.1016/j.stem.2026.10.012": "2026-11-07",
   "10.1016/j.stem.2026.10.013": "2026-11-07",
   "10.1016/j.stem.2026.10.019": "2026-11-19",
+  "10.1016/j.stem.2026.11.001": "2026-12-01",
   "10.1016/j.stem.2026.11.010": "2026-11-17",
   "10.1016/j.stemcr.2026.103110": "2026-10-27",
   "10.1016/j.stemcr.2026.103116": "2026-10-27",
@@ -641,6 +642,7 @@
   "10.1038/d41586-026-03511-3": "2026-11-03",
   "10.1038/d41586-026-03512-2": "2026-10-31",
   "10.1038/d41586-026-03513-1": "2026-11-25",
+  "10.1038/d41586-026-03514-0": "2026-12-01",
   "10.1038/d41586-026-03515-z": "2026-11-12",
   "10.1038/d41586-026-03516-y": "2026-11-13",
   "10.1038/d41586-026-03517-x": "2026-11-19",
@@ -759,6 +761,7 @@
   "10.1038/d41586-026-03723-7": "2026-11-24",
   "10.1038/d41586-026-03724-6": "2026-11-24",
   "10.1038/d41586-026-03725-5": "2026-11-24",
+  "10.1038/d41586-026-03726-4": "2026-12-01",
   "10.1038/d41586-026-03742-4": "2026-11-17",
   "10.1038/d41586-026-03743-3": "2026-11-17",
   "10.1038/d41586-026-03744-2": "2026-11-17",
@@ -824,6 +827,7 @@
   "10.1038/d41586-026-03837-y": "2026-11-25",
   "10.1038/d41586-026-03841-2": "2026-11-26",
   "10.1038/d41586-026-03847-w": "2026-11-25",
+  "10.1038/d41586-026-03848-9": "2026-12-01",
   "10.1038/d41586-026-03849-8": "2026-11-27",
   "10.1038/d41586-026-03853-y": "2026-11-26",
   "10.1038/d41586-026-03854-x": "2026-11-26",
@@ -831,15 +835,25 @@
   "10.1038/d41586-026-03874-7": "2026-11-27",
   "10.1038/d41586-026-03875-6": "2026-11-27",
   "10.1038/d41586-026-03879-2": "2026-11-28",
+  "10.1038/d41586-026-03880-9": "2026-12-01",
   "10.1038/d41586-026-03882-7": "2026-11-30",
   "10.1038/d41586-026-03883-6": "2026-11-30",
   "10.1038/d41586-026-03884-5": "2026-11-30",
   "10.1038/d41586-026-03885-4": "2026-11-27",
   "10.1038/d41586-026-03886-3": "2026-11-30",
+  "10.1038/d41586-026-03887-2": "2026-12-01",
   "10.1038/d41586-026-03889-0": "2026-11-30",
+  "10.1038/d41586-026-03891-6": "2026-12-01",
   "10.1038/d41586-026-03894-3": "2026-11-27",
+  "10.1038/d41586-026-03898-z": "2026-12-01",
   "10.1038/d41586-026-03900-8": "2026-11-28",
   "10.1038/d41586-026-03904-4": "2026-11-30",
+  "10.1038/d41586-026-03908-0": "2026-12-01",
+  "10.1038/d41586-026-03909-z": "2026-12-01",
+  "10.1038/d41586-026-03910-6": "2026-12-01",
+  "10.1038/d41586-026-03911-5": "2026-12-01",
+  "10.1038/d41586-026-03913-3": "2026-12-01",
+  "10.1038/d41586-026-03919-x": "2026-12-01",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -863,6 +877,8 @@
   "10.1038/s41563-026-02798-x": "2026-11-25",
   "10.1038/s41563-026-02801-5": "2026-11-20",
   "10.1038/s41563-026-02802-4": "2026-11-11",
+  "10.1038/s41563-026-02803-3": "2026-12-01",
+  "10.1038/s41563-026-02804-2": "2026-12-01",
   "10.1038/s41563-026-02808-y": "2026-11-20",
   "10.1038/s41563-026-02827-9": "2026-11-25",
   "10.1038/s41586-026-10955-0": "2026-10-27",
@@ -887,6 +903,7 @@
   "10.1038/s41586-026-11290-0": "2026-10-27",
   "10.1038/s41586-026-11302-z": "2026-10-27",
   "10.1038/s41586-026-11303-y": "2026-10-27",
+  "10.1038/s41586-026-11319-4": "2026-12-01",
   "10.1038/s41586-026-11337-2": "2026-10-31",
   "10.1038/s41586-026-11350-5": "2026-11-03",
   "10.1038/s41586-026-11375-w": "2026-11-10",
@@ -3902,12 +3919,12 @@
    "licence_checked": "2026-11-30",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01346-2?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43112838",
    "preview": null,
    "preview_tried": true,
    "published": "2026-11-30",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we systematically scanned bacterial defense islands to identify antiphage Thoeris systems.",
+   "summary_source": "abstract",
    "title": "Systematic discovery of TIR-based immune signaling systems in bacteria"
   },
   "10.1016/j.cell.2026.11.002": {
@@ -3952,6 +3969,27 @@
    "summary_source": "abstract",
    "title": "Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization"
   },
+  "10.1016/j.cell.2026.11.004": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.004",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Cell",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01386-3?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "A BRINP3-derived peptide suppresses food ingestion without taste aversion"
+  },
   "10.1016/j.cell.2026.11.007": {
    "abstract": null,
    "article_type": "Article",
@@ -3965,12 +4003,12 @@
    "licence_checked": "2026-11-30",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01389-9?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43112839",
    "preview": null,
    "preview_tried": true,
    "published": "2026-11-30",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we identified a prevalent gut bacterium, proposed as Fastidiosymbionella stercobilinogena, that produces stercobilinogen and characterized I-urobilinogen reductase (I-uroR), an enzyme mediating its production.",
+   "summary_source": "abstract",
    "title": "An engineered probiotic synthesizes stercobilinogen for MASH therapy"
   },
   "10.1016/j.cell.2026.11.008": {
@@ -3986,13 +4024,34 @@
    "licence_checked": "2026-11-30",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01390-5?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43112837",
    "preview": null,
    "preview_tried": true,
    "published": "2026-11-30",
+   "summary": "We developed a functional framework integrating compatible reactions to assess enzyme activities across 262 endobiotic transformations, validating robustness through reproducibility and perturbation experiments.",
+   "summary_source": "abstract",
+   "title": "Gut microbial enzyme activity reveals MASH-protective metabolites"
+  },
+  "10.1016/j.cell.2026.11.022": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.022",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Cell",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01404-2?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-01",
    "summary": null,
    "summary_source": null,
-   "title": "Gut microbial enzyme activity reveals MASH-protective metabolites"
+   "title": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint"
   },
   "10.1016/j.stem.2026.09.005": {
    "abstract": null,
@@ -5550,7 +5609,7 @@
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-10-30",
    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01949-5/fulltext?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13821753",
    "pmid": "42956771",
    "preview": null,
    "preview_tried": true,
@@ -6464,6 +6523,27 @@
    "summary": "Here we present a framework for tailoring the relaxation dynamics of diffusive memristors via intrinsic and extrinsic tuning.",
    "summary_source": "abstract",
    "title": "Tunable diffusive memristor arrays for neuromorphic temporal computing"
+  },
+  "10.1038/s41563-026-02817-x": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02817-x",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41563-026-02817-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02817-x/MediaObjects/41563_2026_2817_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry"
   },
   "10.1038/s41586-025-09064-1": {
    "abstract": null,
@@ -14491,6 +14571,27 @@
    "summary_source": "abstract",
    "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells"
   },
+  "10.1038/s41586-026-11486-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11486-4",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41586-026-11486-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Hole- and electron-doped infinite-layer cuprate superconductors"
+  },
   "10.1038/s41587-026-03284-0": {
    "abstract": null,
    "article_type": "Article",
@@ -15426,6 +15527,27 @@
    "summary_source": "abstract",
    "title": "Multi-immersion oblique plane microscope (miOPM): a reconfigurable platform for high-resolution light-sheet fluorescence microscopy"
   },
+  "10.1038/s41592-026-03246-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03246-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03246-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03246-z/MediaObjects/41592_2026_3246_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Extracting biological structure and heterogeneity from the nano to the macro scale"
+  },
   "10.1038/s41592-026-03247-y": {
    "abstract": null,
    "article_type": "Article",
@@ -15477,6 +15599,53 @@
    "summary": "Here we present MassNet, inspired by large-scale data corpora of text and images; MassNet is an artificial intelligence (AI)-ready data corpus for mass spectrometry (MS)-based proteomics.",
    "summary_source": "abstract",
    "title": "MassNet: billion-scale AI-ready mass spectral corpus empowering scalable deep learning in proteomics"
+  },
+  "10.1038/s41592-026-03248-x": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03248-x",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03248-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03248-x/MediaObjects/41592_2026_3248_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF"
   },
   "10.1038/s41592-026-03249-w": {
    "abstract": null,
@@ -16504,12 +16673,12 @@
    "licence_checked": "2026-11-30",
    "link": "https://www.nature.com/articles/s41592-026-03306-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43113734",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03306-4/MediaObjects/41592_2026_3306_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-11-30",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we sought to expand and diversify the enzymatic toolkit available for RNA labeling applications.",
+   "summary_source": "abstract",
    "title": "An expanded enzymatic toolkit for recording RNA interaction and localization history"
   },
   "10.1038/s41592-026-03308-2": {
@@ -16585,6 +16754,58 @@
    "summary_source": "abstract",
    "title": "Space-map: 3D single-cell atlas reconstruction from serial sections"
   },
+  "10.1038/s41592-026-03311-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03311-7",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03311-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03311-7/MediaObjects/41592_2026_3311_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting"
+  },
   "10.1038/s41592-026-03314-4": {
    "abstract": null,
    "article_type": "Article",
@@ -16631,6 +16852,53 @@
    "summary": "We demonstrate imaging of the circle of Willis up to 7 cm deep in nonhuman primates, with quantification of large and small vessels, over 2.5 × 3.5 × 4 cm3 volumes, at 279-Hz volumetric rate for microbubble tracking and 151-µm spatial resolution after 3-min acquisition.",
    "summary_source": "abstract",
    "title": "4D ultrasound cerebral angiography reveals the hemodynamics of the circle of Willis in primates"
+  },
+  "10.1038/s41592-026-03318-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03318-0",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03318-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03318-0/MediaObjects/41592_2026_3318_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cells as single-molecule protein proximity networks"
   },
   "10.1038/s41592-026-03319-z": {
    "abstract": null,
@@ -16704,6 +16972,79 @@
    "summary": "Here we introduce MACH2, which enumerates all optimal migration histories and summarizes them to identify high-confidence migrations.",
    "summary_source": "abstract",
    "title": "Characterizing the solution space of migration histories of metastatic cancers with MACH2"
+  },
+  "10.1038/s41592-026-03328-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03328-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03328-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03328-y/MediaObjects/41592_2026_3328_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Key determinants of T cell epitope recognition revealed by TCR specificity profiles"
+  },
+  "10.1038/s41592-026-03332-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03332-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-01",
+   "link": "https://www.nature.com/articles/s41592-026-03332-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03332-2/MediaObjects/41592_2026_3332_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": null,
+   "summary_source": null,
+   "title": "Tissue reconstruction with generative AI"
   },
   "10.1038/s41592-026-03345-x": {
    "abstract": null,
@@ -17459,12 +17800,12 @@
    "licence_checked": "2026-11-26",
    "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669?af=R&rss=currentIssue",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43111415",
    "preview": null,
    "preview_tried": true,
    "published": "2026-11-25",
-   "summary": null,
-   "summary_source": null,
+   "summary": "In this trial, giredestrant resulted in significantly better invasive disease-free survival outcomes than standard endocrine therapy.",
+   "summary_source": "abstract",
    "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer"
   },
   "10.1056/nejmoa2608682": {
@@ -22972,15 +23313,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag828",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the Meta2Data pipeline.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817541.1/btag828f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-12",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-12",
    "link": "https://doi.org/10.1093/bioinformatics/btag828",
-   "pmcid": null,
+   "pmcid": "PMC13817541",
    "pmid": "43016307",
    "preview": null,
    "preview_tried": true,
@@ -23030,15 +23377,51 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag830",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Illustrations of GRN inference and related approaches.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f1.webp"
+    },
+    {
+     "caption": "The overall framework of scGPL.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f2.webp"
+    },
+    {
+     "caption": "Raincloud plots illustrating the distribution of AUROC scores on TFs + 500.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f3.webp"
+    },
+    {
+     "caption": "AUPRC performance of five GRN inference methods under four networks.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f4.webp"
+    },
+    {
+     "caption": "AUPRC plotted against perturbation intensity for Edge Noise (solid line) and Gene Knockout (dashed line).",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f5.webp"
+    },
+    {
+     "caption": "t-SNE visualization of transcription factor-target gene interactions.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f6.webp"
+    },
+    {
+     "caption": "Visualization of the predicted regulatory network on the hESC dataset under the Specific network on TFs + 500.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817549.1/btag830f7.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-24",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-24",
    "link": "https://doi.org/10.1093/bioinformatics/btag830",
-   "pmcid": null,
+   "pmcid": "PMC13817549",
    "pmid": "43076031",
    "preview": null,
    "preview_tried": true,
@@ -23059,7 +23442,7 @@
    "licence": null,
    "licence_checked": "2026-11-21",
    "link": "https://doi.org/10.1093/bioinformatics/btag832",
-   "pmcid": null,
+   "pmcid": "PMC13817550",
    "pmid": "43062139",
    "preview": null,
    "preview_tried": true,
@@ -23072,15 +23455,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag834",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Computational representation of biochemical reactions.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817119.1/btag834f1.webp"
+    },
+    {
+     "caption": "General pipeline of EC number prediction methodologies.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817119.1/btag834f2.webp"
+    },
+    {
+     "caption": "Summary of EC number predictions for KEGG reactions.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817119.1/btag834f3.webp"
+    },
+    {
+     "caption": "EC number prediction performance across different splitting strategies using the Rhea database.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817119.1/btag834f4.webp"
+    },
+    {
+     "caption": "Performance of EC number prediction algorithms in drug metabolism.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817119.1/btag834f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-13",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-13",
    "link": "https://doi.org/10.1093/bioinformatics/btag834",
-   "pmcid": null,
+   "pmcid": "PMC13817119",
    "pmid": "43023412",
    "preview": null,
    "preview_tried": true,
@@ -23093,15 +23502,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag835",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the SigComp workflow.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817126.1/btag835f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-13",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-13",
    "link": "https://doi.org/10.1093/bioinformatics/btag835",
-   "pmcid": null,
+   "pmcid": "PMC13817126",
    "pmid": "43023420",
    "preview": null,
    "preview_tried": true,
@@ -23156,15 +23571,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag838",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of ReMoD-Mol.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817540.1/btag838f1.webp"
+    },
+    {
+     "caption": "Ablation results on four representative datasets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817540.1/btag838f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-16",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-16",
    "link": "https://doi.org/10.1093/bioinformatics/btag838",
-   "pmcid": null,
+   "pmcid": "PMC13817540",
    "pmid": "43037076",
    "preview": null,
    "preview_tried": true,
@@ -23177,15 +23603,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag839",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "The overall architecture of BioLM-Score.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817543.1/btag839f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-15",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-15",
    "link": "https://doi.org/10.1093/bioinformatics/btag839",
-   "pmcid": null,
+   "pmcid": "PMC13817543",
    "pmid": "43033253",
    "preview": null,
    "preview_tried": true,
@@ -23261,15 +23693,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag844",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "pyGENIE workflow overview.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817115.1/btag844f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-21",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-21",
    "link": "https://doi.org/10.1093/bioinformatics/btag844",
-   "pmcid": null,
+   "pmcid": "PMC13817115",
    "pmid": "43062152",
    "preview": null,
    "preview_tried": true,
@@ -23282,15 +23720,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag845",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of HLA-derived features computed by hlafactor, illustrated using 17 960 samples from the MalariaGEN cohort.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13819714.1/btag845f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-01",
    "first_seen": "2026-11-20",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-20",
    "link": "https://doi.org/10.1093/bioinformatics/btag845",
-   "pmcid": null,
+   "pmcid": "PMC13819714",
    "pmid": "43059007",
    "preview": null,
    "preview_tried": true,
@@ -23761,6 +24205,27 @@
    "summary_source": "abstract",
    "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis"
   },
+  "10.1093/bioinformatics/btag870": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag870",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://doi.org/10.1093/bioinformatics/btag870",
+   "pmcid": null,
+   "pmid": "43116566",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-01",
+   "summary": "Applied to real dental plaque metatranscriptomic datasets, MetaTracer resolves species-specific transcriptional activity and detects reproducible differences in microbial gene expression between children with early childhood caries and healthy controls.",
+   "summary_source": "abstract",
+   "title": "MetaTracer: An alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads"
+  },
   "10.1093/bioinformatics/btag871": {
    "abstract": null,
    "article_type": "journal-article",
@@ -24118,6 +24583,27 @@
    "summary_source": "abstract",
    "title": "Unleashing Pathology Foundation Models via Hierarchical Graph Reasoning for Nuclei Analysis"
   },
+  "10.1093/bioinformatics/btag894": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag894",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://doi.org/10.1093/bioinformatics/btag894",
+   "pmcid": null,
+   "pmid": "43113378",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-30",
+   "summary": "We propose a framework that leverages latent representations together with advanced generative modeling to address these challenges.",
+   "summary_source": "abstract",
+   "title": "Reframing Batch Effect Correction as a Continuous Transformation Learning Problem"
+  },
   "10.1093/bioinformatics/btag895": {
    "abstract": null,
    "article_type": "journal-article",
@@ -24159,6 +24645,27 @@
    "summary": "MIMOSA is a genomic surveillance application that integrates allele-based genomic clustering with geospatial visualisation and configurable alerting to support the identification and investigation of transmission clusters in clinical microbiology.",
    "summary_source": "abstract",
    "title": "MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology"
+  },
+  "10.1093/bioinformatics/btag898": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag898",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-01",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-01",
+   "link": "https://doi.org/10.1093/bioinformatics/btag898",
+   "pmcid": null,
+   "pmid": "43113354",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-30",
+   "summary": "We developed GENETH'OFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived protocols.",
+   "summary_source": "abstract",
+   "title": "GENETH’OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets"
   },
   "10.1093/bioinformatics/btag899": {
    "abstract": null,
