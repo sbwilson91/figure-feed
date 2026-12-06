@@ -1171,6 +1171,7 @@
   "10.1056/nejmicm2608816": "2026-11-19",
   "10.1056/nejmicm2609236": "2026-11-22",
   "10.1056/nejmicm2609683": "2026-10-27",
+  "10.1056/nejmicm2609707": "2026-12-06",
   "10.1056/nejmicm2609770": "2026-10-29",
   "10.1056/nejmicm2609779": "2026-11-26",
   "10.1056/nejmicm2610150": "2026-12-04",
@@ -1203,6 +1204,7 @@
   "10.1056/nejmp2609407": "2026-10-27",
   "10.1056/nejmp2609409": "2026-10-27",
   "10.1056/nejmp2609972": "2026-10-27",
+  "10.1056/nejmp2610481": "2026-12-06",
   "10.1056/nejmp2610547": "2026-10-27",
   "10.1056/nejmp2610734": "2026-11-01",
   "10.1056/nejmp2611049": "2026-11-22",
@@ -1213,7 +1215,9 @@
   "10.1056/nejmp2611801": "2026-10-27",
   "10.1056/nejmp2612255": "2026-11-29",
   "10.1056/nejmp2612470": "2026-10-27",
+  "10.1056/nejmp2612545": "2026-12-06",
   "10.1056/nejmp2612982": "2026-11-29",
+  "10.1056/nejmp2613252": "2026-12-06",
   "10.1056/nejmpv2518710": "2026-11-26",
   "10.1056/nejmpv2605959": "2026-11-26",
   "10.1056/nejmra2414530": "2026-10-27",
@@ -18217,15 +18221,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41592-026-03319-z",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Homology-free labeling of genome edits with phage T7 promoter.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Joint single-cell capture of genome edits and transcriptomes by Superb-seq.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Superb-seq quantifies off-target editing in single cells.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Superb-seq detects differential gene expression associated with on-target and off-target edits.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Superb-seq generates high-quality transcriptomes and improves estimates of downstream expression effects.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Cas9 edit detection benchmark and cell type-specific edit effects with Superb-seq.",
+     "label": "Fig. 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig6_HTML.webp"
+    },
+    {
+     "caption": "Superb-seq T7 promoter insertion disrupts target gene expression.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Development of in situ transcription of genome edits.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838624.1/41592_2026_3319_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-06",
    "first_seen": "2026-11-16",
    "journal": "Nature Methods",
    "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
    "licence_checked": "2026-11-16",
    "link": "https://www.nature.com/articles/s41592-026-03319-z",
-   "pmcid": null,
+   "pmcid": "PMC13838624",
    "pmid": "43040035",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03319-z/MediaObjects/41592_2026_3319_Fig1_HTML.png",
    "preview_tried": true,
@@ -24847,15 +24892,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag833",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Compartment-resolved kinetic model and constrained inference workflow.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13839491.1/btag833f1.webp"
+    },
+    {
+     "caption": "Null calibration of the constrained nested-model test is governed by the transcriptional regime and the sampling interval.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13839491.1/btag833f2.webp"
+    },
+    {
+     "caption": "Experimental misspecification is absorbed by the postexport conversion term.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13839491.1/btag833f3.webp"
+    },
+    {
+     "caption": "Candidate prioritization under transcriptional shutoff.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13839491.1/btag833f4.webp"
+    },
+    {
+     "caption": "Representative postexport kinetic pattern in the pharmacological-shutoff mESC dataset.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13839491.1/btag833f5.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-04",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-04",
    "link": "https://doi.org/10.1093/bioinformatics/btag833",
-   "pmcid": null,
+   "pmcid": "PMC13839491",
    "pmid": "43133591",
    "preview": null,
    "preview_tried": true,
@@ -25383,15 +25454,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag853",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of BioBatchNet and CPC optimization.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13835528.1/btag853f1.webp"
+    },
+    {
+     "caption": "Comparison of methods for the IMMUcan Cancer dataset.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13835528.1/btag853f2.webp"
+    },
+    {
+     "caption": "Controllable batch effect correction on the IMMUcan Cancer dataset.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13835528.1/btag853f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-06",
    "first_seen": "2026-11-23",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-23",
    "link": "https://doi.org/10.1093/bioinformatics/btag853",
-   "pmcid": null,
+   "pmcid": "PMC13835528",
    "pmid": "43070671",
    "preview": null,
    "preview_tried": true,
@@ -25488,15 +25575,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag858",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Benchmark results on the RNA (Zhang et al.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13840286.1/btag858f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-06",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag858",
-   "pmcid": null,
+   "pmcid": "PMC13840286",
    "pmid": "43081946",
    "preview": null,
    "preview_tried": true,
@@ -25578,15 +25671,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag862",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "(A) The comparison of actifpTM and reactifpTM on the DockGround derived dataset.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13840289.1/btag862f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-06",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag862",
-   "pmcid": null,
+   "pmcid": "PMC13840289",
    "pmid": "43081922",
    "preview": null,
    "preview_tried": true,
@@ -25725,15 +25824,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag870",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Species-resolved metatranscriptomic profiling recapitulates known caries-associated organisms and functions while revealing functional heterogeneity obscured by genus-level aggregation.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13840285.1/btag870f1.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-01",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-01",
    "link": "https://doi.org/10.1093/bioinformatics/btag870",
-   "pmcid": null,
+   "pmcid": "PMC13840285",
    "pmid": "43116566",
    "preview": null,
    "preview_tried": true,
