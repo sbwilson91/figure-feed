@@ -69,6 +69,31 @@ jobs:
         with:
           path: site
 
+  # Reports sent from the app's "Report an issue" form (a Google Form whose response
+  # sheet is published as CSV) become issues labelled from-app. A job of its own, so the
+  # token that can write issues never meets the one that pushes to main.
+  inbox:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: feed
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: File app issues
+        env:
+          ISSUE_FORM_CSV: ${{ secrets.ISSUE_FORM_CSV }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m feed.inbox
+
   deploy:
     needs: build
     runs-on: ubuntu-latest

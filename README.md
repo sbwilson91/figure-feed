@@ -21,7 +21,7 @@ Conceptualisation and fine tuning performed by me (Sean Wilson), majority of cod
 - Previous 6 weeks stored in Earlier tab
 - Search for topics of interest (eg. "kidney", "CRISPR screen")
 - Menu → Journals: when each journal last had a paper added, longest gap first
-- Menu → Report an issue: type a title and description; it opens GitHub's new-issue page filled in (plus the app's tab, look, feed date and browser), and you tap Create there. Needs a GitHub sign-in; the site holds no token. An unsent draft is kept on the phone.
+- Menu → Report an issue: type a title and description and tap Send; no sign-in needed. It goes to a Google Form, and the next scheduled run files it as a GitHub issue labelled `from-app` (see [App issues](#app-issues)). "Or open on GitHub" files it at once for anyone signed in there. An unsent draft is kept on the phone.
 
 ## Install on your phone
 
@@ -103,3 +103,16 @@ with `pip install --require-hashes`. After changing `requirements.in`, regenerat
 
 (`pip install pip-tools` provides `pip-compile`). Dependabot opens pull requests for new
 versions of these packages and of the workflow's actions.
+
+## App issues
+
+The app's Report an issue form posts to a Google Form (its address and field ids are at
+the top of the report code in `site/app.js`). The form's response sheet is published as
+CSV (Sheets → File → Share → Publish to web → CSV), and that link is the repository
+secret `ISSUE_FORM_CSV`. Each scheduled run of **Update feed** reads it
+(`python -m feed.inbox`) and files every new response as an issue labelled `from-app`:
+at most 10 a run, oldest first, with any @names broken up so strangers can't notify
+people. Each issue carries a hidden key made from its text, so nothing is filed twice.
+To see what a run would file without filing it:
+`ISSUE_FORM_CSV=<link> python -m feed.inbox --dry-run`. Responses become public issues, so
+the form should ask for nothing personal.

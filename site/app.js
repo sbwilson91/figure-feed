@@ -441,33 +441,38 @@
     showMenu(false); render(); window.scrollTo(0, 0);
   });
 
-  // Report an issue: the text goes to GitHub's new-issue page, where the reader submits it
-  // signed in to their own account; the site holds no token. The draft stays on the phone
-  // until it is handed over, so closing the form loses nothing.
+  // Report an issue. Send posts the text to a Google Form, so no one needs an account;
+  // a scheduled run of the feed workflow files new responses as GitHub issues
+  // (feed/inbox.py). "Open on GitHub" is the instant route for anyone signed in there.
+  // The draft stays on the phone until it is sent, so closing the form loses nothing.
+  const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSe13ck4V5mSSzRA2rXX3-O_gnjr1pEKowbAg__3c_sxQFwgDQ/formResponse";
+  const FORM_TITLE = "entry.1016367196", FORM_BODY = "entry.1563965534";
   const ISSUES = "https://github.com/sbwilson91/figure-feed/issues/new";
-  const report = $("#report"), rTitle = $("#rTitle"), rBody = $("#rBody"), rSend = $("#rSend");
+  const report = $("#report"), rTitle = $("#rTitle"), rBody = $("#rBody");
+  const rSend = $("#rSend"), rGitHub = $("#rGitHub");
   const draft = store.get("issueDraft", {});
   rTitle.value = str(draft.title) || ""; rBody.value = str(draft.body) || "";
-  // The button is a real link to the prefilled page, kept up to date as the reader types:
-  // installed apps on some phones ignore window.open, but always follow a tapped link.
-  const issueUrl = () => {
-    const about = [
-      "Tab: " + tab, "Look: " + look,
-      "Feed built: " + (feed ? feed.generated : "not loaded"),
-      "Installed app: " + (matchMedia("(display-mode: standalone)").matches ? "yes" : "no"),
-      "Browser: " + navigator.userAgent,
-    ].join("\n");
-    // GitHub refuses very long addresses, so a long report is cut short.
-    const body = rBody.value.trim().slice(0, 5000) +
-      "\n\n---\n<sub>Sent from Figure Feed</sub>\n\n```\n" + about + "\n```";
-    return ISSUES + "?title=" + encodeURIComponent(rTitle.value.trim()) + "&body=" + encodeURIComponent(body);
-  };
+  let sending = false;
+  // The description, then what the app was doing, which helps when the issue is a bug.
+  // Long reports are cut short: GitHub refuses very long addresses.
+  const issueBody = () => rBody.value.trim().slice(0, 5000) + "\n\n```\n" + [
+    "Tab: " + tab, "Look: " + look,
+    "Feed built: " + (feed ? feed.generated : "not loaded"),
+    "Installed app: " + (matchMedia("(display-mode: standalone)").matches ? "yes" : "no"),
+    "Browser: " + navigator.userAgent,
+  ].join("\n") + "\n```";
   const syncReport = () => {
     const ready = !!rTitle.value.trim();
-    rSend.setAttribute("aria-disabled", String(!ready));
-    if (ready) rSend.href = issueUrl(); else rSend.removeAttribute("href");
+    rSend.disabled = !ready || sending;
+    rGitHub.setAttribute("aria-disabled", String(!ready));
+    // A real link, kept up to date as the reader types: installed apps on some phones
+    // ignore window.open, but always follow a tapped link.
+    if (ready) rGitHub.href = ISSUES + "?title=" + encodeURIComponent(rTitle.value.trim()) +
+      "&body=" + encodeURIComponent(issueBody() + "\n<sub>Sent from Figure Feed</sub>");
+    else rGitHub.removeAttribute("href");
     store.set("issueDraft", { title: rTitle.value, body: rBody.value });
   };
+  const doneReport = (msg) => { rTitle.value = ""; rBody.value = ""; syncReport(); report.close(); toast(msg); };
   rTitle.addEventListener("input", syncReport); rBody.addEventListener("input", syncReport);
   rTitle.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); rBody.focus(); } });
   $("#reportBtn").addEventListener("click", () => {
@@ -475,11 +480,20 @@
   });
   $("#rCancel").addEventListener("click", () => report.close());
   report.addEventListener("click", (e) => { if (e.target === report) report.close(); });   // tap outside
-  rSend.addEventListener("click", (e) => {
+  rGitHub.addEventListener("click", (e) => {
     if (!rTitle.value.trim()) { e.preventDefault(); rTitle.focus(); return; }
-    rSend.href = issueUrl();
-    // Clear once the link has been followed, not before.
-    setTimeout(() => { rTitle.value = ""; rBody.value = ""; syncReport(); report.close(); toast("Opened on GitHub"); }, 0);
+    setTimeout(() => doneReport("Opened on GitHub"), 0);   // clear once the link is followed
+  });
+  rSend.addEventListener("click", () => {
+    if (!rTitle.value.trim() || sending) return;
+    sending = true; rSend.textContent = "Sending…"; syncReport();
+    const data = new URLSearchParams({ [FORM_TITLE]: rTitle.value.trim(), [FORM_BODY]: issueBody() });
+    // Google sends no CORS headers, so the reply can't be read: a request that reaches
+    // Google counts as sent, and only a failed connection is reported.
+    fetch(FORM, { method: "POST", mode: "no-cors", body: data })
+      .then(() => doneReport("Sent, thank you"))
+      .catch(() => toast("Couldn't send: check your connection. Your text is kept."))
+      .finally(() => { sending = false; rSend.textContent = "Send"; syncReport(); });
   });
 
   let qTimer = null;
