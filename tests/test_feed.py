@@ -87,6 +87,10 @@ class Sources(unittest.TestCase):
         page = '<meta name="citation_article_type" content="News &amp; Views">'
         self.assertEqual(sources.kind_from_page(page, cfg), ("News & Views", sources.COMMENTARY))
         self.assertEqual(sources.kind_from_page("", cfg), (None, None))     # silence decides nothing
+        news = '<meta name="dc.type" content="News"><meta name="prism.section" content="News">'
+        self.assertEqual(sources.kind_from_page(news, cfg), ("News", sources.OTHER))
+        paper = '<meta name="dc.type" content="OriginalPaper">'
+        self.assertEqual(sources.kind_from_page(paper, cfg), (None, None))  # untyped paper: PubMed
 
     def test_page_rule_magazine_doi(self):
         cfg = {"name": "Nature", "type_from": "page", "not_research_doi": ["/d41586-"]}

@@ -36,6 +36,8 @@ _TAG = re.compile(r"<[^>]+>")
 _SECTION_PREFIX = re.compile(r"^\[[^\]]{1,40}\]\s*")     # the Lancet's "[Comment] "
 _DOI = re.compile(r"(10\.\d{4,9}/[^\s?#&\"<>]+)")
 _PAGE_TYPE = re.compile(r'<meta\s+name="citation_article_type"\s+content="([^"]*)"', re.I)
+_DC_TYPE = re.compile(r'<meta\s+name="dc\.type"\s+content="([^"]*)"', re.I)
+_PAPER_DC_TYPE = "originalpaper"     # Springer Nature's dc.type for research
 
 
 @dataclass
@@ -153,9 +155,19 @@ def page_type(page_html: str) -> Optional[str]:
 
 def kind_from_page(page_html: str, journal_cfg: dict) -> tuple[Optional[str], Optional[str]]:
     """(label, kind) for a `type_from: page` journal, from its article page; (None, None)
-    when the page states no type, which says nothing about the article."""
+    when the page states no type, which says nothing about the article.
+
+    Springer Nature's magazine pages (News, Career Column) carry no citation_article_type
+    but say what they are in dc.type; research pages carry both, dc.type `OriginalPaper`.
+    Such a page is `other`, rather than a question for PubMed every run."""
     label = page_type(page_html)
-    return (label, classify(label, journal_cfg)) if label else (None, None)
+    if label:
+        return label, classify(label, journal_cfg)
+    m = _DC_TYPE.search(page_html or "")
+    dc = html.unescape(m.group(1)).strip() if m else ""
+    if dc and dc.lower() != _PAPER_DC_TYPE:
+        return dc, OTHER
+    return None, None
 
 
 def _page_rule_kind(doi: str, journal_cfg: dict) -> Optional[str]:
