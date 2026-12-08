@@ -38,6 +38,7 @@ ACTIVE_DAYS = 42        # keep looking for abstracts and figures this long
 KEEP_WEEKS = 26         # drop papers first seen longer ago than this
 FEED_WEEKS = 6          # weeks in feed.json; older weeks go to weeks/<monday>.json
 OTHER_MEMORY_DAYS = 60  # remember non-research DOIs this long, so pages are read once
+QUIET_DAYS = 14        # warn when a journal has added nothing for this long
 
 log = logging.getLogger("feed")
 _TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
@@ -127,14 +128,20 @@ def ask_pubmed(fetch, items: list[sources.Item], state: dict) -> int:
 
 
 def _take(it: sources.Item, pages: dict[str, str], state: dict, today: date,
-          first_seen: date) -> bool:
-    """Add one listed item if it is a new research paper. Non-research DOIs are
-    remembered, so a Nature page is read once; undecided items are left for next run."""
-    if _held(it.doi, state) or it.kind == sources.PUBMED:
+          first_seen: date, remember: bool = True) -> bool:
+    """Add one listed item if it is a new research paper; undecided items are left for
+    next run. With `remember`, non-research DOIs are kept so a Nature page is read once.
+    Without it (journals whose feed labels decide, at no cost) the verdict is made again
+    each run, so a label added to `journals.yaml` lets in papers it once left out."""
+    if it.doi in state["papers"] or it.kind == sources.PUBMED:
+        return False
+    if remember and it.doi in state["not_research"]:
         return False
     if it.kind != sources.RESEARCH:
-        state["not_research"][it.doi] = today.isoformat()
+        if remember:
+            state["not_research"][it.doi] = today.isoformat()
         return False
+    state["not_research"].pop(it.doi, None)
     state["papers"][it.doi] = _new_paper(it, first_seen, pages.get(it.doi))
     return True
 
@@ -146,7 +153,8 @@ def poll(fetch, config: dict, state: dict, today: date) -> int:
         items = sources.items_for(fetch, jcfg, config, today)
         pages = read_pages(fetch, items, jcfg, state)
         unknown = ask_pubmed(fetch, items, state)
-        n = sum(_take(it, pages, state, today, today) for it in items)
+        remember = jcfg["type_from"] == "page"
+        n = sum(_take(it, pages, state, today, today, remember) for it in items)
         added += n
         log.info("%-32s %3d items, %3d added%s", jcfg["name"], len(items), n,
                  f", {unknown} undecided" if unknown else "")
@@ -346,6 +354,17 @@ def last_added(state: dict) -> dict[str, str]:
     return latest
 
 
+def warn_quiet(config: dict, state: dict, today: date) -> list[str]:
+    """A GitHub warning for each journal that has added nothing in QUIET_DAYS: its feed
+    may have moved or be refusing the runner. Returns the names warned about."""
+    latest = last_added(state)
+    cut = (today - timedelta(days=QUIET_DAYS)).isoformat()
+    quiet = [j["name"] for j in config["journals"] if latest.get(j["name"], "") < cut]
+    for name in quiet:
+        log.warning("::warning::%s: no paper added since %s", name, latest.get(name) or "ever")
+    return quiet
+
+
 def write_site(config: dict, state: dict, today: date) -> dict:
     rows = sorted((public(p) for p in state["papers"].values()), key=_order, reverse=True)
     weeks = sorted({r["week"] for r in rows}, reverse=True)
@@ -389,6 +408,7 @@ def main(argv=None) -> int:
     n_before = len(state["papers"])
 
     poll(fetch, config, state, today)
+    warn_quiet(config, state, today)
     filed = backfill(fetch, config, state, today, args.backfill) if args.backfill else set()
     added = len(state["papers"]) - n_before
     papers = active(state, today)

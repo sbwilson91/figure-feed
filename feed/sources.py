@@ -15,6 +15,7 @@ nothing: it may be a block page rather than the article, so PubMed is asked inst
 
 import html
 import json
+import logging
 import re
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -27,6 +28,8 @@ from . import net
 
 RESEARCH, COMMENTARY, OTHER = "research", "commentary", "other"
 PUBMED = "pubmed"     # a backfilled item whose type PubMed decides
+
+log = logging.getLogger("feed")
 
 _DC = "http://purl.org/dc/elements/1.1/"
 _TAG = re.compile(r"<[^>]+>")
@@ -218,6 +221,7 @@ def crossref_items(fetch, journal_cfg: dict, config: dict, today: date,
     for _ in range(20):                                   # 4,000 works: far beyond a month
         body = net.text(fetch, f"{base}&cursor={quote(cursor)}")
         if not body:
+            log.warning("::warning::%s: Crossref could not be read", journal_cfg["name"])
             break
         payload = json.loads(body)
         items = parse_crossref(payload, journal_cfg, config, backfill)
@@ -234,10 +238,13 @@ def items_for(fetch, journal_cfg: dict, config: dict, today: date) -> list[Item]
         return crossref_items(fetch, journal_cfg, config, today)
     body = net.text(fetch, journal_cfg["rss"])
     if not body:
+        log.warning("::warning::%s: feed could not be read", journal_cfg["name"])
         return []
     try:
         return parse_feed(body, journal_cfg, config)
-    except ET.ParseError:
+    except ET.ParseError as e:
+        log.warning("::warning::%s: feed is not valid XML (%s), %d bytes starting %.80r",
+                    journal_cfg["name"], e, len(body), body.lstrip())
         return []
 
 

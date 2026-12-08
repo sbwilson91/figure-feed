@@ -332,6 +332,40 @@ class Build(unittest.TestCase):
             "c": {"journal": "B", "first_seen": "2026-10-20"}}}
         self.assertEqual(build.last_added(state), {"A": "2026-11-05", "B": "2026-10-20"})
 
+    SCIENCE_FEED = {**SCIENCE, "rss": "https://www.science.org/feed"}
+
+    def test_poll_label_added_later_recovers_paper(self):
+        """Field-typed verdicts are not remembered, so fixing journals.yaml recovers papers."""
+        fetch = fake({"science.org/feed": (200, "xml", SCIENCE_RSS)})
+        state = {"papers": {}, "not_research": {"10.1126/science.adx2": "2026-11-01"}}
+        today = date(2026, 11, 4)
+        build.poll(fetch, {**CONFIG, "journals": [self.SCIENCE_FEED]}, state, today)
+        self.assertEqual(list(state["papers"]), ["10.1126/science.adx1"])
+        self.assertNotIn("10.1126/science.adx3", state["not_research"])     # correction, not kept
+        wider = {**self.SCIENCE_FEED, "research": ["Research Article", "Perspective"]}
+        build.poll(fetch, {**CONFIG, "journals": [wider]}, state, today)
+        self.assertIn("10.1126/science.adx2", state["papers"])
+        self.assertNotIn("10.1126/science.adx2", state["not_research"])
+
+    def test_unreadable_feed_warns(self):
+        with self.assertLogs("feed", "WARNING") as logs:
+            items = sources.items_for(fake({}), self.SCIENCE_FEED, CONFIG, date(2026, 11, 4))
+        self.assertEqual(items, [])
+        self.assertIn("Science: feed could not be read", logs.output[0])
+        broken = fake({"science.org/feed": (200, "html", "<html><body>blocked")})
+        with self.assertLogs("feed", "WARNING") as logs:
+            sources.items_for(broken, self.SCIENCE_FEED, CONFIG, date(2026, 11, 4))
+        self.assertIn("not valid XML", logs.output[0])
+
+    def test_warn_quiet(self):
+        config = {"journals": [{"name": "A"}, {"name": "B"}, {"name": "C"}]}
+        state = {"papers": {"a": {"journal": "A", "first_seen": "2026-11-01"},
+                            "b": {"journal": "B", "first_seen": "2026-10-20"}}}
+        with self.assertLogs("feed", "WARNING") as logs:
+            quiet = build.warn_quiet(config, state, date(2026, 11, 4))
+        self.assertEqual(quiet, ["B", "C"])
+        self.assertIn("C: no paper added since ever", logs.output[1])
+
     def test_poll_block_page_is_not_a_verdict(self):
         """The bug that emptied the feed: a page with no type filed research as other."""
         with self.assertLogs("feed", "WARNING") as logs:
