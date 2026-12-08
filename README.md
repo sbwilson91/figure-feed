@@ -21,6 +21,7 @@ Conceptualisation and fine tuning performed by me (Sean Wilson), majority of cod
 - Previous 6 weeks stored in Earlier tab
 - Search for topics of interest (eg. "kidney", "CRISPR screen")
 - Menu → Journals: when each journal last had a paper added, longest gap first
+- Menu → Report an issue: type a title and description; it opens GitHub's new-issue page filled in (plus the app's tab, look, feed date and browser), and you tap Create there. Needs a GitHub sign-in; the site holds no token. An unsent draft is kept on the phone.
 
 ## Install on your phone
 

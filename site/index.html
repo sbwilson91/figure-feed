@@ -37,6 +37,7 @@
   <div class="menu" id="menu" hidden>
     <button class="menu-item" id="searchToggle">Search</button>
     <button class="menu-item" id="journalsBtn">Journals</button>
+    <button class="menu-item" id="reportBtn">Report an issue</button>
     <div class="menu-label">Colour</div>
     <div class="looks">
       <button data-look="technical">Technical</button>
@@ -81,6 +82,20 @@
   <div class="v-text">
     <p class="v-title" id="vTitle"></p>
     <p class="v-cap" id="vCap"></p>
+  </div>
+</dialog>
+
+<dialog class="report" id="report" aria-labelledby="reportHead">
+  <h2 id="reportHead">Report an issue</h2>
+  <p class="r-note">Opens GitHub with this filled in; tap <b>Create</b> there
+    (you need to be signed in to GitHub).</p>
+  <label for="rTitle">Title</label>
+  <input id="rTitle" maxlength="200" autocomplete="off" enterkeyhint="next">
+  <label for="rBody">What happened, or what you'd like</label>
+  <textarea id="rBody" rows="7"></textarea>
+  <div class="r-acts">
+    <button id="rCancel">Cancel</button>
+    <button id="rSend" class="primary">Open on GitHub ↗</button>
   </div>
 </dialog>
 

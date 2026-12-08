@@ -441,6 +441,41 @@
     showMenu(false); render(); window.scrollTo(0, 0);
   });
 
+  // Report an issue: the text goes to GitHub's new-issue page, where the reader submits it
+  // signed in to their own account; the site holds no token. The draft stays on the phone
+  // until it is handed over, so closing the form loses nothing.
+  const ISSUES = "https://github.com/sbwilson91/figure-feed/issues/new";
+  const report = $("#report"), rTitle = $("#rTitle"), rBody = $("#rBody"), rSend = $("#rSend");
+  const draft = store.get("issueDraft", {});
+  rTitle.value = str(draft.title) || ""; rBody.value = str(draft.body) || "";
+  const syncReport = () => {
+    rSend.disabled = !rTitle.value.trim();
+    store.set("issueDraft", { title: rTitle.value, body: rBody.value });
+  };
+  rTitle.addEventListener("input", syncReport); rBody.addEventListener("input", syncReport);
+  rTitle.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); rBody.focus(); } });
+  $("#reportBtn").addEventListener("click", () => {
+    showMenu(false); syncReport(); report.showModal(); (rTitle.value ? rBody : rTitle).focus();
+  });
+  $("#rCancel").addEventListener("click", () => report.close());
+  report.addEventListener("click", (e) => { if (e.target === report) report.close(); });   // tap outside
+  rSend.addEventListener("click", () => {
+    const title = rTitle.value.trim();
+    if (!title) return;
+    const about = [
+      "Tab: " + tab, "Look: " + look,
+      "Feed built: " + (feed ? feed.generated : "not loaded"),
+      "Installed app: " + (matchMedia("(display-mode: standalone)").matches ? "yes" : "no"),
+      "Browser: " + navigator.userAgent,
+    ].join("\n");
+    // GitHub refuses very long addresses, so a long report is cut short.
+    const body = rBody.value.trim().slice(0, 5000) +
+      "\n\n---\n<sub>Sent from Figure Feed</sub>\n\n```\n" + about + "\n```";
+    window.open(ISSUES + "?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+    rTitle.value = ""; rBody.value = ""; syncReport(); report.close();
+    toast("Opened on GitHub");
+  });
+
   let qTimer = null;
   $("#q").addEventListener("input", (e) => {
     clearTimeout(qTimer);
