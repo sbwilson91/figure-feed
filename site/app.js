@@ -448,20 +448,9 @@
   const report = $("#report"), rTitle = $("#rTitle"), rBody = $("#rBody"), rSend = $("#rSend");
   const draft = store.get("issueDraft", {});
   rTitle.value = str(draft.title) || ""; rBody.value = str(draft.body) || "";
-  const syncReport = () => {
-    rSend.disabled = !rTitle.value.trim();
-    store.set("issueDraft", { title: rTitle.value, body: rBody.value });
-  };
-  rTitle.addEventListener("input", syncReport); rBody.addEventListener("input", syncReport);
-  rTitle.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); rBody.focus(); } });
-  $("#reportBtn").addEventListener("click", () => {
-    showMenu(false); syncReport(); report.showModal(); (rTitle.value ? rBody : rTitle).focus();
-  });
-  $("#rCancel").addEventListener("click", () => report.close());
-  report.addEventListener("click", (e) => { if (e.target === report) report.close(); });   // tap outside
-  rSend.addEventListener("click", () => {
-    const title = rTitle.value.trim();
-    if (!title) return;
+  // The button is a real link to the prefilled page, kept up to date as the reader types:
+  // installed apps on some phones ignore window.open, but always follow a tapped link.
+  const issueUrl = () => {
     const about = [
       "Tab: " + tab, "Look: " + look,
       "Feed built: " + (feed ? feed.generated : "not loaded"),
@@ -471,9 +460,26 @@
     // GitHub refuses very long addresses, so a long report is cut short.
     const body = rBody.value.trim().slice(0, 5000) +
       "\n\n---\n<sub>Sent from Figure Feed</sub>\n\n```\n" + about + "\n```";
-    window.open(ISSUES + "?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
-    rTitle.value = ""; rBody.value = ""; syncReport(); report.close();
-    toast("Opened on GitHub");
+    return ISSUES + "?title=" + encodeURIComponent(rTitle.value.trim()) + "&body=" + encodeURIComponent(body);
+  };
+  const syncReport = () => {
+    const ready = !!rTitle.value.trim();
+    rSend.setAttribute("aria-disabled", String(!ready));
+    if (ready) rSend.href = issueUrl(); else rSend.removeAttribute("href");
+    store.set("issueDraft", { title: rTitle.value, body: rBody.value });
+  };
+  rTitle.addEventListener("input", syncReport); rBody.addEventListener("input", syncReport);
+  rTitle.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); rBody.focus(); } });
+  $("#reportBtn").addEventListener("click", () => {
+    showMenu(false); syncReport(); report.showModal(); (rTitle.value ? rBody : rTitle).focus();
+  });
+  $("#rCancel").addEventListener("click", () => report.close());
+  report.addEventListener("click", (e) => { if (e.target === report) report.close(); });   // tap outside
+  rSend.addEventListener("click", (e) => {
+    if (!rTitle.value.trim()) { e.preventDefault(); rTitle.focus(); return; }
+    rSend.href = issueUrl();
+    // Clear once the link has been followed, not before.
+    setTimeout(() => { rTitle.value = ""; rBody.value = ""; syncReport(); report.close(); toast("Opened on GitHub"); }, 0);
   });
 
   let qTimer = null;
