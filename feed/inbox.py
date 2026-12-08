@@ -30,6 +30,7 @@ log = logging.getLogger("inbox")
 
 LABEL = "from-app"
 CAP = 10
+MAX_BODY = 20000       # characters of a report kept; GitHub refuses bodies over 65536
 API = "https://api.github.com"
 _KEY = re.compile(r"<!-- ff-form:([0-9a-f]{16}) -->")
 
@@ -59,16 +60,28 @@ def key(row: dict) -> str:
 
 
 def _quiet(s: str) -> str:
-    """Anyone can fill in the form, so @names are broken up: an issue must not notify
-    people on GitHub on a stranger's behalf."""
-    return s.replace("@", "@​")
+    """Anyone can fill in the form, so @names in the title are broken up: an issue must
+    not notify people on GitHub on a stranger's behalf."""
+    return s.replace("@", "@\u200b")
+
+
+def _inert(text: str) -> str:
+    """A stranger's text as a code block: GitHub shows it as typed, and acts on nothing in
+    it. No links, images or HTML are rendered, and no @mention notifies anyone, nor does
+    a reference such as owner/repo#1 post a note on another project's issue. The fence is
+    longer than any run of backticks in the text, so the text cannot close it."""
+    runs = re.findall(r"`+", text)
+    fence = "`" * max(3, 1 + max(map(len, runs), default=0))
+    return f"{fence}text\n{text}\n{fence}"
 
 
 def issue(row: dict) -> dict:
     title = " ".join(row["title"].split())[:200] or " ".join(row["body"].split())[:80] or "(no title)"
-    body = (_quiet(row["body"]) or "_(no description)_") + (
-        f"\n\n---\n<sub>Sent from the Figure Feed app{', ' + row['when'] if row['when'] else ''}.</sub>\n"
-        f"<!-- ff-form:{key(row)} -->")
+    text = row["body"][:MAX_BODY] + ("\n[cut short]" if len(row["body"]) > MAX_BODY else "")
+    when = re.sub(r"[^0-9/:. -]", "", row["when"])[:40]      # Google's timestamp; kept to its characters
+    body = ("Sent from the Figure Feed app" + (f", {when}" if when else "") + ". Shown as typed.\n\n"
+            + (_inert(text) if text.strip() else "_(no description)_")
+            + f"\n\n<!-- ff-form:{key(row)} -->")
     return {"title": _quiet(title), "body": body, "labels": [LABEL]}
 
 
@@ -103,7 +116,10 @@ class GitHub:
         while True:
             batch = self.call("GET", f"/repos/{self.repo}/issues?state=all&per_page=100&page={page}")
             for i in batch:
-                keys.update(_KEY.findall(i.get("body") or ""))
+                # The last key is the inbox's own; one inside the sender's text is not.
+                found = _KEY.findall(i.get("body") or "")
+                if found:
+                    keys.add(found[-1])
             if len(batch) < 100:
                 return keys
             page += 1
@@ -139,8 +155,12 @@ def run(fetch, url: str, gh, dry_run: bool = False) -> int:
         data = issue(row)
         if dry_run:
             log.info("would file: %s\n%s\n", data["title"], data["body"])
-        else:
+            continue
+        # One report GitHub refuses must not hold up the rest: warn and go on.
+        try:
             log.info("filed %s", gh.create(data))
+        except urllib.error.HTTPError as e:
+            log.warning("::warning::a report was not filed (GitHub said HTTP %s); it stays in the sheet", e.code)
     return len(new)
 
 

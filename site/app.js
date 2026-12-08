@@ -445,6 +445,7 @@
   // a scheduled run of the feed workflow files new responses as GitHub issues
   // (feed/inbox.py). "Open on GitHub" is the instant route for anyone signed in there.
   // The draft stays on the phone until it is sent, so closing the form loses nothing.
+  // The page's Content-Security-Policy (index.html) allows this one address: change both.
   const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSe13ck4V5mSSzRA2rXX3-O_gnjr1pEKowbAg__3c_sxQFwgDQ/formResponse";
   const FORM_TITLE = "entry.1016367196", FORM_BODY = "entry.1563965534";
   const ISSUES = "https://github.com/sbwilson91/figure-feed/issues/new";

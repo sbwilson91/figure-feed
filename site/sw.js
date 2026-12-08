@@ -3,7 +3,7 @@
 // Only successful responses are cached, so a 404 or 500 during a deploy never sticks.
 // Requests skip the browser's own cache (GitHub Pages lets it keep files for 10 minutes),
 // so a new page never runs with the old app.js.
-const SHELL = "ff-shell-v11";
+const SHELL = "ff-shell-v12";
 const DATA = "ff-data";
 const FILES = ["./", "index.html", "style.css", "app.js", "viewer.js", "manifest.webmanifest", "icons/ff.svg", "icons/ff-192.png"];
 

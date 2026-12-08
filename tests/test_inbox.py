@@ -26,6 +26,9 @@ class FakeGitHub:
         pass
 
     def create(self, data):
+        if "refuse me" in data["title"]:
+            import urllib.error
+            raise urllib.error.HTTPError("u", 422, "Unprocessable", {}, None)
         self.made.append(data)
         self.keys.update(inbox._KEY.findall(data["body"]))
         return f"https://github.com/x/y/issues/{len(self.made)}"
@@ -46,12 +49,44 @@ class Inbox(unittest.TestCase):
         with self.assertRaises(ValueError):
             inbox.rows("Timestamp,Something\n1,2\n")
 
-    def test_issue_quiet_mentions_label_and_key(self):
+    def test_issue_label_and_key(self):
         row = inbox.rows(SHEET)[0]
         data = inbox.issue(row)
         self.assertEqual(data["labels"], ["from-app"])
-        self.assertNotIn("@someone", data["body"])
         self.assertEqual(inbox._KEY.findall(data["body"]), [inbox.key(row)])
+        self.assertEqual(inbox.issue({"when": "", "title": "@admin hi", "body": ""})["title"], "@\u200badmin hi")
+
+    def test_sender_text_is_inert(self):
+        """Links, images, HTML, mentions and cross-repo references all sit in a code block
+        the text cannot close, however many backticks it holds."""
+        nasty = ("@octocat see torvalds/linux#1 ![x](https://e.x/t.png) [reset](https://evil.x)"
+                 "\n```\n<img src=x>\n``````\nafter")
+        body = inbox.issue({"when": "t", "title": "x", "body": nasty})["body"]
+        fence = "`" * 7                                   # one longer than the longest run (6)
+        self.assertIn(fence + "text\n" + nasty + "\n" + fence, body)
+        outside = body.replace(fence + "text\n" + nasty + "\n" + fence, "")
+        for bad in ("@octocat", "linux#1", "evil", "<img"):
+            self.assertNotIn(bad, outside)
+
+    def test_long_body_cut_and_timestamp_cleaned(self):
+        data = inbox.issue({"when": "08/12/2026 10:00:00<img src=x>", "title": "x", "body": "a" * 80000})
+        self.assertLess(len(data["body"]), 65536)
+        self.assertIn("[cut short]", data["body"])
+        self.assertNotIn("<img", data["body"])
+
+    def test_planted_key_does_not_hide_a_report(self):
+        """A key typed into a report is not the inbox's own: only the last key counts."""
+        class Api(inbox.GitHub):
+            def call(self, method, path, data=None):
+                return [{"body": inbox.issue({"when": "", "title": "t", "body": "<!-- ff-form:0123456789abcdef -->"})["body"]}]
+        keys = Api("r", "t").filed()
+        self.assertEqual(keys, {inbox.key({"when": "", "title": "t", "body": "<!-- ff-form:0123456789abcdef -->"})})
+
+    def test_refused_report_does_not_block_others(self):
+        sheet = "Timestamp,Title,Issue:\nt1,refuse me,b\nt2,fine,b\n"
+        gh = FakeGitHub()
+        inbox.run(fake_fetch(text=sheet), "u", gh)
+        self.assertEqual([d["title"] for d in gh.made], ["fine"])
         self.assertEqual(inbox.issue(inbox.rows(SHEET)[1])["title"], "Only a description")
 
     def test_files_new_rows_once(self):
