@@ -59,13 +59,13 @@ class Inbox(unittest.TestCase):
     def test_sender_text_is_inert(self):
         """Links, images, HTML, mentions and cross-repo references all sit in a code block
         the text cannot close, however many backticks it holds."""
-        nasty = ("@octocat see torvalds/linux#1 ![x](https://e.x/t.png) [reset](https://evil.x)"
+        nasty = ("@octocat see example-org/example-repo#1 ![x](https://e.x/t.png) [reset](https://evil.x)"
                  "\n```\n<img src=x>\n``````\nafter")
         body = inbox.issue({"when": "t", "title": "x", "body": nasty})["body"]
         fence = "`" * 7                                   # one longer than the longest run (6)
         self.assertIn(fence + "text\n" + nasty + "\n" + fence, body)
         outside = body.replace(fence + "text\n" + nasty + "\n" + fence, "")
-        for bad in ("@octocat", "linux#1", "evil", "<img"):
+        for bad in ("@octocat", "example-repo#1", "evil", "<img"):
             self.assertNotIn(bad, outside)
 
     def test_long_body_cut_and_timestamp_cleaned(self):
