@@ -621,6 +621,8 @@
   "10.1038/d41586-026-03453-w": "2026-11-07",
   "10.1038/d41586-026-03455-8": "2026-10-31",
   "10.1038/d41586-026-03456-7": "2026-11-13",
+  "10.1038/d41586-026-03457-6": "2026-12-09",
+  "10.1038/d41586-026-03460-x": "2026-12-09",
   "10.1038/d41586-026-03461-w": "2026-10-28",
   "10.1038/d41586-026-03463-8": "2026-10-27",
   "10.1038/d41586-026-03465-6": "2026-11-20",
@@ -671,6 +673,7 @@
   "10.1038/d41586-026-03523-z": "2026-11-27",
   "10.1038/d41586-026-03524-y": "2026-12-03",
   "10.1038/d41586-026-03526-w": "2026-12-05",
+  "10.1038/d41586-026-03528-8": "2026-12-09",
   "10.1038/d41586-026-03531-z": "2026-10-29",
   "10.1038/d41586-026-03536-8": "2026-11-12",
   "10.1038/d41586-026-03537-7": "2026-11-07",
@@ -722,7 +725,9 @@
   "10.1038/d41586-026-03614-x": "2026-12-03",
   "10.1038/d41586-026-03615-w": "2026-12-03",
   "10.1038/d41586-026-03616-9": "2026-12-03",
+  "10.1038/d41586-026-03617-8": "2026-12-09",
   "10.1038/d41586-026-03618-7": "2026-12-08",
+  "10.1038/d41586-026-03619-6": "2026-12-09",
   "10.1038/d41586-026-03620-z": "2026-11-11",
   "10.1038/d41586-026-03621-y": "2026-11-11",
   "10.1038/d41586-026-03622-x": "2026-11-07",
@@ -769,8 +774,10 @@
   "10.1038/d41586-026-03684-x": "2026-11-16",
   "10.1038/d41586-026-03685-w": "2026-12-03",
   "10.1038/d41586-026-03686-9": "2026-12-03",
+  "10.1038/d41586-026-03688-7": "2026-12-09",
   "10.1038/d41586-026-03689-6": "2026-11-19",
   "10.1038/d41586-026-03693-w": "2026-11-26",
+  "10.1038/d41586-026-03698-5": "2026-12-09",
   "10.1038/d41586-026-03705-9": "2026-11-13",
   "10.1038/d41586-026-03706-8": "2026-11-17",
   "10.1038/d41586-026-03707-7": "2026-11-17",
@@ -836,6 +843,7 @@
   "10.1038/d41586-026-03780-y": "2026-11-19",
   "10.1038/d41586-026-03783-9": "2026-11-20",
   "10.1038/d41586-026-03784-8": "2026-11-19",
+  "10.1038/d41586-026-03786-6": "2026-12-09",
   "10.1038/d41586-026-03787-5": "2026-11-20",
   "10.1038/d41586-026-03788-4": "2026-11-20",
   "10.1038/d41586-026-03789-3": "2026-11-21",
@@ -911,6 +919,7 @@
   "10.1038/d41586-026-03915-1": "2026-12-04",
   "10.1038/d41586-026-03916-0": "2026-12-03",
   "10.1038/d41586-026-03917-z": "2026-12-03",
+  "10.1038/d41586-026-03918-y": "2026-12-09",
   "10.1038/d41586-026-03919-x": "2026-12-01",
   "10.1038/d41586-026-03923-1": "2026-12-08",
   "10.1038/d41586-026-03927-x": "2026-12-03",
@@ -918,9 +927,12 @@
   "10.1038/d41586-026-03929-9": "2026-12-03",
   "10.1038/d41586-026-03930-2": "2026-12-05",
   "10.1038/d41586-026-03931-1": "2026-12-03",
+  "10.1038/d41586-026-03933-z": "2026-12-09",
+  "10.1038/d41586-026-03956-6": "2026-12-09",
   "10.1038/d41586-026-03959-3": "2026-12-05",
   "10.1038/d41586-026-03960-w": "2026-12-07",
   "10.1038/d41586-026-03961-9": "2026-12-08",
+  "10.1038/d41586-026-03962-8": "2026-12-09",
   "10.1038/d41586-026-03963-7": "2026-12-07",
   "10.1038/d41586-026-03964-6": "2026-12-07",
   "10.1038/d41586-026-03965-5": "2026-12-08",
@@ -938,15 +950,21 @@
   "10.1038/d41586-026-03989-x": "2026-12-05",
   "10.1038/d41586-026-03990-4": "2026-12-07",
   "10.1038/d41586-026-03994-0": "2026-12-05",
+  "10.1038/d41586-026-03996-y": "2026-12-09",
+  "10.1038/d41586-026-03997-x": "2026-12-09",
   "10.1038/d41586-026-04001-2": "2026-12-07",
   "10.1038/d41586-026-04002-1": "2026-12-07",
   "10.1038/d41586-026-04003-0": "2026-12-07",
+  "10.1038/d41586-026-04004-z": "2026-12-09",
   "10.1038/d41586-026-04005-y": "2026-12-08",
   "10.1038/d41586-026-04006-x": "2026-12-08",
   "10.1038/d41586-026-04007-w": "2026-12-08",
   "10.1038/d41586-026-04008-9": "2026-12-08",
   "10.1038/d41586-026-04011-0": "2026-12-08",
+  "10.1038/d41586-026-04017-8": "2026-12-09",
   "10.1038/d41586-026-04018-7": "2026-12-09",
+  "10.1038/d41586-026-04027-6": "2026-12-09",
+  "10.1038/d41586-026-04029-4": "2026-12-09",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -976,6 +994,7 @@
   "10.1038/s41563-026-02808-y": "2026-11-20",
   "10.1038/s41563-026-02820-2": "2026-12-08",
   "10.1038/s41563-026-02827-9": "2026-11-25",
+  "10.1038/s41563-026-02835-9": "2026-12-09",
   "10.1038/s41563-026-02836-8": "2026-12-05",
   "10.1038/s41563-026-02839-5": "2026-12-04",
   "10.1038/s41586-026-10955-0": "2026-10-27",
@@ -1006,6 +1025,7 @@
   "10.1038/s41586-026-11319-4": "2026-12-01",
   "10.1038/s41586-026-11337-2": "2026-10-31",
   "10.1038/s41586-026-11350-5": "2026-11-03",
+  "10.1038/s41586-026-11374-x": "2026-12-09",
   "10.1038/s41586-026-11375-w": "2026-11-10",
   "10.1038/s41586-026-11388-5": "2026-11-19",
   "10.1038/s41586-026-11396-5": "2026-12-03",
@@ -1020,6 +1040,7 @@
   "10.1038/s41586-026-11474-8": "2026-11-24",
   "10.1038/s41586-026-11475-7": "2026-11-27",
   "10.1038/s41586-026-11476-6": "2026-12-04",
+  "10.1038/s41586-026-11492-6": "2026-12-09",
   "10.1038/s41586-026-11503-6": "2026-12-05",
   "10.1038/s41586-026-11508-1": "2026-12-08",
   "10.1038/s41586-026-11515-2": "2026-12-07",
@@ -1053,9 +1074,17 @@
   "10.1038/s41587-026-03389-6": "2026-11-11",
   "10.1038/s41587-026-03390-z": "2026-11-11",
   "10.1038/s41587-026-03391-y": "2026-11-11",
+  "10.1038/s41587-026-03399-4": "2026-12-09",
   "10.1038/s41587-026-03400-0": "2026-12-04",
   "10.1038/s41587-026-03404-w": "2026-12-08",
   "10.1038/s41587-026-03405-9": "2026-11-18",
+  "10.1038/s41587-026-03407-7": "2026-12-09",
+  "10.1038/s41587-026-03408-6": "2026-12-09",
+  "10.1038/s41587-026-03412-w": "2026-12-09",
+  "10.1038/s41587-026-03413-9": "2026-12-09",
+  "10.1038/s41587-026-03414-8": "2026-12-09",
+  "10.1038/s41587-026-03419-3": "2026-12-09",
+  "10.1038/s41587-026-03421-9": "2026-12-09",
   "10.1038/s41587-026-03425-5": "2026-12-08",
   "10.1038/s41592-026-03242-3": "2026-10-27",
   "10.1038/s41592-026-03257-w": "2026-10-27",
@@ -1109,7 +1138,9 @@
   "10.1038/s41592-026-03406-1": "2026-11-23",
   "10.1038/s41592-026-03412-3": "2026-12-07",
   "10.1038/s41592-026-03416-z": "2026-11-24",
+  "10.1038/s41592-026-03417-y": "2026-12-09",
   "10.1038/s41592-026-03418-x": "2026-12-08",
+  "10.1038/s41592-026-03419-w": "2026-12-09",
   "10.1056/nejmc2514812": "2026-10-29",
   "10.1056/nejmc2516395": "2026-10-27",
   "10.1056/nejmc2517823": "2026-11-19",
@@ -4260,6 +4291,48 @@
    "summary_source": "abstract",
    "title": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres"
   },
+  "10.1016/j.cell.2026.11.011": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.011",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Cell",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01393-0?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Transposable element co-option drives transcription factor neofunctionalization"
+  },
+  "10.1016/j.cell.2026.11.012": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.012",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Cell",
+   "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01394-2?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors"
+  },
   "10.1016/j.cell.2026.11.013": {
    "abstract": null,
    "article_type": "Article",
@@ -4861,12 +4934,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(26)00434-0?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43154146",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We describe development of an organ-on-a-chip microfluidic model of the FT (FT chip) lined by primary human epithelial cells and stromal fibroblasts derived from the FT ampulla.",
+   "summary_source": "abstract",
    "title": "Human fallopian tube-on-a-chip for preclinical testing of non-hormonal contraceptives with living human sperm"
   },
   "10.1016/j.stem.2026.11.009": {
@@ -4882,12 +4955,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(26)00435-2?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43154147",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we demonstrate that DNMT3A-R882 CH alters neutrophil production and function.",
+   "summary_source": "abstract",
    "title": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells"
   },
   "10.1016/j.stem.2026.11.011": {
@@ -7195,12 +7268,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.nature.com/articles/s41563-026-02806-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43155238",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02806-0/MediaObjects/41563_2026_2806_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We find no catalytic current enhancements when MR effects are eliminated.",
+   "summary_source": "abstract",
    "title": "Magnetoresistance governs apparent magnetic-field enhancements in water electrolysis catalysed by model thin-film magnetic oxides"
   },
   "10.1038/s41563-026-02809-x": {
@@ -7244,6 +7317,27 @@
    "summary": "Here we present a modular platform that programmes microbial consortia to self-assemble into spatially organized, multifunctional living materials.",
    "summary_source": "abstract",
    "title": "Programmable assembly of living materials via microbial consortia"
+  },
+  "10.1038/s41563-026-02812-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02812-2",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41563-026-02812-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02812-2/MediaObjects/41563_2026_2812_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission"
   },
   "10.1038/s41563-026-02813-1": {
    "abstract": null,
@@ -9353,6 +9447,100 @@
    "summary": "Here we present three structures of the trans-envelope Lpt complex in LPS-free, LPS-bound and ATP-bound states, along with a structure of a partial bridge.",
    "summary_source": "abstract",
    "title": "Structural basis for regulating lipopolysaccharide transmembrane transport"
+  },
+  "10.1038/s41586-026-11130-1": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11130-1",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11130-1",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11130-1/MediaObjects/41586_2026_11130_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity"
+  },
+  "10.1038/s41586-026-11131-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11131-0",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11131-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11131-0/MediaObjects/41586_2026_11131_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice"
   },
   "10.1038/s41586-026-11132-z": {
    "abstract": null,
@@ -14270,6 +14458,58 @@
    "summary_source": "abstract",
    "title": "Evidence for p-wave magnetism in electronic band structure of metallic EuSi"
   },
+  "10.1038/s41586-026-11296-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11296-8",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11296-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics"
+  },
   "10.1038/s41586-026-11297-7": {
    "abstract": null,
    "article_type": "Article",
@@ -14520,6 +14760,27 @@
    "summary": "Here we present HypoAD, an atlas of the human hypothalamus in ageing and AD, including high-resolution magnetic resonance imaging from 458 individuals and single-nucleus RNA sequencing of 614,403 nuclei from young participants, patients with AD and age-matched non-dementia control participants.",
    "summary_source": "abstract",
    "title": "Hypothalamic volume and cell-type changes in ageing and Alzheimer’s disease"
+  },
+  "10.1038/s41586-026-11307-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11307-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11307-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11307-8/MediaObjects/41586_2026_11307_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Reaction-generated Zn3(OH)3–Cu interfaces for CO2 hydrogenation to methanol"
   },
   "10.1038/s41586-026-11308-7": {
    "abstract": null,
@@ -15417,6 +15678,27 @@
    "summary_source": "abstract",
    "title": "Topologically selective deconstruction of polymers"
   },
+  "10.1038/s41586-026-11344-3": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11344-3",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11344-3",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11344-3/MediaObjects/41586_2026_11344_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Electric and magnetic multipoles in g-wave altermagnet CrSb"
+  },
   "10.1038/s41586-026-11345-2": {
    "abstract": null,
    "article_type": "Article",
@@ -15784,6 +16066,90 @@
    "summary_source": "abstract",
    "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
   },
+  "10.1038/s41586-026-11361-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11361-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig3_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11361-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate"
+  },
+  "10.1038/s41586-026-11362-1": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11362-1",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11362-1",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance"
+  },
   "10.1038/s41586-026-11363-0": {
    "abstract": null,
    "article_type": "Article",
@@ -15830,6 +16196,27 @@
    "summary": "Here we show that pinealectomy greatly reduced daytime behavioural activity in Pogona but did not affect the circadian alternation of activity and rest, even in continuous darkness.",
    "summary_source": "abstract",
    "title": "Activation of sleep’s ultradian oscillator by melatonin"
+  },
+  "10.1038/s41586-026-11364-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11364-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11364-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11364-z/MediaObjects/41586_2026_11364_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave"
   },
   "10.1038/s41586-026-11365-y": {
    "abstract": null,
@@ -15920,6 +16307,53 @@
    "summary_source": "abstract",
    "title": "A general framework for modelling realistic protein evolution in time"
   },
+  "10.1038/s41586-026-11377-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11377-8",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11377-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11377-8/MediaObjects/41586_2026_11377_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Multiscale wrinkling and folding dynamics in epithelial shells"
+  },
   "10.1038/s41586-026-11379-6": {
    "abstract": null,
    "article_type": "Article",
@@ -15966,6 +16400,226 @@
    "summary": "These findings reveal a critical link between centromeric DNA instability and PARPi response, highlighting implications for both haematologic toxicity and targeted cancer therapy.",
    "summary_source": "abstract",
    "title": "PARP inhibitors induce centromeric DNA rearrangements"
+  },
+  "10.1038/s41586-026-11383-w": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11383-w",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11383-w",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11383-w/MediaObjects/41586_2026_11383_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages"
+  },
+  "10.1038/s41586-026-11384-9": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11384-9",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11384-9",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Trans-branching controls polyubiquitin chain signalling in DNA replication"
+  },
+  "10.1038/s41586-026-11385-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11385-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11385-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11385-8/MediaObjects/41586_2026_11385_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure"
+  },
+  "10.1038/s41586-026-11386-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11386-7",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11386-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "The oldest known elephant butchery event"
+  },
+  "10.1038/s41586-026-11387-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11387-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11387-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Attosecond interferometry of electron recollision in solutions"
+  },
+  "10.1038/s41586-026-11389-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11389-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11389-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11389-4/MediaObjects/41586_2026_11389_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "The contribution of animal pollinators to world crops"
   },
   "10.1038/s41586-026-11391-w": {
    "abstract": null,
@@ -16051,6 +16705,58 @@
    "summary_source": "abstract",
    "title": "Evidence for a charged vortex lattice in an exciton superfluid"
   },
+  "10.1038/s41586-026-11397-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11397-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11397-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism"
+  },
   "10.1038/s41586-026-11399-2": {
    "abstract": null,
    "article_type": "Article",
@@ -16072,6 +16778,268 @@
    "summary_source": "abstract",
    "title": "Architecture of a portal complex embedded in the poxvirus core"
   },
+  "10.1038/s41586-026-11400-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11400-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11400-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11400-y/MediaObjects/41586_2026_11400_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Phosphatidylethanolamine lipids secreted by CD8+ T cells mediate cytotoxic immunity"
+  },
+  "10.1038/s41586-026-11402-w": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11402-w",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11402-w",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Microscopic light-emitting diode integration by fluidic self-assembly"
+  },
+  "10.1038/s41586-026-11404-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11404-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11404-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11404-8/MediaObjects/41586_2026_11404_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity"
+  },
+  "10.1038/s41586-026-11407-5": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11407-5",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11407-5",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11407-5/MediaObjects/41586_2026_11407_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5"
+  },
+  "10.1038/s41586-026-11408-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11408-4",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11408-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11408-4/MediaObjects/41586_2026_11408_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation"
+  },
+  "10.1038/s41586-026-11412-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11412-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11412-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11412-8/MediaObjects/41586_2026_11412_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells"
+  },
+  "10.1038/s41586-026-11414-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11414-6",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11414-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11414-6/MediaObjects/41586_2026_11414_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Diffusion-limited redox catalysis in covalently constrained protein interfaces"
+  },
+  "10.1038/s41586-026-11415-5": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11415-5",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11415-5",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "FGF induces reversible oligodendrocyte disease states and myelin damage"
+  },
+  "10.1038/s41586-026-11419-1": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11419-1",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11419-1/MediaObjects/41586_2026_11419_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11419-1/MediaObjects/41586_2026_11419_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11419-1/MediaObjects/41586_2026_11419_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11419-1/MediaObjects/41586_2026_11419_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11419-1",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11419-1/MediaObjects/41586_2026_11419_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Rapid global growth and intensification of dengue since 1990"
+  },
   "10.1038/s41586-026-11427-1": {
    "abstract": null,
    "article_type": "Article",
@@ -16092,6 +17060,48 @@
    "summary": "Here we realize electronically coupled heterointerfaces by introducing a family of heteroatom-containing, fully conjugated formamidinium interfacial modulators, establishing band-edge-extending conjugated heterointerfaces that overcome the bottleneck of inefficient interfacial electron transfer.",
    "summary_source": "abstract",
    "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems"
+  },
+  "10.1038/s41586-026-11441-3": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11441-3",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11441-3",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11441-3/MediaObjects/41586_2026_11441_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial"
+  },
+  "10.1038/s41586-026-11444-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11444-0",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11444-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11444-0/MediaObjects/41586_2026_11444_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu"
   },
   "10.1038/s41586-026-11445-z": {
    "abstract": null,
@@ -16295,12 +17305,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.nature.com/articles/s41586-026-11510-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43154588",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce MEDLOG, a protocol for event-level logging of medical AI.",
+   "summary_source": "abstract",
    "title": "A universal log for medical AI"
   },
   "10.1038/s41586-026-11516-1": {
@@ -16316,12 +17326,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.nature.com/articles/s41586-026-11516-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43154589",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we report the development of a palladium-catalysed cyclative methyl C-H amination of free amines, affording a versatile and stereospecific one-step synthesis of azetidines.",
+   "summary_source": "abstract",
    "title": "One-step azetidine synthesis by C(sp3)–H amination of free amines"
   },
   "10.1038/s41587-026-03284-0": {
@@ -17032,12 +18042,12 @@
    "licence_checked": "2026-12-08",
    "link": "https://www.nature.com/articles/s41587-026-03367-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43155168",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41587-026-03367-y/MediaObjects/41587_2026_3367_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-08",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we developed a mismatch-programmed base-editing strategy by repurposing adenosine deaminases acting on RNA (ADARs) to catalyze DNA deamination within CRISPR-induced DNA-RNA hybrids.",
+   "summary_source": "abstract",
    "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing"
   },
   "10.1038/s41592-026-03224-5": {
@@ -18559,6 +19569,27 @@
    "summary_source": "abstract",
    "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting"
   },
+  "10.1038/s41592-026-03312-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03312-6",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41592-026-03312-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03312-6/MediaObjects/41592_2026_3312_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Embodied intelligence enables agentic automation in microscopy"
+  },
   "10.1038/s41592-026-03313-5": {
    "abstract": null,
    "article_type": "Article",
@@ -19054,6 +20085,53 @@
    "summary_source": "abstract",
    "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing"
   },
+  "10.1038/s41592-026-03376-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03376-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41592-026-03376-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03376-4/MediaObjects/41592_2026_3376_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry"
+  },
   "10.1038/s41592-026-03382-6": {
    "abstract": null,
    "article_type": "Article",
@@ -19090,6 +20168,27 @@
    "summary": "Here we show that preferred orientation can be mitigated by continuously exciting the sample with ultrasonic waves during vitrification.",
    "summary_source": "abstract",
    "title": "Mitigating preferred orientation in cryo-EM with ultrasonic excitation during vitrification"
+  },
+  "10.1038/s41592-026-03383-5": {
+   "abstract": null,
+   "article_type": "Analysis",
+   "doi": "10.1038/s41592-026-03383-5",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41592-026-03383-5",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03383-5/MediaObjects/41592_2026_3383_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": null,
+   "summary_source": null,
+   "title": "An automated proximity proteomics platform for unbiased method benchmarking and cross-verification"
   },
   "10.1038/s41592-026-03386-2": {
    "abstract": null,
@@ -25739,15 +26838,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag840",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the TMCells algorithm framework.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847591.1/btag840f1.webp"
+    },
+    {
+     "caption": "Evaluation of the TMCells algorithm.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847591.1/btag840f2.webp"
+    },
+    {
+     "caption": "TMCells accurately identifies high-quality unimodal metacells in multi-omics data.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847591.1/btag840f3.webp"
+    },
+    {
+     "caption": "TMCells identifies rare cell types while providing interpretable latent topics.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847591.1/btag840f4.webp"
+    },
+    {
+     "caption": "TMCells enables integration of multi-batch single-cell data and supports trajectory inference.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847591.1/btag840f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-09",
    "first_seen": "2026-11-18",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-18",
    "link": "https://doi.org/10.1093/bioinformatics/btag840",
-   "pmcid": null,
+   "pmcid": "PMC13847591",
    "pmid": "43046625",
    "preview": null,
    "preview_tried": true,
@@ -26015,15 +27140,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag851",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overall framework of SpatialMuSC.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f1.webp"
+    },
+    {
+     "caption": "Visualization of spatial domain predictions by SpatialMuSC and other methods on the human lymph node A1 dataset with a discrete spatial organization.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f2.webp"
+    },
+    {
+     "caption": "Differential analysis of SpatialMuSC-identified spatial domains.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f3.webp"
+    },
+    {
+     "caption": "Visualization of spatial domain predictions by SpatialMuSC and other methods on the mouse thymus dataset with a layered spatial organization.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f4.webp"
+    },
+    {
+     "caption": "Visualization of spatial domain predictions by SpatialMuSC and other methods on the mouse spleen dataset with a layered spatial organization.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f5.webp"
+    },
+    {
+     "caption": "Visualization of spatial domain predictions on the adult human hippocampus dataset with a continuous spatial organization.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f6.webp"
+    },
+    {
+     "caption": "Visualization of spatial domain recovery.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f7.webp"
+    },
+    {
+     "caption": "Parameter analysis and ablation study.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847583.1/btag851f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-09",
    "first_seen": "2026-11-24",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-24",
    "link": "https://doi.org/10.1093/bioinformatics/btag851",
-   "pmcid": null,
+   "pmcid": "PMC13847583",
    "pmid": "43074186",
    "preview": null,
    "preview_tried": true,
@@ -26110,15 +27276,51 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag854",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Graphical Abstract",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f7.webp"
+    },
+    {
+     "caption": "(A) Schematic overview of the GSP computational pipeline; (B) identification of spheres in the reference structure for example radii of 2, 3, and 4 Å; (C) heatmap-based visualization of the RMSD-oriented matrix,…",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f1.webp"
+    },
+    {
+     "caption": "Ranking consistency by RNA functional category.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f2.webp"
+    },
+    {
+     "caption": "Distribution of GSP scores across RNA structure types, ordered by ascending mean GSP score.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f3.webp"
+    },
+    {
+     "caption": "Relationship between GSP and established RNA structure evaluation metrics.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f4.webp"
+    },
+    {
+     "caption": "Distribution of absolute rank differences.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f5.webp"
+    },
+    {
+     "caption": "ROC curves comparing GSP, lDDT, INF, and TM-score in classifying high-quality models (RMSD<5.0 Å, n=393) and low-quality models (RMSD≥5.0 Å, n = 4206).",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847576.1/btag854f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-09",
    "first_seen": "2026-11-23",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-23",
    "link": "https://doi.org/10.1093/bioinformatics/btag854",
-   "pmcid": null,
+   "pmcid": "PMC13847576",
    "pmid": "43070636",
    "preview": null,
    "preview_tried": true,
@@ -26131,15 +27333,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag855",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of UniPanSurv.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847595.1/btag855f1.webp"
+    },
+    {
+     "caption": "Few-shot analysis.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847595.1/btag855f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-09",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag855",
-   "pmcid": null,
+   "pmcid": "PMC13847595",
    "pmid": "43081929",
    "preview": null,
    "preview_tried": true,
@@ -26418,6 +27631,27 @@
    "summary_source": "abstract",
    "title": "Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI"
   },
+  "10.1093/bioinformatics/btag868": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag868",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Bioinformatics",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked": "2026-12-09",
+   "link": "https://doi.org/10.1093/bioinformatics/btag868",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-26",
+   "summary": null,
+   "summary_source": null,
+   "title": "t2pmhc: a structure-informed graph neural network to predict TCR–pMHC binding"
+  },
   "10.1093/bioinformatics/btag869": {
    "abstract": null,
    "article_type": "journal-article",
@@ -26470,15 +27704,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag871",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of SPAMO.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847605.1/btag871f1.webp"
+    },
+    {
+     "caption": "Qualitative comparison on the HLN and Stereo-CITE-seq datasets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847605.1/btag871f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-09",
    "first_seen": "2026-11-26",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-26",
    "link": "https://doi.org/10.1093/bioinformatics/btag871",
-   "pmcid": null,
+   "pmcid": "PMC13847605",
    "pmid": "43096658",
    "preview": null,
    "preview_tried": true,
@@ -27159,6 +28404,27 @@
    "summary_source": "abstract",
    "title": "Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes"
   },
+  "10.1093/bioinformatics/btag911": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag911",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://doi.org/10.1093/bioinformatics/btag911",
+   "pmcid": null,
+   "pmid": "43155423",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-08",
+   "summary": "We present scHetGTL, a relation-aware heterogeneous graph learning framework for cell-type label transfer from scRNA-seq to scATAC-seq.",
+   "summary_source": "abstract",
+   "title": "Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL"
+  },
   "10.1093/bioinformatics/btag914": {
    "abstract": null,
    "article_type": "journal-article",
@@ -27222,6 +28488,27 @@
    "summary_source": "abstract",
    "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models"
   },
+  "10.1093/bioinformatics/btag921": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag921",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://doi.org/10.1093/bioinformatics/btag921",
+   "pmcid": null,
+   "pmid": "43158327",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": "On the largest dataset (39.36 GB), FIBRA+ achieves speedups of approximately 5× over BEETL, 2.6× over zgrep, and 1.1 to 1.2× over CIndex.",
+   "summary_source": "abstract",
+   "title": "FIBRA+: An Analysis-Ready FASTQ Compression Framework Enabling Fine-Grained Random Access and Reconstruction-Free Pattern Matching"
+  },
   "10.1093/bioinformatics/btag922": {
    "abstract": null,
    "article_type": "journal-article",
@@ -27242,6 +28529,27 @@
    "summary": "Here, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures.",
    "summary_source": "abstract",
    "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations"
+  },
+  "10.1093/bioinformatics/btag926": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag926",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-09",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-09",
+   "link": "https://doi.org/10.1093/bioinformatics/btag926",
+   "pmcid": null,
+   "pmid": "43158317",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-09",
+   "summary": "These results demonstrate the potential of knowledge graph-grounded AI agents to accelerate hypothesis-driven biomedical research.",
+   "summary_source": "abstract",
+   "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery"
   },
   "10.1126/science.adq6530": {
    "abstract": null,
