@@ -4304,12 +4304,12 @@
    "licence_checked": "2026-12-09",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01393-0?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43160208",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-09",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we show that the domain of unknown function 3669 (DUF3669), found in a subset of KRAB zinc-finger proteins (KZFPs), originated from the co-option of a fragment of a LINE 1 (L1) transposable element (TE).",
+   "summary_source": "abstract",
    "title": "Transposable element co-option drives transcription factor neofunctionalization"
   },
   "10.1016/j.cell.2026.11.012": {
@@ -4325,12 +4325,12 @@
    "licence_checked": "2026-12-09",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01394-2?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43160209",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-09",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we combine CRISPR-mediated protein tagging, proteomics, and rapid immunoaffinity purification to isolate endogenous mGluR2-containing assemblies from mouse brain and visualize them via cryo-electron microscopy (cryo-EM).",
+   "summary_source": "abstract",
    "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors"
   },
   "10.1016/j.cell.2026.11.013": {
@@ -27530,15 +27530,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag863",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "ASCEND workflow.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850894.1/btag863f1.webp"
+    },
+    {
+     "caption": "ASCEND and ten competitors across the 12 simulation cells.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850894.1/btag863f2.webp"
+    },
+    {
+     "caption": "The genomic distribution of causal influence scores.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850894.1/btag863f3.webp"
+    },
+    {
+     "caption": "Comparison of ASCEND, TRIGGER, and BFCS.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850894.1/btag863f4.webp"
+    }
+   ],
+   "figures_added": "2026-12-10",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag863",
-   "pmcid": null,
+   "pmcid": "PMC13850894",
    "pmid": "43108441",
    "preview": null,
    "preview_tried": true,
@@ -27593,15 +27614,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag866",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "ProReT workflow and illustrative outputs for multiple myeloma.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851234.1/btag866f1.webp"
+    },
+    {
+     "caption": "Program space captures compound reproducibility and pharmacological mechanism organization.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851234.1/btag866f2.webp"
+    },
+    {
+     "caption": "Disease-level therapeutic prioritization across transcriptomic contexts.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851234.1/btag866f3.webp"
+    },
+    {
+     "caption": "Interpretable MM program reversal and independent-cohort reproducibility.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851234.1/btag866f4.webp"
+    },
+    {
+     "caption": "Robustness to patient resampling and LINCS cell-line omission.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851234.1/btag866f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-10",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag866",
-   "pmcid": null,
+   "pmcid": "PMC13851234",
    "pmid": "43081942",
    "preview": null,
    "preview_tried": true,
@@ -27644,12 +27691,12 @@
    "licence_checked": "2026-12-09",
    "link": "https://doi.org/10.1093/bioinformatics/btag868",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43159472",
    "preview": null,
    "preview_tried": true,
    "published": "2026-11-26",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce t2pmhc, a structure-based graph neural network framework for predicting TCR-pMHC binding using predicted TCR-pMHC complex structures.",
+   "summary_source": "abstract",
    "title": "t2pmhc: a structure-informed graph neural network to predict TCR–pMHC binding"
   },
   "10.1093/bioinformatics/btag869": {
