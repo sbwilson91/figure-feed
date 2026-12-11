@@ -674,6 +674,7 @@
   "10.1038/d41586-026-03524-y": "2026-12-03",
   "10.1038/d41586-026-03526-w": "2026-12-05",
   "10.1038/d41586-026-03528-8": "2026-12-09",
+  "10.1038/d41586-026-03530-0": "2026-12-11",
   "10.1038/d41586-026-03531-z": "2026-10-29",
   "10.1038/d41586-026-03536-8": "2026-11-12",
   "10.1038/d41586-026-03537-7": "2026-11-07",
@@ -776,6 +777,7 @@
   "10.1038/d41586-026-03686-9": "2026-12-03",
   "10.1038/d41586-026-03688-7": "2026-12-09",
   "10.1038/d41586-026-03689-6": "2026-11-19",
+  "10.1038/d41586-026-03691-y": "2026-12-11",
   "10.1038/d41586-026-03693-w": "2026-11-26",
   "10.1038/d41586-026-03698-5": "2026-12-09",
   "10.1038/d41586-026-03705-9": "2026-11-13",
@@ -919,6 +921,7 @@
   "10.1038/d41586-026-03910-6": "2026-12-01",
   "10.1038/d41586-026-03911-5": "2026-12-01",
   "10.1038/d41586-026-03913-3": "2026-12-01",
+  "10.1038/d41586-026-03914-2": "2026-12-11",
   "10.1038/d41586-026-03915-1": "2026-12-04",
   "10.1038/d41586-026-03916-0": "2026-12-03",
   "10.1038/d41586-026-03917-z": "2026-12-03",
@@ -954,6 +957,7 @@
   "10.1038/d41586-026-03990-4": "2026-12-07",
   "10.1038/d41586-026-03991-3": "2026-12-10",
   "10.1038/d41586-026-03994-0": "2026-12-05",
+  "10.1038/d41586-026-03995-z": "2026-12-11",
   "10.1038/d41586-026-03996-y": "2026-12-09",
   "10.1038/d41586-026-03997-x": "2026-12-09",
   "10.1038/d41586-026-04001-2": "2026-12-07",
@@ -975,7 +979,10 @@
   "10.1038/d41586-026-04041-8": "2026-12-10",
   "10.1038/d41586-026-04042-7": "2026-12-10",
   "10.1038/d41586-026-04049-0": "2026-12-10",
+  "10.1038/d41586-026-04061-4": "2026-12-11",
+  "10.1038/d41586-026-04062-3": "2026-12-11",
   "10.1038/d41586-026-04063-2": "2026-12-10",
+  "10.1038/d41586-026-04071-2": "2026-12-11",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -1004,6 +1011,7 @@
   "10.1038/s41563-026-02807-z": "2026-12-05",
   "10.1038/s41563-026-02808-y": "2026-11-20",
   "10.1038/s41563-026-02820-2": "2026-12-08",
+  "10.1038/s41563-026-02825-x": "2026-12-11",
   "10.1038/s41563-026-02827-9": "2026-11-25",
   "10.1038/s41563-026-02835-9": "2026-12-09",
   "10.1038/s41563-026-02836-8": "2026-12-05",
@@ -1056,6 +1064,7 @@
   "10.1038/s41586-026-11503-6": "2026-12-05",
   "10.1038/s41586-026-11508-1": "2026-12-08",
   "10.1038/s41586-026-11515-2": "2026-12-07",
+  "10.1038/s41586-026-11528-x": "2026-12-11",
   "10.1038/s41586-026-11529-w": "2026-12-10",
   "10.1038/s41587-026-03297-9": "2026-10-27",
   "10.1038/s41587-026-03317-8": "2026-10-27",
@@ -20084,6 +20093,58 @@
    "summary_source": "abstract",
    "title": "Key determinants of T cell epitope recognition revealed by TCR specificity profiles"
   },
+  "10.1038/s41592-026-03330-4": {
+   "abstract": null,
+   "article_type": "Resource",
+   "doi": "10.1038/s41592-026-03330-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-11",
+   "link": "https://www.nature.com/articles/s41592-026-03330-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": null,
+   "summary_source": null,
+   "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training"
+  },
   "10.1038/s41592-026-03332-2": {
    "abstract": null,
    "article_type": "Article",
@@ -20308,6 +20369,58 @@
    "summary_source": "abstract",
    "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing"
   },
+  "10.1038/s41592-026-03366-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03366-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-11",
+   "link": "https://www.nature.com/articles/s41592-026-03366-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": null,
+   "summary_source": null,
+   "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data"
+  },
   "10.1038/s41592-026-03376-4": {
    "abstract": null,
    "article_type": "Article",
@@ -20433,6 +20546,79 @@
    "summary": "Here we developed TAI-seq, a single-cell tri-omics platform simultaneously profiling Transcriptome, Accessible chromatin and full-length Immune repertoire.",
    "summary_source": "abstract",
    "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq"
+  },
+  "10.1038/s41592-026-03388-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03388-0",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://www.nature.com/articles/s41592-026-03388-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03388-0/MediaObjects/41592_2026_3388_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": null,
+   "summary_source": null,
+   "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells"
+  },
+  "10.1038/s41592-026-03392-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03392-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-11",
+   "link": "https://www.nature.com/articles/s41592-026-03392-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": null,
+   "summary_source": null,
+   "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery"
   },
   "10.1056/nejmoa2506756": {
    "abstract": null,
@@ -28789,6 +28975,27 @@
    "summary_source": "abstract",
    "title": "Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes"
   },
+  "10.1093/bioinformatics/btag910": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag910",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag910",
+   "pmcid": null,
+   "pmid": "43168463",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": "Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies.",
+   "summary_source": "abstract",
+   "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework"
+  },
   "10.1093/bioinformatics/btag911": {
    "abstract": null,
    "article_type": "journal-article",
@@ -28873,6 +29080,27 @@
    "summary_source": "abstract",
    "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models"
   },
+  "10.1093/bioinformatics/btag920": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag920",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag920",
+   "pmcid": null,
+   "pmid": "43170656",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": "Training converges to the same checkpoint across repeats within a fixed environment, and inference reaches the same classification decisions and performance metrics across operating system, install method, and device within a fixed instruction-set architecture; reproducibility does not extend…",
+   "summary_source": "abstract",
+   "title": "muat : portable transformer-based method for tumour classification and representation learning from somatic variants"
+  },
   "10.1093/bioinformatics/btag921": {
    "abstract": null,
    "article_type": "journal-article",
@@ -28915,6 +29143,27 @@
    "summary_source": "abstract",
    "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations"
   },
+  "10.1093/bioinformatics/btag923": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag923",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag923",
+   "pmcid": null,
+   "pmid": "43170664",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": "Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation.",
+   "summary_source": "abstract",
+   "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs"
+  },
   "10.1093/bioinformatics/btag926": {
    "abstract": null,
    "article_type": "journal-article",
@@ -28935,6 +29184,90 @@
    "summary": "These results demonstrate the potential of knowledge graph-grounded AI agents to accelerate hypothesis-driven biomedical research.",
    "summary_source": "abstract",
    "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery"
+  },
+  "10.1093/bioinformatics/btag927": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag927",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag927",
+   "pmcid": null,
+   "pmid": "43168465",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": "Perturbation data analyses of two public perturbation datasets show that calibrated cell-wise and mixed-model analyses finds more significant genes than pseudobulk methods.",
+   "summary_source": "abstract",
+   "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies"
+  },
+  "10.1093/bioinformatics/btag932": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag932",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag932",
+   "pmcid": null,
+   "pmid": "43170639",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-11",
+   "summary": "We present GCNHNDA, a dual-graph collaborative learning framework that couples tsRNA sequence semantics with spectral-domain hard negative sampling to reliably uncover potential tsRNA-disease associations.",
+   "summary_source": "abstract",
+   "title": "Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling"
+  },
+  "10.1093/bioinformatics/btag933": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag933",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag933",
+   "pmcid": null,
+   "pmid": "43168458",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-10",
+   "summary": "We present CAFT, a powerful, robust, and efficient approach for compositional differential abundance analysis.",
+   "summary_source": "abstract",
+   "title": "CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells"
+  },
+  "10.1093/bioinformatics/btag935": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag935",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://doi.org/10.1093/bioinformatics/btag935",
+   "pmcid": null,
+   "pmid": "43168461",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-10",
+   "summary": "We present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules.",
+   "summary_source": "abstract",
+   "title": "RPcontact: improving RNA-protein contact prediction using language models"
   },
   "10.1126/science.adq6530": {
    "abstract": null,
@@ -30901,7 +31234,7 @@
    "licence": null,
    "licence_checked": "2026-11-20",
    "link": "https://www.science.org/doi/abs/10.1126/science.aef8963?af=R",
-   "pmcid": null,
+   "pmcid": "PMC13862206",
    "pmid": "43056455",
    "preview": null,
    "preview_tried": true,
@@ -32182,7 +32515,7 @@
    "licence": null,
    "licence_checked": "2026-11-13",
    "link": "https://www.science.org/doi/abs/10.1126/science.aej7530?af=R",
-   "pmcid": null,
+   "pmcid": "PMC13860445",
    "pmid": "43019433",
    "preview": null,
    "preview_tried": true,
