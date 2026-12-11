@@ -964,6 +964,7 @@
   "10.1038/d41586-026-04006-x": "2026-12-08",
   "10.1038/d41586-026-04007-w": "2026-12-08",
   "10.1038/d41586-026-04008-9": "2026-12-08",
+  "10.1038/d41586-026-04009-8": "2026-12-11",
   "10.1038/d41586-026-04011-0": "2026-12-08",
   "10.1038/d41586-026-04017-8": "2026-12-09",
   "10.1038/d41586-026-04018-7": "2026-12-09",
@@ -4402,12 +4403,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01399-1?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43166479",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This patient-similarity-based modeling framework distills complex clinicogenomic data into context-specific information that may augment clinician judgment and provides a foundation for an actively learning, patient-centered precision oncology platform.",
+   "summary_source": "abstract",
    "title": "Learning patient similarity from tumor genomics for precision oncology"
   },
   "10.1016/j.cell.2026.11.018": {
@@ -4507,12 +4508,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01406-6?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43166480",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we identify metabolites associated with catecholamine metabolism as sensitizers of cuproptosis in cancer cells and tumors.",
+   "summary_source": "abstract",
    "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy"
   },
   "10.1016/j.stem.2026.09.005": {
@@ -5888,12 +5889,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00380-2?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43166483",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we propose an in vitro model of intestinal neuroimmune crosstalk by co-culturing human induced pluripotent stem cell (iPSC)-derived EN and IMAC on a custom-designed microfluidic chip.",
+   "summary_source": "abstract",
    "title": "A simplified human in vitro model of the intestinal neuroimmune crosstalk-on-chip using iPSC-derived enteric neurons and intestinal macrophage-like cells"
   },
   "10.1016/j.stemcr.2026.103170": {
@@ -5909,12 +5910,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00381-4?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43166484",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We developed a patient-derived mesenchymal stem cell (MSC)-chondrocyte organoid platform to model inflammatory responses and support therapeutic screening.",
+   "summary_source": "abstract",
    "title": "Patient-derived mesenchymal stem cell-chondrocyte organoids for osteoarthritis modeling and drug discovery"
   },
   "10.1016/s0140-6736(26)00754-3": {
@@ -6142,6 +6143,27 @@
    "summary": "Britain's HPV vaccination programme has driven a dramatic decline in HPV-16/18 prevalence and WHO cervical cancer elimination targets might be achievable overall if this is sustained.",
    "summary_source": "abstract",
    "title": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal)"
+  },
+  "10.1016/s0140-6736(26)01562-x": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)01562-x",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "The Lancet",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "licence_checked": "2026-12-11",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01562-X/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "43057277",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-19",
+   "summary": "SMV with R21 reduced malaria prevalence in both settings.",
+   "summary_source": "abstract",
+   "title": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial"
   },
   "10.1016/s0140-6736(26)01599-0": {
    "abstract": null,
@@ -6583,6 +6605,27 @@
    "summary": "In this non-randomised registry analysis of patients with left main coronary artery disease, there was no statistically detectable difference in all-cause mortality between PCI and CABG.",
    "summary_source": "abstract",
    "title": "Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry"
+  },
+  "10.1016/s0140-6736(26)02140-9": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)02140-9",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-11",
+   "journal": "The Lancet",
+   "licence": null,
+   "licence_checked": "2026-12-11",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02140-9/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "43003106",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-09",
+   "summary": "In participants with obesity with established cardiovascular disease or chronic kidney disease or at increased risk of cardiovascular disease, survodutide was not associated with increased risk for the primary composite endpoint of death from cardiovascular causes, non-fatal stroke, non-fatal…",
+   "summary_source": "abstract",
+   "title": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial"
   },
   "10.1038/s41563-026-02724-1": {
    "abstract": null,
@@ -12558,15 +12601,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11224-w",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Genetic mosaics show how Vegfr2KO ECs compete with wild-type cells during angiogenesis.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Vegfr2KO ECs grow and become dominant in veins and their subsequent sprouts.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig2_HTML.webp"
+    },
+    {
+     "caption": "scRNA-seq analysis of ECs after the acute loss of VEGFR2 signalling.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig3_HTML.webp"
+    },
+    {
+     "caption": "scRNA-seq analysis of ECs after long-term deletion of Vegfr2.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig4_HTML.webp"
+    },
+    {
+     "caption": "VEGFR1 and VEGFR3 differentially compensate for the absence of VEGFR2 during angiogenesis.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Ratiometric analysis of the expansion and mobilization of Vegfr2KO and wild-type cells.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Pulse-chase analysis of Vegfr2KO ECs from E10.5 to P7.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Cellular digital mapping and heatmap generation.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851613.1/41586_2026_11224_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-11",
    "first_seen": "2026-11-04",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-11-07",
    "link": "https://www.nature.com/articles/s41586-026-11224-w",
-   "pmcid": null,
+   "pmcid": "PMC13851613",
    "pmid": "42983084",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11224-w/MediaObjects/41586_2026_11224_Fig1_HTML.png",
    "preview_tried": true,
@@ -14952,15 +15036,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11310-z",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Propagation of finite-amplitude waves in a pipe at a given time instant.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig1_HTML.webp"
+    },
+    {
+     "caption": "P–v thermodynamic diagram of D6 in reduced variables.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig2_HTML.webp"
+    },
+    {
+     "caption": "T–s diagram of D6 in reduced variables with the initial states of the experiments.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Pressure and wave speed for a classical (test 1) and a nonclassical (test 2) rarefaction.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig4_HTML.webp"
+    },
+    {
+     "caption": "The ASTER Ludwieg tube.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig5_ESM.webp"
+    },
+    {
+     "caption": "Homogeneity of the fluid temperature in the charge tube.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Pressure and temperature recordings during the heating process.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Gas chromatograms of D6 samples.",
+     "label": "Extended Data Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851592.1/41586_2026_11310_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-11",
    "first_seen": "2026-12-03",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-03",
    "link": "https://www.nature.com/articles/s41586-026-11310-z",
-   "pmcid": null,
+   "pmcid": "PMC13851592",
    "pmid": "43127045",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11310-z/MediaObjects/41586_2026_11310_Fig1_HTML.png",
    "preview_tried": true,
@@ -20371,15 +20496,31 @@
    "abstract": null,
    "article_type": null,
    "doi": "10.1056/nejmoa2600885",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "CONSORT diagram of screening, enrollment, randomization, and follow-up.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855018.1/nihms-2219732-f0002.webp"
+    },
+    {
+     "caption": "V. cholerae infection and shedding",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855018.1/nihms-2219732-f0003.webp"
+    },
+    {
+     "caption": "Effect of azithromycin vs. placebo on antimicrobial resistance gene class abundance in the fecal microbiome",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855018.1/nihms-2219732-f0004.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-10",
    "journal": "New England Journal of Medicine",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-12-10",
    "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue",
-   "pmcid": null,
+   "pmcid": "PMC13855018",
    "pmid": "43159668",
    "preview": null,
    "preview_tried": true,
@@ -27574,15 +27715,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag859",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Detailed architecture of HARP-RPA.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855206.1/btag859f1.webp"
+    },
+    {
+     "caption": "Dataset coverage of PRA310 and PRA201.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855206.1/btag859f2.webp"
+    },
+    {
+     "caption": "Binding free-energy distributions across folds.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855206.1/btag859f3.webp"
+    },
+    {
+     "caption": "Post hoc hard-case sensitivity on PRA201.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855206.1/btag859f4.webp"
+    },
+    {
+     "caption": "Structural mapping of residue-level interface readout weights.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855206.1/btag859f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-11",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag859",
-   "pmcid": null,
+   "pmcid": "PMC13855206",
    "pmid": "43081926",
    "preview": null,
    "preview_tried": true,
@@ -28049,15 +28216,46 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag882",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Conceptual architecture and analytical scope of R2DI.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f1.webp"
+    },
+    {
+     "caption": "Taxonomic ecological transition dynamics resolved by R2DI.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f2.webp"
+    },
+    {
+     "caption": "Functional ecological transition dynamics resolved by R2DI.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f3.webp"
+    },
+    {
+     "caption": "Cross-representation concordance of R2DI ecological transition metrics.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f4.webp"
+    },
+    {
+     "caption": "Paired shifts in transition thresholds between taxonomic and functional representations.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f5.webp"
+    },
+    {
+     "caption": "Sensitivity of R2DI transition dynamics to sampling, environmental context and geographical resolution.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855201.1/btag882f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-11",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag882",
-   "pmcid": null,
+   "pmcid": "PMC13855201",
    "pmid": "43109756",
    "preview": null,
    "preview_tried": true,
@@ -29759,12 +29957,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165659",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These findings collectively uncover a BAP1 mutation-driven tumor-to-brainstem communication axis.",
+   "summary_source": "abstract",
    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers"
   },
   "10.1126/science.aed2525": {
@@ -29801,12 +29999,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165666",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our findings define NLP7-CPK-TOR circuitry as a missing link in nitrate-accelerated shoot growth and functions, which are central to crop productivity and ecosystem sustainability.",
+   "summary_source": "abstract",
    "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth"
   },
   "10.1126/science.aed3065": {
@@ -29948,12 +30146,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165681",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These opposing strategies preserved lifetime fitness, suggesting that context-dependent reproductive plasticity over the life course can rescue the fitness consequences of early-life hardship.",
+   "summary_source": "abstract",
    "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal"
   },
   "10.1126/science.aed8207": {
@@ -30116,12 +30314,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165665",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Encapsulated 1-square centimeter devices also demonstrated stable power output with an average performance ratio of 0.98 during 8 months of outdoor operation on a rooftop test field in Berlin, Germany.",
+   "summary_source": "abstract",
    "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics"
   },
   "10.1126/science.aee2641": {
@@ -30368,12 +30566,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165660",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We present a systematic assessment of these foodstuffs, including radiocarbon dating results, starch-grain analysis, lipid residues, compound-specific stable isotopes (δ13C), micromorphology, microcomputed tomography, and scanning electron microscopy.",
+   "summary_source": "abstract",
    "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon"
   },
   "10.1126/science.aee9889": {
@@ -30578,12 +30776,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165657",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We report a chemical recycling method for dynamic poly(disulfide)s that applies carbon dioxide (CO2) as a chemical fuel to shift the dynamic polymeric equilibrium.",
+   "summary_source": "abstract",
    "title": "CO2-driven chemical recycling of dynamic polymers"
   },
   "10.1126/science.aef5175": {
@@ -30830,12 +31028,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165682",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "A computational model of meta-level decision-making accurately captured these patterns, uncovering the principles by which humans rationally adapt planning strategies to task demands.",
+   "summary_source": "abstract",
    "title": "Meta–decision-making in hierarchical planning"
   },
   "10.1126/science.aeg1821": {
@@ -30998,12 +31196,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165661",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "To demonstrate its practical utility, we fabricated a transparent, dual-modal, wearable sensor integrating continuous blood pressure monitoring through piezoelectricity with photoplethysmographic peripheral oxygen saturation detection, enabling high-fidelity physiological tracking.",
+   "summary_source": "abstract",
    "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity"
   },
   "10.1126/science.aeg6779": {
@@ -31334,12 +31532,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165676",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These findings identify a neural correlate of combinatorial reasoning and reveal how the brain supports real-time analysis of complex problems such as economic decisions.",
+   "summary_source": "abstract",
    "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex"
   },
   "10.1126/science.aeh5214": {
@@ -31586,12 +31784,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165664",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These results show that modular FBEB units can be hierarchically assembled to extend metabolic redox capacity.",
+   "summary_source": "abstract",
    "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction"
   },
   "10.1126/science.aei0940": {
@@ -31838,12 +32036,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165685",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our findings reveal epithelial and stromal sex hormone-regulated programs governing tissue homeostasis and suggest pharmacological and/or dietary modulation of ferroptosis as a therapeutic strategy for prostate cancer.",
+   "summary_source": "abstract",
    "title": "Androgen deprivation induces prostate epithelial ferroptosis"
   },
   "10.1126/science.aei8950": {
@@ -31901,12 +32099,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165656",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Guided by this insight, we developed a Raptor-targeting antisense oligonucleotide that reversed seizures, restored cognition, and extended lifespan in Depdc5-deficient mice, establishing next-generation disease-modifying strategies.",
+   "summary_source": "abstract",
    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease"
   },
   "10.1126/science.aej1765": {
@@ -32006,12 +32204,12 @@
    "licence_checked": "2026-12-10",
    "link": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43165658",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-10",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This mechanism offers a route to spectrally robust photonic and wave-based devices.",
+   "summary_source": "abstract",
    "title": "Geometric-phase resonators"
   },
   "10.1126/science.aek2102": {
