@@ -20138,12 +20138,12 @@
    "licence_checked": "2026-12-11",
    "link": "https://www.nature.com/articles/s41592-026-03330-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43173295",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-11",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce PennPRS ( https://pennprs.org ), a scalable cloud computing platform for online PRS model training integrating advanced methodologies with robust engineering to provide a no-coding experience for a broad user base.",
+   "summary_source": "abstract",
    "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training"
   },
   "10.1038/s41592-026-03332-2": {
@@ -20414,12 +20414,12 @@
    "licence_checked": "2026-12-11",
    "link": "https://www.nature.com/articles/s41592-026-03366-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43173294",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03366-6/MediaObjects/41592_2026_3366_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-11",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We demonstrate that RNA colocalization patterns dynamically reorganize during embryonic development and adaptively rewire upon physiological perturbations.",
+   "summary_source": "abstract",
    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data"
   },
   "10.1038/s41592-026-03376-4": {
@@ -20561,12 +20561,12 @@
    "licence_checked": "2026-12-11",
    "link": "https://www.nature.com/articles/s41592-026-03388-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43173293",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03388-0/MediaObjects/41592_2026_3388_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-11",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce deep learning-enabled label-free multimodal volumetric imaging (DL-LMVI), which concurrently maps motion, redox metabolism and molecular composition in three dimensions.",
+   "summary_source": "abstract",
    "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells"
   },
   "10.1038/s41592-026-03392-4": {
@@ -20613,12 +20613,12 @@
    "licence_checked": "2026-12-11",
    "link": "https://www.nature.com/articles/s41592-026-03392-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43173296",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03392-4/MediaObjects/41592_2026_3392_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-11",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present a major expansion of the ProteomeTools dataset, comprising over 977,000 synthetic peptides, covering 22 PTM-residue combinations.",
+   "summary_source": "abstract",
    "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery"
   },
   "10.1056/nejmoa2506756": {
