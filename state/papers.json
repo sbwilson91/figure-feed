@@ -982,6 +982,7 @@
   "10.1038/d41586-026-04061-4": "2026-12-11",
   "10.1038/d41586-026-04062-3": "2026-12-11",
   "10.1038/d41586-026-04063-2": "2026-12-10",
+  "10.1038/d41586-026-04068-x": "2026-12-12",
   "10.1038/d41586-026-04071-2": "2026-12-11",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
@@ -27384,15 +27385,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag842",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Architecture of the PhenoEncoder.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857544.1/btag842f1.webp"
+    },
+    {
+     "caption": "Overview of the experimental setup.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857544.1/btag842f2.webp"
+    },
+    {
+     "caption": "Architecture of the prototype model.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857544.1/btag842f3.webp"
+    },
+    {
+     "caption": "Visualizations of the Mice Protein Expression Dataset embedded by the baseline autoencoders.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857544.1/btag842f4.webp"
+    },
+    {
+     "caption": "Visualizations of the Mice Protein Expression Dataset embedded by the PhenoEncoder prototype.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857544.1/btag842f5.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-08",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-08",
    "link": "https://doi.org/10.1093/bioinformatics/btag842",
-   "pmcid": null,
+   "pmcid": "PMC13857544",
    "pmid": "43152663",
    "preview": null,
    "preview_tried": true,
@@ -27832,15 +27859,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag856",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Example of memory prefetch.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857541.1/btag856f1.webp"
+    },
+    {
+     "caption": "Mapping accuracy measured on simulated reads.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857541.1/btag856f2.webp"
+    },
+    {
+     "caption": "Speed and peak memory on real data.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857541.1/btag856f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-12",
    "first_seen": "2026-11-24",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-24",
    "link": "https://doi.org/10.1093/bioinformatics/btag856",
-   "pmcid": null,
+   "pmcid": "PMC13857541",
    "pmid": "43076048",
    "preview": null,
    "preview_tried": true,
@@ -28276,15 +28319,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag872",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Benchmark comparison of pdb_cpp with pdb_numpy, Biopython, Biotite, Gemmi and OpenStructure for eight common structure-analysis operations on a small structure (1Y0M, 648 atoms), a medium structure (2MUS, 21 984 atoms)…",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862475.1/btag872f1.webp"
+    },
+    {
+     "caption": "pdb_cpp Python workflow example.",
+     "label": "Listing 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862475.1/btag872f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-12",
    "first_seen": "2026-11-26",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-26",
    "link": "https://doi.org/10.1093/bioinformatics/btag872",
-   "pmcid": null,
+   "pmcid": "PMC13862475",
    "pmid": "43087146",
    "preview": null,
    "preview_tried": true,
