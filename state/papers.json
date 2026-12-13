@@ -28018,15 +28018,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag861",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Bayesian inference of the phylogenetic root shape for the butterfly dataset described in the Experiments section.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863393.1/btag861f1.webp"
+    },
+    {
+     "caption": "Computational scaling against the tree size and landmarks.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863393.1/btag861f4.webp"
+    },
+    {
+     "caption": "Inference of parameters and ancestral states for butterfly shapes.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863393.1/btag861f2.webp"
+    },
+    {
+     "caption": "Avian beak example.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863393.1/btag861f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-13",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag861",
-   "pmcid": null,
+   "pmcid": "PMC13863393",
    "pmid": "43081918",
    "preview": null,
    "preview_tried": true,
@@ -28108,15 +28129,46 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag864",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Transcript variants.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f1.webp"
+    },
+    {
+     "caption": "Overview of the Pathway-Transformer framework.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f2.webp"
+    },
+    {
+     "caption": "Classification of ER (left) and PR (right) status using transcript variants.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f3.webp"
+    },
+    {
+     "caption": "ER (left) and PR (right) status prediction using integrated pathways.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f4.webp"
+    },
+    {
+     "caption": "Attention heatmap highlighting putative gene–gene interactions.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f5.webp"
+    },
+    {
+     "caption": "Ablation study.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863417.1/btag864f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-13",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag864",
-   "pmcid": null,
+   "pmcid": "PMC13863417",
    "pmid": "43081947",
    "preview": null,
    "preview_tried": true,
@@ -28907,15 +28959,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag904",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "imprintomeR workflow and representative views of imprinting disturbance at sample, locus and probe level.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863377.1/btag904f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-13",
    "first_seen": "2026-12-03",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-03",
    "link": "https://doi.org/10.1093/bioinformatics/btag904",
-   "pmcid": null,
+   "pmcid": "PMC13863377",
    "pmid": "43122960",
    "preview": null,
    "preview_tried": true,
