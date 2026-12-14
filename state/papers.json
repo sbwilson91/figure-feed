@@ -28959,15 +28959,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag900",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "PyTube workflow, implementation concordance, and runtime benchmarking.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863834.1/btag900f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-14",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag900",
-   "pmcid": null,
+   "pmcid": "PMC13863834",
    "pmid": "43108761",
    "preview": null,
    "preview_tried": true,
