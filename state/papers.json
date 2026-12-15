@@ -1074,6 +1074,7 @@
   "10.1038/s41586-026-11508-1": "2026-12-08",
   "10.1038/s41586-026-11515-2": "2026-12-07",
   "10.1038/s41586-026-11517-0": "2026-12-14",
+  "10.1038/s41586-026-11525-0": "2026-12-15",
   "10.1038/s41586-026-11527-y": "2026-12-14",
   "10.1038/s41586-026-11528-x": "2026-12-11",
   "10.1038/s41586-026-11529-w": "2026-12-10",
@@ -4550,12 +4551,12 @@
    "licence_checked": "2026-12-14",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01408-X?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43186661",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-14",
-   "summary": null,
-   "summary_source": null,
+   "summary": "In conclusion, a common variant in the human ketone body receptor results in impaired adipocyte function and adversely impacts systemic lipid and glucose metabolism, highlighting the importance of HCAR2 signaling in adipocytes for the maintenance of metabolic health.",
+   "summary_source": "abstract",
    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction"
   },
   "10.1016/j.stem.2026.09.005": {
@@ -7619,12 +7620,12 @@
    "licence_checked": "2026-12-14",
    "link": "https://www.nature.com/articles/s41563-026-02821-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43187687",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02821-1/MediaObjects/41563_2026_2821_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-14",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present CMOS-compatible Ru:Pt/HfO2/Pt memristors that operate stably in the 0.1-10 μS conductance regime.",
+   "summary_source": "abstract",
    "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays"
   },
   "10.1038/s41563-026-02826-w": {
@@ -20332,12 +20333,12 @@
    "licence_checked": "2026-12-14",
    "link": "https://www.nature.com/articles/s41592-026-03354-w",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43187729",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03354-w/MediaObjects/41592_2026_3354_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-14",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our study presents a Bayesian approach to barcode-based projection mapping, offering a general solution for the statistical analysis of this class of data.",
+   "summary_source": "abstract",
    "title": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping"
   },
   "10.1038/s41592-026-03358-6": {
@@ -20431,12 +20432,12 @@
    "licence_checked": "2026-12-14",
    "link": "https://www.nature.com/articles/s41592-026-03364-8",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43187730",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03364-8/MediaObjects/41592_2026_3364_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-14",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we develop CodonPrime, a prime-editing framework that exploits codon degeneracy surrounding a mutation site to substantially expand its targeting set of pegRNAs.",
+   "summary_source": "abstract",
    "title": "Massively parallel analysis of coding mutations with CodonPrime"
   },
   "10.1038/s41592-026-03365-7": {
@@ -26763,15 +26764,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag818",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "A Levenshtein Automaton for the pattern “ACGT” with edit-distance threshold 2.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869451.1/btag818f1.webp"
+    },
+    {
+     "caption": "Overview of the AutoFFinder pipeline.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869451.1/btag818f2.webp"
+    },
+    {
+     "caption": "Runtimes of edit-distance search.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869451.1/btag818f3.webp"
+    },
+    {
+     "caption": "Benchmarking CRISPR/Cas9 off-target search performance.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869451.1/btag818f4.webp"
+    }
+   ],
+   "figures_added": "2026-12-15",
    "first_seen": "2026-11-11",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-11",
    "link": "https://doi.org/10.1093/bioinformatics/btag818",
-   "pmcid": null,
+   "pmcid": "PMC13869451",
    "pmid": "43009202",
    "preview": null,
    "preview_tried": true,
@@ -28608,15 +28630,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag873",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Research motivation and conceptual overview of PathDUET.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866652.1/btag873f1.webp"
+    },
+    {
+     "caption": "Detailed model architecture and data flow of PathDUET.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866652.1/btag873f2.webp"
+    },
+    {
+     "caption": "Pre- and post-intervention ICG-related imbalance scores on LGG and THCA.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866652.1/btag873f3.webp"
+    },
+    {
+     "caption": "LGG case study.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866652.1/btag873f4a.webp"
+    },
+    {
+     "caption": "Continued.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866652.1/btag873f4b.webp"
+    }
+   ],
+   "figures_added": "2026-12-15",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag873",
-   "pmcid": null,
+   "pmcid": "PMC13866652",
    "pmid": "43108475",
    "preview": null,
    "preview_tried": true,
@@ -28849,15 +28897,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag887",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Graph representations of five different kink-turn motifs.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868261.1/btag887f1.webp"
+    },
+    {
+     "caption": "Drawings for the following descriptor predicates: (a) 1–2: tSS.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868261.1/btag887f2.webp"
+    },
+    {
+     "caption": "Leftmost upper part of the heatmap of all the pairwise 3D comparisons of loops predicted as kink-turns on the evaluation dataset with the best descriptor (in terms of MCC), the 6th one.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868261.1/btag887f3.webp"
+    },
+    {
+     "caption": "3D alignment of IL_1U63_003 in green, IL_2HW8_001 in blue, IL_3U4M_003 in orange and IL_9DFE_086 in red.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868261.1/btag887f4.webp"
+    },
+    {
+     "caption": "3D alignment of IL_4LFB_055 in red, IL_8P9A_254 in orange with two true positive sheared occurrences, IL_8P9A_244 in blue and IL_4WF9_001 in green.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868261.1/btag887f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-15",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag887",
-   "pmcid": null,
+   "pmcid": "PMC13868261",
    "pmid": "43108769",
    "preview": null,
    "preview_tried": true,
@@ -29059,15 +29133,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag898",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the analysis pipeline.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868258.1/btag898f1.webp"
+    },
+    {
+     "caption": "Benchmark comparing GENETH’OFF with three GUIDE-seq analysis workflows across four datasets (B2M, TRAC, VEGFA site2, and VEGFA site3).",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13868258.1/btag898f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-15",
    "first_seen": "2026-12-01",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-01",
    "link": "https://doi.org/10.1093/bioinformatics/btag898",
-   "pmcid": null,
+   "pmcid": "PMC13868258",
    "pmid": "43113354",
    "preview": null,
    "preview_tried": true,
@@ -29633,6 +29718,27 @@
    "summary": "We present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules.",
    "summary_source": "abstract",
    "title": "RPcontact: improving RNA-protein contact prediction using language models"
+  },
+  "10.1093/bioinformatics/btag940": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag940",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-15",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-15",
+   "link": "https://doi.org/10.1093/bioinformatics/btag940",
+   "pmcid": null,
+   "pmid": "43187047",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-14",
+   "summary": "We present ToxKAN, an adverse outcome pathway (AOP)-guided Kolmogorov-Arnold framework that integrates chemical structures and gene expression profiles for mechanistic drug toxicity prediction.",
+   "summary_source": "abstract",
+   "title": "ToxKAN: A Knowledge-Guided Kolmogorov-Arnold Framework for Mechanistic Drug Toxicity Prediction"
   },
   "10.1126/science.adq6530": {
    "abstract": null,
