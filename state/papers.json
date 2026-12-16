@@ -776,11 +776,14 @@
   "10.1038/d41586-026-03684-x": "2026-11-16",
   "10.1038/d41586-026-03685-w": "2026-12-03",
   "10.1038/d41586-026-03686-9": "2026-12-03",
+  "10.1038/d41586-026-03687-8": "2026-12-16",
   "10.1038/d41586-026-03688-7": "2026-12-09",
   "10.1038/d41586-026-03689-6": "2026-11-19",
+  "10.1038/d41586-026-03690-z": "2026-12-16",
   "10.1038/d41586-026-03691-y": "2026-12-11",
   "10.1038/d41586-026-03693-w": "2026-11-26",
   "10.1038/d41586-026-03698-5": "2026-12-09",
+  "10.1038/d41586-026-03701-z": "2026-12-16",
   "10.1038/d41586-026-03705-9": "2026-11-13",
   "10.1038/d41586-026-03706-8": "2026-11-17",
   "10.1038/d41586-026-03707-7": "2026-11-17",
@@ -893,6 +896,9 @@
   "10.1038/d41586-026-03853-y": "2026-11-26",
   "10.1038/d41586-026-03854-x": "2026-11-26",
   "10.1038/d41586-026-03855-w": "2026-12-10",
+  "10.1038/d41586-026-03856-9": "2026-12-16",
+  "10.1038/d41586-026-03857-8": "2026-12-16",
+  "10.1038/d41586-026-03861-y": "2026-12-16",
   "10.1038/d41586-026-03868-5": "2026-12-03",
   "10.1038/d41586-026-03872-9": "2026-11-26",
   "10.1038/d41586-026-03874-7": "2026-11-27",
@@ -936,6 +942,8 @@
   "10.1038/d41586-026-03930-2": "2026-12-05",
   "10.1038/d41586-026-03931-1": "2026-12-03",
   "10.1038/d41586-026-03933-z": "2026-12-09",
+  "10.1038/d41586-026-03936-w": "2026-12-16",
+  "10.1038/d41586-026-03955-7": "2026-12-16",
   "10.1038/d41586-026-03956-6": "2026-12-09",
   "10.1038/d41586-026-03959-3": "2026-12-05",
   "10.1038/d41586-026-03960-w": "2026-12-07",
@@ -954,6 +962,7 @@
   "10.1038/d41586-026-03977-1": "2026-12-08",
   "10.1038/d41586-026-03978-0": "2026-12-07",
   "10.1038/d41586-026-03979-z": "2026-12-16",
+  "10.1038/d41586-026-03981-5": "2026-12-16",
   "10.1038/d41586-026-03982-4": "2026-12-16",
   "10.1038/d41586-026-03983-3": "2026-12-08",
   "10.1038/d41586-026-03984-2": "2026-12-14",
@@ -991,7 +1000,9 @@
   "10.1038/d41586-026-04040-9": "2026-12-16",
   "10.1038/d41586-026-04041-8": "2026-12-10",
   "10.1038/d41586-026-04042-7": "2026-12-10",
+  "10.1038/d41586-026-04043-6": "2026-12-16",
   "10.1038/d41586-026-04044-5": "2026-12-16",
+  "10.1038/d41586-026-04047-2": "2026-12-16",
   "10.1038/d41586-026-04049-0": "2026-12-10",
   "10.1038/d41586-026-04052-5": "2026-12-16",
   "10.1038/d41586-026-04061-4": "2026-12-11",
@@ -1001,6 +1012,9 @@
   "10.1038/d41586-026-04068-x": "2026-12-12",
   "10.1038/d41586-026-04069-w": "2026-12-16",
   "10.1038/d41586-026-04071-2": "2026-12-11",
+  "10.1038/d41586-026-04074-z": "2026-12-16",
+  "10.1038/d41586-026-04075-y": "2026-12-16",
+  "10.1038/d41586-026-04076-x": "2026-12-16",
   "10.1038/d41586-026-04079-8": "2026-12-14",
   "10.1038/d41586-026-04081-0": "2026-12-16",
   "10.1038/d41586-026-04086-9": "2026-12-16",
@@ -1008,8 +1022,13 @@
   "10.1038/d41586-026-04088-7": "2026-12-16",
   "10.1038/d41586-026-04089-6": "2026-12-16",
   "10.1038/d41586-026-04090-z": "2026-12-14",
+  "10.1038/d41586-026-04102-y": "2026-12-16",
+  "10.1038/d41586-026-04104-w": "2026-12-16",
   "10.1038/d41586-026-04108-6": "2026-12-16",
+  "10.1038/d41586-026-04111-x": "2026-12-16",
+  "10.1038/d41586-026-04131-7": "2026-12-16",
   "10.1038/d41586-026-04137-1": "2026-12-16",
+  "10.1038/d41586-026-04138-0": "2026-12-16",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -1073,8 +1092,10 @@
   "10.1038/s41586-026-11319-4": "2026-12-01",
   "10.1038/s41586-026-11337-2": "2026-10-31",
   "10.1038/s41586-026-11350-5": "2026-11-03",
+  "10.1038/s41586-026-11366-x": "2026-12-16",
   "10.1038/s41586-026-11374-x": "2026-12-09",
   "10.1038/s41586-026-11375-w": "2026-11-10",
+  "10.1038/s41586-026-11378-7": "2026-12-16",
   "10.1038/s41586-026-11388-5": "2026-11-19",
   "10.1038/s41586-026-11396-5": "2026-12-03",
   "10.1038/s41586-026-11403-9": "2026-11-25",
@@ -15352,6 +15373,53 @@
    "summary_source": "abstract",
    "title": "Sustainable cement production via a liquid-phase pathway"
   },
+  "10.1038/s41586-026-11314-9": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11314-9",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11314-9",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors"
+  },
   "10.1038/s41586-026-11315-8": {
    "abstract": null,
    "article_type": "Article",
@@ -16222,6 +16290,27 @@
    "summary_source": "abstract",
    "title": "Switchable Chlorine Atom Transfer Radical Reactions"
   },
+  "10.1038/s41586-026-11349-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11349-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11349-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11349-y/MediaObjects/41586_2026_11349_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang"
+  },
   "10.1038/s41586-026-11351-4": {
    "abstract": null,
    "article_type": "Article",
@@ -16657,6 +16746,27 @@
    "summary_source": "abstract",
    "title": "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis"
   },
+  "10.1038/s41586-026-11367-w": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11367-w",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11367-w",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H"
+  },
   "10.1038/s41586-026-11368-9": {
    "abstract": null,
    "article_type": "Article",
@@ -16724,6 +16834,90 @@
    "summary": "Here we introduce PEINT (protein evolution in time)-a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves over time while incorporating complex interactions between sites.",
    "summary_source": "abstract",
    "title": "A general framework for modelling realistic protein evolution in time"
+  },
+  "10.1038/s41586-026-11371-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11371-0",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11371-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Neglected carbon leakage across global metal recycling supply chains"
+  },
+  "10.1038/s41586-026-11372-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11372-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11372-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11372-z/MediaObjects/41586_2026_11372_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Reversible lignin stabilization during aqueous alkaline pulping"
+  },
+  "10.1038/s41586-026-11373-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11373-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11373-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11373-y/MediaObjects/41586_2026_11373_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease"
   },
   "10.1038/s41586-026-11377-8": {
    "abstract": null,
@@ -16818,6 +17012,48 @@
    "summary": "These findings reveal a critical link between centromeric DNA instability and PARPi response, highlighting implications for both haematologic toxicity and targeted cancer therapy.",
    "summary_source": "abstract",
    "title": "PARP inhibitors induce centromeric DNA rearrangements"
+  },
+  "10.1038/s41586-026-11381-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11381-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11381-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11381-y/MediaObjects/41586_2026_11381_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "The neuronal circuit architecture of mouse brains"
+  },
+  "10.1038/s41586-026-11382-x": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11382-x",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11382-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11382-x/MediaObjects/41586_2026_11382_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Evidence for quadruple spin-texture locking in a 2D d-wave altermagnet"
   },
   "10.1038/s41586-026-11383-w": {
    "abstract": null,
@@ -17039,6 +17275,48 @@
    "summary_source": "abstract",
    "title": "The contribution of animal pollinators to world crops"
   },
+  "10.1038/s41586-026-11390-x": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11390-x",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11390-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates"
+  },
   "10.1038/s41586-026-11391-w": {
    "abstract": null,
    "article_type": "Article",
@@ -17123,6 +17401,69 @@
    "summary_source": "abstract",
    "title": "Evidence for a charged vortex lattice in an exciton superfluid"
   },
+  "10.1038/s41586-026-11394-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11394-7",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11394-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11394-7/MediaObjects/41586_2026_11394_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing"
+  },
+  "10.1038/s41586-026-11395-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11395-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11395-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Spectral observations of Earth as a habitable exoplanet analogue"
+  },
   "10.1038/s41586-026-11397-4": {
    "abstract": null,
    "article_type": "Article",
@@ -17174,6 +17515,58 @@
    "summary": "Here we engineered a miniaturized SHANK3 transgene (miniSHANK3) that could be delivered systemically via an adeno-associated virus vector (AAV-miniSHANK3) and we evaluated its efficacy in mouse and marmoset models with SHANK3 mutations.",
    "summary_source": "abstract",
    "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism"
+  },
+  "10.1038/s41586-026-11398-3": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11398-3",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11398-3",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Computational design of a zero-radius proximity labelling enzyme"
   },
   "10.1038/s41586-026-11399-2": {
    "abstract": null,
@@ -17258,6 +17651,27 @@
    "summary": "Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexed CRISPR screens targeting 2,147 paralogue pairs across syngeneic tumour models under immune checkpoint blockade.",
    "summary_source": "abstract",
    "title": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity"
+  },
+  "10.1038/s41586-026-11405-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11405-7",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11405-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11405-7/MediaObjects/41586_2026_11405_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity"
   },
   "10.1038/s41586-026-11407-5": {
    "abstract": null,
@@ -17348,6 +17762,27 @@
    "summary_source": "abstract",
    "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells"
   },
+  "10.1038/s41586-026-11413-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11413-7",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11413-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11413-7/MediaObjects/41586_2026_11413_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity"
+  },
   "10.1038/s41586-026-11414-6": {
    "abstract": null,
    "article_type": "Article",
@@ -17416,6 +17851,90 @@
    "summary_source": "abstract",
    "title": "FGF induces reversible oligodendrocyte disease states and myelin damage"
   },
+  "10.1038/s41586-026-11416-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11416-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11416-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands"
+  },
+  "10.1038/s41586-026-11418-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11418-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11418-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cohesion establishment by CTCF and MCM3"
+  },
   "10.1038/s41586-026-11419-1": {
    "abstract": null,
    "article_type": "Article",
@@ -17458,6 +17977,163 @@
    "summary_source": "abstract",
    "title": "Rapid global growth and intensification of dengue since 1990"
   },
+  "10.1038/s41586-026-11422-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11422-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11422-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "A selective antimycobacterial agent targeting a unique site on the ribosome"
+  },
+  "10.1038/s41586-026-11424-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11424-4",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11424-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11424-4/MediaObjects/41586_2026_11424_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Architecture and assembly mechanisms of PSI–PSII megacomplexes"
+  },
+  "10.1038/s41586-026-11425-3": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11425-3",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11425-3",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa"
+  },
+  "10.1038/s41586-026-11426-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11426-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11426-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "A shortcut in Atlantic overturning"
+  },
   "10.1038/s41586-026-11427-1": {
    "abstract": null,
    "article_type": "Article",
@@ -17479,6 +18155,226 @@
    "summary_source": "abstract",
    "title": "Band-Edge-Extended Heterointerfaces for Perovskite Solar Cells and Tandems"
   },
+  "10.1038/s41586-026-11430-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11430-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11430-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes"
+  },
+  "10.1038/s41586-026-11432-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11432-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11432-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "FOS binding sites shape evolution of human activity-dependent gene programs"
+  },
+  "10.1038/s41586-026-11434-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11434-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11434-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain"
+  },
+  "10.1038/s41586-026-11437-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11437-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11437-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11437-z/MediaObjects/41586_2026_11437_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H"
+  },
+  "10.1038/s41586-026-11438-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11438-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11438-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H"
+  },
+  "10.1038/s41586-026-11440-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11440-4",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11440-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Conformational ensemble prediction for multidomain proteins and complexes"
+  },
   "10.1038/s41586-026-11441-3": {
    "abstract": null,
    "article_type": "Article",
@@ -17499,6 +18395,53 @@
    "summary": "Here we show that transcontinental telesurgery can be performed reproducibly in a prospectively defined clinical framework incorporating dedicated connectivity, continuous system monitoring, predefined contingency pathways and regulatory oversight.",
    "summary_source": "abstract",
    "title": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial"
+  },
+  "10.1038/s41586-026-11443-1": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11443-1",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11443-1",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition"
   },
   "10.1038/s41586-026-11444-0": {
    "abstract": null,
@@ -17542,6 +18485,27 @@
    "summary_source": "abstract",
    "title": "Calcium catalysed nucleophilic fluorination"
   },
+  "10.1038/s41586-026-11446-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11446-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11446-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Projected AMOC weakening linked to numerical rather than physical mixing"
+  },
   "10.1038/s41586-026-11448-w": {
    "abstract": null,
    "article_type": "Article",
@@ -17583,6 +18547,53 @@
    "summary": "Notably, the use of enantiopure allenes unlocks a new route to enantioenriched multi-substituted biaryls through our benzannulation occurring with \"memory of chirality\".",
    "summary_source": "abstract",
    "title": "Hexa-substituted benzene synthesis with non-classical carbocations"
+  },
+  "10.1038/s41586-026-11450-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41586-026-11450-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11450-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Genome-wide association study of child health and development in Japan"
   },
   "10.1038/s41586-026-11458-8": {
    "abstract": null,
