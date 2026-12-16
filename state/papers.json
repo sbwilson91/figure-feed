@@ -804,6 +804,7 @@
   "10.1038/d41586-026-03725-5": "2026-11-24",
   "10.1038/d41586-026-03726-4": "2026-12-01",
   "10.1038/d41586-026-03727-3": "2026-12-08",
+  "10.1038/d41586-026-03728-2": "2026-12-16",
   "10.1038/d41586-026-03730-8": "2026-12-07",
   "10.1038/d41586-026-03731-7": "2026-12-07",
   "10.1038/d41586-026-03732-6": "2026-12-07",
@@ -952,6 +953,7 @@
   "10.1038/d41586-026-03976-2": "2026-12-05",
   "10.1038/d41586-026-03977-1": "2026-12-08",
   "10.1038/d41586-026-03978-0": "2026-12-07",
+  "10.1038/d41586-026-03979-z": "2026-12-16",
   "10.1038/d41586-026-03983-3": "2026-12-08",
   "10.1038/d41586-026-03984-2": "2026-12-14",
   "10.1038/d41586-026-03988-y": "2026-12-07",
@@ -979,19 +981,29 @@
   "10.1038/d41586-026-04030-x": "2026-12-10",
   "10.1038/d41586-026-04033-8": "2026-12-14",
   "10.1038/d41586-026-04034-7": "2026-12-10",
+  "10.1038/d41586-026-04036-5": "2026-12-16",
   "10.1038/d41586-026-04037-4": "2026-12-14",
   "10.1038/d41586-026-04038-3": "2026-12-14",
   "10.1038/d41586-026-04039-2": "2026-12-14",
+  "10.1038/d41586-026-04040-9": "2026-12-16",
   "10.1038/d41586-026-04041-8": "2026-12-10",
   "10.1038/d41586-026-04042-7": "2026-12-10",
   "10.1038/d41586-026-04049-0": "2026-12-10",
   "10.1038/d41586-026-04061-4": "2026-12-11",
   "10.1038/d41586-026-04062-3": "2026-12-11",
   "10.1038/d41586-026-04063-2": "2026-12-10",
+  "10.1038/d41586-026-04067-y": "2026-12-16",
   "10.1038/d41586-026-04068-x": "2026-12-12",
+  "10.1038/d41586-026-04069-w": "2026-12-16",
   "10.1038/d41586-026-04071-2": "2026-12-11",
   "10.1038/d41586-026-04079-8": "2026-12-14",
+  "10.1038/d41586-026-04081-0": "2026-12-16",
+  "10.1038/d41586-026-04086-9": "2026-12-16",
+  "10.1038/d41586-026-04087-8": "2026-12-16",
+  "10.1038/d41586-026-04088-7": "2026-12-16",
+  "10.1038/d41586-026-04089-6": "2026-12-16",
   "10.1038/d41586-026-04090-z": "2026-12-14",
+  "10.1038/d41586-026-04108-6": "2026-12-16",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -1022,6 +1034,7 @@
   "10.1038/s41563-026-02820-2": "2026-12-08",
   "10.1038/s41563-026-02825-x": "2026-12-11",
   "10.1038/s41563-026-02827-9": "2026-11-25",
+  "10.1038/s41563-026-02831-z": "2026-12-16",
   "10.1038/s41563-026-02835-9": "2026-12-09",
   "10.1038/s41563-026-02836-8": "2026-12-05",
   "10.1038/s41563-026-02839-5": "2026-12-04",
@@ -1072,6 +1085,7 @@
   "10.1038/s41586-026-11492-6": "2026-12-09",
   "10.1038/s41586-026-11503-6": "2026-12-05",
   "10.1038/s41586-026-11508-1": "2026-12-08",
+  "10.1038/s41586-026-11514-3": "2026-12-16",
   "10.1038/s41586-026-11515-2": "2026-12-07",
   "10.1038/s41586-026-11517-0": "2026-12-14",
   "10.1038/s41586-026-11525-0": "2026-12-15",
@@ -1105,6 +1119,7 @@
   "10.1038/s41587-026-03370-3": "2026-11-11",
   "10.1038/s41587-026-03378-9": "2026-11-12",
   "10.1038/s41587-026-03379-8": "2026-11-13",
+  "10.1038/s41587-026-03380-1": "2026-12-16",
   "10.1038/s41587-026-03389-6": "2026-11-11",
   "10.1038/s41587-026-03390-z": "2026-11-11",
   "10.1038/s41587-026-03391-y": "2026-11-11",
@@ -7627,6 +7642,27 @@
    "summary": "Here we present CMOS-compatible Ru:Pt/HfO2/Pt memristors that operate stably in the 0.1-10 μS conductance regime.",
    "summary_source": "abstract",
    "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays"
+  },
+  "10.1038/s41563-026-02823-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02823-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41563-026-02823-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02823-z/MediaObjects/41563_2026_2823_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis"
   },
   "10.1038/s41563-026-02826-w": {
    "abstract": null,
@@ -20127,6 +20163,38 @@
    "summary_source": "abstract",
    "title": "Characterizing the solution space of migration histories of metastatic cancers with MACH2"
   },
+  "10.1038/s41592-026-03326-0": {
+   "abstract": null,
+   "article_type": "Brief Communication",
+   "doi": "10.1038/s41592-026-03326-0",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03326-0/MediaObjects/41592_2026_3326_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03326-0/MediaObjects/41592_2026_3326_Fig2_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03326-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03326-0/MediaObjects/41592_2026_3326_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": null,
+   "summary_source": null,
+   "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling"
+  },
   "10.1038/s41592-026-03328-y": {
    "abstract": null,
    "article_type": "Article",
@@ -20298,6 +20366,27 @@
    "summary": "Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures.",
    "summary_source": "abstract",
    "title": "De novo design of RNA and nucleoprotein complexes"
+  },
+  "10.1038/s41592-026-03343-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03343-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03343-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03343-z/MediaObjects/41592_2026_3343_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": null,
+   "summary_source": null,
+   "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging"
   },
   "10.1038/s41592-026-03345-x": {
    "abstract": null,
@@ -20743,6 +20832,85 @@
    "summary_source": "abstract",
    "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery"
   },
+  "10.1038/s41592-026-03393-3": {
+   "abstract": null,
+   "article_type": "Brief Communication",
+   "doi": "10.1038/s41592-026-03393-3",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03393-3/MediaObjects/41592_2026_3393_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03393-3/MediaObjects/41592_2026_3393_Fig2_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03393-3",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03393-3/MediaObjects/41592_2026_3393_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": null,
+   "summary_source": null,
+   "title": "High-contrast photo-crosslinking MS of dynamic protein complexes"
+  },
+  "10.1038/s41592-026-03410-5": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03410-5",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03410-5",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": null,
+   "summary_source": null,
+   "title": "Mixture of experts enables efficient, effective and interpretable protein representation"
+  },
   "10.1056/nejmoa2506756": {
    "abstract": null,
    "article_type": null,
@@ -21152,15 +21320,26 @@
    "abstract": null,
    "article_type": null,
    "doi": "10.1056/nejmoa2606549",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Total hemoglobin levels and abnormal hemoglobin percentages at monthly timepoints by assigned treatment.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13871302.1/nihms-2219219-f0001.webp"
+    },
+    {
+     "caption": "Primary efficacy endpoints by assigned treatment",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13871302.1/nihms-2219219-f0002.webp"
+    }
+   ],
+   "figures_added": "2026-12-16",
    "first_seen": "2026-12-13",
    "journal": "New England Journal of Medicine",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-12-13",
    "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549?af=R&rss=currentIssue",
-   "pmcid": null,
+   "pmcid": "PMC13871302",
    "pmid": "43183201",
    "preview": null,
    "preview_tried": true,
@@ -29487,6 +29666,27 @@
    "summary": "These findings support screening within the represented target domain.",
    "summary_source": "abstract",
    "title": "ConfMux-DTA: Confidence-aware unified multi-affinity regression for million-scale drug–target binding prediction"
+  },
+  "10.1093/bioinformatics/btag917": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag917",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://doi.org/10.1093/bioinformatics/btag917",
+   "pmcid": null,
+   "pmid": "43191799",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": "We present PVminerLLM2, an improved set of large language models (LLMs) spanning 1.5B-70B parameters for structured patient voice extraction that applies preference optimization to address token-critical errors beyond the reach of supervised fine-tuning.",
+   "summary_source": "abstract",
+   "title": "PVminerLLM2: Improving Structured Extraction of Patient Voice via Preference Optimization"
   },
   "10.1093/bioinformatics/btag919": {
    "abstract": null,
