@@ -954,6 +954,7 @@
   "10.1038/d41586-026-03977-1": "2026-12-08",
   "10.1038/d41586-026-03978-0": "2026-12-07",
   "10.1038/d41586-026-03979-z": "2026-12-16",
+  "10.1038/d41586-026-03982-4": "2026-12-16",
   "10.1038/d41586-026-03983-3": "2026-12-08",
   "10.1038/d41586-026-03984-2": "2026-12-14",
   "10.1038/d41586-026-03988-y": "2026-12-07",
@@ -979,8 +980,10 @@
   "10.1038/d41586-026-04027-6": "2026-12-09",
   "10.1038/d41586-026-04029-4": "2026-12-09",
   "10.1038/d41586-026-04030-x": "2026-12-10",
+  "10.1038/d41586-026-04032-9": "2026-12-16",
   "10.1038/d41586-026-04033-8": "2026-12-14",
   "10.1038/d41586-026-04034-7": "2026-12-10",
+  "10.1038/d41586-026-04035-6": "2026-12-16",
   "10.1038/d41586-026-04036-5": "2026-12-16",
   "10.1038/d41586-026-04037-4": "2026-12-14",
   "10.1038/d41586-026-04038-3": "2026-12-14",
@@ -988,7 +991,9 @@
   "10.1038/d41586-026-04040-9": "2026-12-16",
   "10.1038/d41586-026-04041-8": "2026-12-10",
   "10.1038/d41586-026-04042-7": "2026-12-10",
+  "10.1038/d41586-026-04044-5": "2026-12-16",
   "10.1038/d41586-026-04049-0": "2026-12-10",
+  "10.1038/d41586-026-04052-5": "2026-12-16",
   "10.1038/d41586-026-04061-4": "2026-12-11",
   "10.1038/d41586-026-04062-3": "2026-12-11",
   "10.1038/d41586-026-04063-2": "2026-12-10",
@@ -1004,6 +1009,7 @@
   "10.1038/d41586-026-04089-6": "2026-12-16",
   "10.1038/d41586-026-04090-z": "2026-12-14",
   "10.1038/d41586-026-04108-6": "2026-12-16",
+  "10.1038/d41586-026-04137-1": "2026-12-16",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -1037,6 +1043,7 @@
   "10.1038/s41563-026-02831-z": "2026-12-16",
   "10.1038/s41563-026-02835-9": "2026-12-09",
   "10.1038/s41563-026-02836-8": "2026-12-05",
+  "10.1038/s41563-026-02837-7": "2026-12-16",
   "10.1038/s41563-026-02839-5": "2026-12-04",
   "10.1038/s41586-026-10955-0": "2026-10-27",
   "10.1038/s41586-026-10966-x": "2026-11-07",
@@ -1089,6 +1096,7 @@
   "10.1038/s41586-026-11515-2": "2026-12-07",
   "10.1038/s41586-026-11517-0": "2026-12-14",
   "10.1038/s41586-026-11525-0": "2026-12-15",
+  "10.1038/s41586-026-11526-z": "2026-12-16",
   "10.1038/s41586-026-11527-y": "2026-12-14",
   "10.1038/s41586-026-11528-x": "2026-12-11",
   "10.1038/s41586-026-11529-w": "2026-12-10",
@@ -1175,7 +1183,10 @@
   "10.1038/s41592-026-03338-w": "2026-11-07",
   "10.1038/s41592-026-03346-w": "2026-10-30",
   "10.1038/s41592-026-03347-9": "2026-12-10",
+  "10.1038/s41592-026-03355-9": "2026-12-16",
   "10.1038/s41592-026-03357-7": "2026-12-03",
+  "10.1038/s41592-026-03361-x": "2026-12-16",
+  "10.1038/s41592-026-03375-5": "2026-12-16",
   "10.1038/s41592-026-03377-3": "2026-11-30",
   "10.1038/s41592-026-03387-1": "2026-11-27",
   "10.1038/s41592-026-03397-z": "2026-12-05",
@@ -4574,6 +4585,27 @@
    "summary_source": "abstract",
    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction"
   },
+  "10.1016/j.cell.2026.11.031": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.031",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Cell",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01445-5?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network"
+  },
   "10.1016/j.stem.2026.09.005": {
    "abstract": null,
    "article_type": "Article",
@@ -7622,6 +7654,48 @@
    "summary_source": "abstract",
    "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes"
   },
+  "10.1038/s41563-026-02819-9": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02819-9",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig4_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Materials",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41563-026-02819-9",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi"
+  },
   "10.1038/s41563-026-02821-1": {
    "abstract": null,
    "article_type": "Article",
@@ -7656,12 +7730,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41563-026-02823-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43193616",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02823-z/MediaObjects/41563_2026_2823_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We report Lipo-CSN, a lipopeptide co-assembly that undergoes lipopolysaccharide-triggered transformation from cationic nanomicelles into β-sheet-rich nanofibres, which then bind neutrophil extracellular traps and drive their associated DNA from the canonical right-handed B form to the left-handed Z…",
+   "summary_source": "abstract",
    "title": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis"
   },
   "10.1038/s41563-026-02826-w": {
@@ -7684,6 +7758,27 @@
    "summary": "Here we introduce sliding ferroelectric resonant tunnel junctions, combining atomically thin sliding-ferroelectric barriers with lattice-aligned bilayer graphene electrodes to enable momentum-conserving resonant tunnelling.",
    "summary_source": "abstract",
    "title": "A sliding ferroelectric resonant tunnel junction"
+  },
+  "10.1038/s41563-026-02832-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02832-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41563-026-02832-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02832-y/MediaObjects/41563_2026_2832_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome"
   },
   "10.1038/s41586-025-09064-1": {
    "abstract": null,
@@ -19626,6 +19721,27 @@
    "summary_source": "abstract",
    "title": "abcFISH enables multiplexed, single-molecule visualization of circular RNA spatial heterogeneity"
   },
+  "10.1038/s41592-026-03300-w": {
+   "abstract": null,
+   "article_type": "Analysis",
+   "doi": "10.1038/s41592-026-03300-w",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03300-w",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03300-w/MediaObjects/41592_2026_3300_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids"
+  },
   "10.1038/s41592-026-03301-9": {
    "abstract": null,
    "article_type": "Article",
@@ -20187,12 +20303,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03326-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43193631",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03326-0/MediaObjects/41592_2026_3326_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present reverse-transcription-enabled FLEX (REFLEX), a cost-efficient method enabling scalable, multiomic, single-cell profiling with paired-chain T cell receptors (TCRs).",
+   "summary_source": "abstract",
    "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling"
   },
   "10.1038/s41592-026-03328-y": {
@@ -20380,12 +20496,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03343-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43193634",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03343-z/MediaObjects/41592_2026_3343_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we demonstrate generative 'semantic multiplexing' (SemaPlex), which is a simple experimental and deep learning strategy for amplifying marker plexity severalfold by semantically unmixing multiple markers combined per imaging channel, to improve accessibility and scalability for multiplexed…",
+   "summary_source": "abstract",
    "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging"
   },
   "10.1038/s41592-026-03345-x": {
@@ -20481,6 +20597,27 @@
    "summary": "We demonstrate that STED-FM considerably reduces supervision requirements for fully supervised classification and segmentation.",
    "summary_source": "abstract",
    "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy"
+  },
+  "10.1038/s41592-026-03360-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03360-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03360-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03360-y/MediaObjects/41592_2026_3360_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": null,
+   "summary_source": null,
+   "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling"
   },
   "10.1038/s41592-026-03364-8": {
    "abstract": null,
@@ -20856,13 +20993,65 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03393-3",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43193633",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03393-3/MediaObjects/41592_2026_3393_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-15",
+   "summary": "Here we show that photo-crosslinkers address this limitation; through their short reactive lifetimes, they reveal predominant topologies and conformations of proteins.",
+   "summary_source": "abstract",
+   "title": "High-contrast photo-crosslinking MS of dynamic protein complexes"
+  },
+  "10.1038/s41592-026-03394-2": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03394-2",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41592-026-03394-2",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-16",
    "summary": null,
    "summary_source": null,
-   "title": "High-contrast photo-crosslinking MS of dynamic protein complexes"
+   "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery"
   },
   "10.1038/s41592-026-03410-5": {
    "abstract": null,
@@ -20903,12 +21092,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03410-5",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43193632",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03410-5/MediaObjects/41592_2026_3410_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Expert-level activations also reveal coherent, hierarchical specialization, from biochemical motifs to protein family and structural signals, providing intrinsic interpretability without post hoc analysis.",
+   "summary_source": "abstract",
    "title": "Mixture of experts enables efficient, effective and interpretable protein representation"
   },
   "10.1056/nejmoa2506756": {
@@ -22356,6 +22545,48 @@
    "summary_source": "abstract",
    "title": "Left Bundle-Branch Pacing versus Right Ventricular Pacing for Atrioventricular Block"
   },
+  "10.1056/nejmoa2613294": {
+   "abstract": null,
+   "article_type": null,
+   "doi": "10.1056/nejmoa2613294",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "New England Journal of Medicine",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue",
+   "pmcid": null,
+   "pmid": "43190629",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": "In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants…",
+   "summary_source": "abstract",
+   "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy"
+  },
+  "10.1056/nejmoa2613896": {
+   "abstract": null,
+   "article_type": null,
+   "doi": "10.1056/nejmoa2613896",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-16",
+   "journal": "New England Journal of Medicine",
+   "licence": null,
+   "licence_checked": "2026-12-16",
+   "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613896?af=R&rss=currentIssue",
+   "pmcid": null,
+   "pmid": "43190641",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-15",
+   "summary": "Among adolescents and adults with erythropoietic protoporphyria or X-linked protoporphyria, treatment with bitopertin increased light tolerance and led to a significantly greater reduction in the whole-blood metal-free protoporphyrin IX level than placebo, with mainly low-grade adverse events.",
+   "summary_source": "abstract",
+   "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria"
+  },
   "10.1093/bioinformatics/btag572": {
    "abstract": null,
    "article_type": null,
@@ -22428,12 +22659,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://doi.org/10.1093/bioinformatics/btag703",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43194320",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements.",
+   "summary_source": "abstract",
    "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction"
   },
   "10.1093/bioinformatics/btag704": {
@@ -29959,12 +30190,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://doi.org/10.1093/bioinformatics/btag939",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43194480",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-15",
-   "summary": null,
-   "summary_source": null,
+   "summary": "By integrating statistical rigor with biological interpretability, the proposed framework provides a robust and extensible foundation for the analysis of high-throughput chromatin conformation data.",
+   "summary_source": "abstract",
    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data"
   },
   "10.1093/bioinformatics/btag940": {
