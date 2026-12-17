@@ -898,6 +898,7 @@
   "10.1038/d41586-026-03855-w": "2026-12-10",
   "10.1038/d41586-026-03856-9": "2026-12-16",
   "10.1038/d41586-026-03857-8": "2026-12-16",
+  "10.1038/d41586-026-03860-z": "2026-12-17",
   "10.1038/d41586-026-03861-y": "2026-12-16",
   "10.1038/d41586-026-03868-5": "2026-12-03",
   "10.1038/d41586-026-03872-9": "2026-11-26",
@@ -1012,6 +1013,7 @@
   "10.1038/d41586-026-04068-x": "2026-12-12",
   "10.1038/d41586-026-04069-w": "2026-12-16",
   "10.1038/d41586-026-04071-2": "2026-12-11",
+  "10.1038/d41586-026-04072-1": "2026-12-17",
   "10.1038/d41586-026-04074-z": "2026-12-16",
   "10.1038/d41586-026-04075-y": "2026-12-16",
   "10.1038/d41586-026-04076-x": "2026-12-16",
@@ -1027,6 +1029,7 @@
   "10.1038/d41586-026-04108-6": "2026-12-16",
   "10.1038/d41586-026-04111-x": "2026-12-16",
   "10.1038/d41586-026-04131-7": "2026-12-16",
+  "10.1038/d41586-026-04134-4": "2026-12-17",
   "10.1038/d41586-026-04137-1": "2026-12-16",
   "10.1038/d41586-026-04138-0": "2026-12-16",
   "10.1038/s41563-026-02742-z": "2026-11-19",
@@ -1064,6 +1067,7 @@
   "10.1038/s41563-026-02836-8": "2026-12-05",
   "10.1038/s41563-026-02837-7": "2026-12-16",
   "10.1038/s41563-026-02839-5": "2026-12-04",
+  "10.1038/s41563-026-02844-8": "2026-12-17",
   "10.1038/s41586-026-10955-0": "2026-10-27",
   "10.1038/s41586-026-10966-x": "2026-11-07",
   "10.1038/s41586-026-10974-x": "2026-11-20",
@@ -1204,6 +1208,7 @@
   "10.1038/s41592-026-03338-w": "2026-11-07",
   "10.1038/s41592-026-03346-w": "2026-10-30",
   "10.1038/s41592-026-03347-9": "2026-12-10",
+  "10.1038/s41592-026-03352-y": "2026-12-17",
   "10.1038/s41592-026-03355-9": "2026-12-16",
   "10.1038/s41592-026-03357-7": "2026-12-03",
   "10.1038/s41592-026-03361-x": "2026-12-16",
@@ -4619,12 +4624,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01445-5?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43198520",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This work not only clarifies the detailed biosynthetic pathway but also demonstrates de novo paclitaxel synthesis in a heterologous system, advancing biomanufacturing prospects.",
+   "summary_source": "abstract",
    "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network"
   },
   "10.1016/j.stem.2026.09.005": {
@@ -5718,15 +5723,46 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103139",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Proportion analysis of YS-derived ILCs in embryonic mice",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr1.webp"
+    },
+    {
+     "caption": "Single-cell sequencing of ILC subsets and their tissue distribution",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr2.webp"
+    },
+    {
+     "caption": "Transcriptional signatures and tissue-specific programs of ILC subsets",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr3.webp"
+    },
+    {
+     "caption": "Protein-level and functional characterization of intestinal tdTomato+ ILCs",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr4.webp"
+    },
+    {
+     "caption": "Single-cell transcriptional atlas of intestinal ILCs in embryonic mice",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr5.webp"
+    },
+    {
+     "caption": "Proportion analysis of YS-derived ILCs in postnatal mice",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874801.1/gr6.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-05",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-06",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00350-4?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874801",
    "pmid": "42987837",
    "preview": null,
    "preview_tried": true,
@@ -5739,15 +5775,51 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103140",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Human-specific cone expression of GRM6 is recapitulated in retinal organoids",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr1.webp"
+    },
+    {
+     "caption": "Temporal control of GRM6 knockout in HROs",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr2.webp"
+    },
+    {
+     "caption": "Early GRM6 deletion disrupts OPL laminar organization",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr3.webp"
+    },
+    {
+     "caption": "Early GRM6 deletion selectively alters trans-synaptic scaffold assembly",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr4.webp"
+    },
+    {
+     "caption": "Early GRM6 deletion impairs the postsynaptic ON-bipolar signaling complex",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr5.webp"
+    },
+    {
+     "caption": "Cone axon mistargeting underlies OPL disorganization following early GRM6 deletion",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr6.webp"
+    },
+    {
+     "caption": "Early GRM6 deletion disrupts inner nuclear lamination associated with cone axon mistargeting",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874859.1/gr7.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-05",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-06",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00351-6?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874859",
    "pmid": "42987835",
    "preview": null,
    "preview_tried": true,
@@ -5760,15 +5832,41 @@
    "abstract": null,
    "article_type": "Report",
    "doi": "10.1016/j.stemcr.2026.103141",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874802.1/ga1.webp"
+    },
+    {
+     "caption": "DCA induces HSC loss via disruption of the Spred1-actin polymerization-MKL1 pathway",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874802.1/gr1.webp"
+    },
+    {
+     "caption": "Spred1-deficient mice treated with DCA develop MPN-like disease",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874802.1/gr2.webp"
+    },
+    {
+     "caption": "UDCA drives aging-associated HSC alterations",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874802.1/gr3.webp"
+    },
+    {
+     "caption": "Impact of dietary fiber on age-associated alterations in hematopoiesis",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874802.1/gr4.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-05",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-06",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00352-8?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874802",
    "pmid": "42987836",
    "preview": null,
    "preview_tried": true,
@@ -5781,15 +5879,41 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103144",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Glioma tumor cells and adult mouse subventricular NSCs share a subset of activation-associated genes",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874800.1/gr1.webp"
+    },
+    {
+     "caption": "BMP4 and palbociclib induce progressively deeper quiescence in patient-derived GSCs",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874800.1/gr2.webp"
+    },
+    {
+     "caption": "BMP4- and palbociclib-mediated quiescence reduces radiation-induced cell loss",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874800.1/gr3.webp"
+    },
+    {
+     "caption": "scRNA-seq and a G0 reporter reveal a continuum of quiescent states in GSCs",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874800.1/gr4.webp"
+    },
+    {
+     "caption": "In silico perturbation screen identifies compound classes that induce quiescence in GSCs",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874800.1/gr5.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-05",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-06",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00355-3?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874800",
    "pmid": "42987838",
    "preview": null,
    "preview_tried": true,
@@ -5802,15 +5926,51 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103145",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/ga1.webp"
+    },
+    {
+     "caption": "Hypothalamus-pituitary induction from human induced pluripotent stem cells maintained under different conditions",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr1.webp"
+    },
+    {
+     "caption": "Induction of HPOs from hiPSCs maintained on SNL-feeder cells or MEF-feeder cells",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr2.webp"
+    },
+    {
+     "caption": "Induction of HPOs from a mixture of hiPSCs maintained on SNL feeder cells and MEF feeder cells",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr3.webp"
+    },
+    {
+     "caption": "Induction of HPOs from hiPSCs maintained on a pre-mixture of SNL and MEF feeder cells (feeder-premix-hiPSCs)",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr4.webp"
+    },
+    {
+     "caption": "Induction of HPOs from hiPSCs maintained in SNL or MEF feeder-conditioned medium",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr5.webp"
+    },
+    {
+     "caption": "Development of a “weekend-free” protocol for HPO induction",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874858.1/gr6.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-05",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-06",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00356-5?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874858",
    "pmid": "42987839",
    "preview": null,
    "preview_tried": true,
@@ -5823,15 +5983,41 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103146",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "HFD remodels chromatin accessibility in ISCs",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874803.1/gr1.webp"
+    },
+    {
+     "caption": "HFD-associated chromatin accessibility programs are detected across ISC-to-TAC differentiation",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874803.1/gr2.webp"
+    },
+    {
+     "caption": "PPARd/a signaling influences HFD-induced chromatin accessibility changes in ISCs",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874803.1/gr3.webp"
+    },
+    {
+     "caption": "HFD-associated ISC phenotypes and chromatin accessibility states persist after dietary normalization and re-emerge following dietary re-challenge",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874803.1/gr4.webp"
+    },
+    {
+     "caption": "Apc loss drives diet-independent ISC chromatin changes that intersect with HFD-associated accessibility states",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874803.1/gr5.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-13",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-13",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00357-7?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874803",
    "pmid": "43020061",
    "preview": null,
    "preview_tried": true,
@@ -5844,15 +6030,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103147",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/ga1.webp"
+    },
+    {
+     "caption": "Human inner ear organoids contain hair cells, supporting cells, and sensory-like neurons",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr1.webp"
+    },
+    {
+     "caption": "CTBP2+ puncta change in the number, shape, and size during hair cell maturation",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr2.webp"
+    },
+    {
+     "caption": "Expansion microscopy confirms temporal changes in the number of CTBP2+ puncta",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr3.webp"
+    },
+    {
+     "caption": "CTBP2+ puncta are categorized into 4 subtypes",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr4.webp"
+    },
+    {
+     "caption": "Co-localization of CTBP2+ and BASSOON+ puncta suggests active zone recruitment",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr5.webp"
+    },
+    {
+     "caption": "The number of CTBP2+ puncta co-localizing with GLUR2 increases during hair cell maturation",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr6.webp"
+    },
+    {
+     "caption": "The number of neurite processes contacting a hair cell decreases during hair cell maturation",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874861.1/gr7.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-13",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-13",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00358-9?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874861",
    "pmid": "43020059",
    "preview": null,
    "preview_tried": true,
@@ -5865,15 +6092,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103148",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/ga1.webp"
+    },
+    {
+     "caption": "Differentiation and characterization of iPSC-RPE (iRPE) with PEX mutations",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr1.webp"
+    },
+    {
+     "caption": "Consequences of knockout of PEX1 and PEX6 on peroxisome abundance and associated PEX proteins in iRPE",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr2.webp"
+    },
+    {
+     "caption": "Knockout of PEX1 and PEX6 in iRPE results in peroxisomes with defective protein import",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr3.webp"
+    },
+    {
+     "caption": "Quantitative analysis of fatty acids in PEX1 and PEX6 knockout iRPE at baseline",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr4.webp"
+    },
+    {
+     "caption": "Lipid droplet perturbations in PEX1 and PEX6 knockout iRPE with and without POS challenge",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr5.webp"
+    },
+    {
+     "caption": "Quantitative analysis of fatty acid profile changes in iRPE following a POS challenge",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr6.webp"
+    },
+    {
+     "caption": "Interrogating POS phagocytosis in PEX1 and PEX6 knockout iRPE",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874857.1/gr7.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-13",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-13",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00359-0?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874857",
    "pmid": "43020060",
    "preview": null,
    "preview_tried": true,
@@ -5886,15 +6154,51 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103149",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/ga1.webp"
+    },
+    {
+     "caption": "scRNA-seq reveals the transcriptional states of pPSC-derived macrophages",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr1.webp"
+    },
+    {
+     "caption": "Chromatin accessibility and epigenetic profiling of pPSC-derived macrophages",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr2.webp"
+    },
+    {
+     "caption": "ASFV replicates efficiently in pPSC-derived macrophages",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr3.webp"
+    },
+    {
+     "caption": "RNA-seq reveals the gene expression profiles of pPSC-derived macrophages infected with ASFV",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr4.webp"
+    },
+    {
+     "caption": "Overlapping upregulated and downregulated genes in pPSCdMs infected with the three ASFV strains",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr5.webp"
+    },
+    {
+     "caption": "Long-term survival and genetic editability of pPSC-derived macrophages",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874862.1/gr6.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-20",
    "journal": "Stem Cell Reports",
    "licence": "http://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-20",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00360-7?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874862",
    "pmid": "43057235",
    "preview": null,
    "preview_tried": true,
@@ -5907,15 +6211,51 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103150",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/ga1.webp"
+    },
+    {
+     "caption": "Kidney organoid culture media impacts nephron progenitor growth",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr1.webp"
+    },
+    {
+     "caption": "Maintenance media impacts structural formation of kidney organoids",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr2.webp"
+    },
+    {
+     "caption": "Glucose supplementation modulates kidney organoid growth",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr3.webp"
+    },
+    {
+     "caption": "Glucose availability impacts development and maintenance of key organoid cell types",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr4.webp"
+    },
+    {
+     "caption": "Glucose availability impacts metabolic programming of kidney organoids",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr5.webp"
+    },
+    {
+     "caption": "Glucose availability drives renal cell proliferation and modulates apoptosis",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874860.1/gr6.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-25",
    "journal": "Stem Cell Reports",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00361-9?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874860",
    "pmid": "43085349",
    "preview": null,
    "preview_tried": true,
@@ -5928,15 +6268,41 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1016/j.stemcr.2026.103152",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Infection by neurotropic viruses of NCX NES cells",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874863.1/gr1.webp"
+    },
+    {
+     "caption": "Infection with TORCH viruses impairs FOXG1 nuclear location and abundance on NCX NES cells",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874863.1/gr2.webp"
+    },
+    {
+     "caption": "Neurotropic viral infection impairs survival and cell-cycle progression in NCX NES cells",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874863.1/gr3.webp"
+    },
+    {
+     "caption": "pTBK1 localizes to mitochondria following infection in NCX NES cells",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874863.1/gr4.webp"
+    },
+    {
+     "caption": "pTBK1 localizes to mitochondria following infection in NCX NES cell-derived neurons",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874863.1/gr5.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-25",
    "journal": "Stem Cell Reports",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00363-2?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13874863",
    "pmid": "43085350",
    "preview": null,
    "preview_tried": true,
@@ -7709,12 +8075,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41563-026-02819-9",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199520",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce GP-Tc, an interpretable Gaussian process model that predicts Tc with quantified uncertainty from experimentally accessible inputs.",
+   "summary_source": "abstract",
    "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi"
   },
   "10.1038/s41563-026-02821-1": {
@@ -7780,6 +8146,27 @@
    "summary_source": "abstract",
    "title": "A sliding ferroelectric resonant tunnel junction"
   },
+  "10.1038/s41563-026-02828-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02828-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nature.com/articles/s41563-026-02828-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": null,
+   "summary_source": null,
+   "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors"
+  },
   "10.1038/s41563-026-02832-y": {
    "abstract": null,
    "article_type": "Article",
@@ -7793,12 +8180,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41563-026-02832-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199519",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02832-y/MediaObjects/41563_2026_2832_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show a multimodal cell membrane-coated lipid nanoparticle formulation with modular enzymatic functionalization for messenger RNA therapy to treat acute respiratory distress syndrome.",
+   "summary_source": "abstract",
    "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome"
   },
   "10.1038/s41586-025-09064-1": {
@@ -15412,12 +15799,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11314-9",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199645",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we demonstrate a co-optimized O-band Ge-on-Si photodetector and silicon photonics platform that simultaneously balances optical absorption, carrier transit time, capacitance, resistance, defect control, power handling and manufacturability.",
+   "summary_source": "abstract",
    "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors"
   },
   "10.1038/s41586-026-11315-8": {
@@ -16303,12 +16690,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11349-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199639",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11349-y/MediaObjects/41586_2026_11349_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report the discovery of the first galaxy containing a reservoir of neutral hydrogen gas with metallicity below the ultra-metal-poor threshold: with a measured carbon-to-hydrogen ratio 11,000 times lower than the Sun, it is the most pristine ever found by a factor of four5.",
+   "summary_source": "abstract",
    "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang"
   },
   "10.1038/s41586-026-11351-4": {
@@ -16759,12 +17146,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11367-w",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199576",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we develop an in situ fabrication and transfer process based on focused-ion-beam techniques to prepare microstructured LaSc2 precursors and synthesize La-Sc hydrides at pressures of 240-260 GPa.",
+   "summary_source": "abstract",
    "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H"
   },
   "10.1038/s41586-026-11368-9": {
@@ -16869,12 +17256,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11371-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199638",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we use data from 2017, the latest available data for global metal trade and recycling across 160 regions, and show that global metal recycling generates 1,171.1 Mt CO2-eq (90% uncertainty range 1,084.3-1,263.4) in 2017.",
+   "summary_source": "abstract",
    "title": "Neglected carbon leakage across global metal recycling supply chains"
   },
   "10.1038/s41586-026-11372-z": {
@@ -16890,12 +17277,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11372-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199642",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11372-z/MediaObjects/41586_2026_11372_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we used borate and boronate chemistry to stabilize lignin under traditional aqueous alkaline pulping conditions.",
+   "summary_source": "abstract",
    "title": "Reversible lignin stabilization during aqueous alkaline pulping"
   },
   "10.1038/s41586-026-11373-y": {
@@ -16911,12 +17298,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11373-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199573",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11373-y/MediaObjects/41586_2026_11373_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that a single PROTAC eliminates all of the common RVCL-causing variants while sparing membrane-anchored wild-type TREX1.",
+   "summary_source": "abstract",
    "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease"
   },
   "10.1038/s41586-026-11377-8": {
@@ -17026,12 +17413,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11381-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199644",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11381-y/MediaObjects/41586_2026_11381_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we provide an integrative summary of the neuronal circuit mapping work of the Brain Initiative Cell Census Network, comprising a highly comprehensive set of data and analyses of mouse brain circuitry.",
+   "summary_source": "abstract",
    "title": "The neuronal circuit architecture of mouse brains"
   },
   "10.1038/s41586-026-11382-x": {
@@ -17047,12 +17434,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11382-x",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199643",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11382-x/MediaObjects/41586_2026_11382_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that the electronic states in RbV2Se2O exhibit a d-wave-like spin texture at the sublattice level, providing atomic-scale evidence of spin-lattice locking using a field-switchable spin-polarized tip.",
+   "summary_source": "abstract",
    "title": "Evidence for quadruple spin-texture locking in a 2D d-wave altermagnet"
   },
   "10.1038/s41586-026-11383-w": {
@@ -17309,12 +17696,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11390-x",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199572",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11390-x/MediaObjects/41586_2026_11390_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "The revised evolutionary framework provides a new basis for targeting developmental studies in extant model organisms and may offer crucial anatomical context for understanding the embryonic origins of human pituitary pathologies.",
+   "summary_source": "abstract",
    "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates"
   },
   "10.1038/s41586-026-11391-w": {
@@ -17414,12 +17801,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11394-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199574",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11394-7/MediaObjects/41586_2026_11394_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that TDP-43 pathology in AD is broadly associated with splicing abnormalities.",
+   "summary_source": "abstract",
    "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing"
   },
   "10.1038/s41586-026-11395-6": {
@@ -17456,12 +17843,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11395-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199570",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11395-6/MediaObjects/41586_2026_11395_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show, using APEX data, that Earth's visual-band phase curve agrees well with atmospheric scattering models4.",
+   "summary_source": "abstract",
    "title": "Spectral observations of Earth as a habitable exoplanet analogue"
   },
   "10.1038/s41586-026-11397-4": {
@@ -17560,12 +17947,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11398-3",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199587",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells.",
+   "summary_source": "abstract",
    "title": "Computational design of a zero-radius proximity labelling enzyme"
   },
   "10.1038/s41586-026-11399-2": {
@@ -17665,12 +18052,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11405-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199568",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11405-7/MediaObjects/41586_2026_11405_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These data therefore support a self-amplifying inflammatory cycle as a pathogenic mechanism for anti-MDA5-positive dermatomyositis, with LINE RNA central to antigen multimerization and immune activation.",
+   "summary_source": "abstract",
    "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity"
   },
   "10.1038/s41586-026-11407-5": {
@@ -17775,12 +18162,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11413-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199583",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11413-7/MediaObjects/41586_2026_11413_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that replacing conventional antibody fragments with single-domain nanobodies overcomes this DC1-specific constraint and enables construction of tumour-targeted receptors with high surface density.",
+   "summary_source": "abstract",
    "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity"
   },
   "10.1038/s41586-026-11414-6": {
@@ -17885,12 +18272,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11416-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199588",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11416-4/MediaObjects/41586_2026_11416_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that release requires a two-pronged interaction between WAPL and the SA2-SCC1 sub-complex of cohesin.",
+   "summary_source": "abstract",
    "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands"
   },
   "10.1038/s41586-026-11418-2": {
@@ -17927,12 +18314,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11418-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199589",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11418-2/MediaObjects/41586_2026_11418_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that CTCF, an architectural protein that controls looping cohesin, has a role in the establishment of sister chromatid cohesion.",
+   "summary_source": "abstract",
    "title": "Cohesion establishment by CTCF and MCM3"
   },
   "10.1038/s41586-026-11419-1": {
@@ -18021,12 +18408,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11422-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199579",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11422-6/MediaObjects/41586_2026_11422_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report the discovery and characterization of saskemycin (SKM), a natural antibiotic that exhibits potent, highly selective activity against mycobacteria.",
+   "summary_source": "abstract",
    "title": "A selective antimycobacterial agent targeting a unique site on the ribosome"
   },
   "10.1038/s41586-026-11424-4": {
@@ -18042,12 +18429,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11424-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199575",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11424-4/MediaObjects/41586_2026_11424_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we resolve the cryogenic-electron microscopic structures of PSI-PSII megacomplexes from three evolutionarily different photosynthetic organisms: a thermophilic cyanobacterium Thermostichus vulcanus, a green alga Chlamydomonas reinhardtii and a gymnosperm Picea abies.",
+   "summary_source": "abstract",
    "title": "Architecture and assembly mechanisms of PSI–PSII megacomplexes"
   },
   "10.1038/s41586-026-11425-3": {
@@ -18084,12 +18471,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11425-3",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199569",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11425-3/MediaObjects/41586_2026_11425_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report chromosome-scale genomes for two priapulids and demonstrate that they did not experience the accelerated genomic evolution prevalent in other ecdysozoans, suggesting this process occurred repeatedly across many branches rather than once.",
+   "summary_source": "abstract",
    "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa"
   },
   "10.1038/s41586-026-11426-2": {
@@ -18126,12 +18513,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11426-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199581",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show unprecedented long-term observational evidence linking abyssal water transformation to the MOC return flow, using the dispersion of a tracer released in 1996 in the Brazil Basin that tagged bottom water on the Mid-Atlantic Ridge (MAR) flank.",
+   "summary_source": "abstract",
    "title": "A shortcut in Atlantic overturning"
   },
   "10.1038/s41586-026-11427-1": {
@@ -18194,12 +18581,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11430-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199578",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11430-6/MediaObjects/41586_2026_11430_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present single-cell spatial assessment of gene expression and T cell receptors, as well as MDS-defining mutations and RNA isoforms, within fixed, decalcified human bone marrow core biopsies (41 from patients with MDS, 15 from control individuals) paired with single-cell immunogenomic…",
+   "summary_source": "abstract",
    "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes"
   },
   "10.1038/s41586-026-11432-4": {
@@ -18236,12 +18623,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11432-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199580",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11432-4/MediaObjects/41586_2026_11432_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we compare activity-dependent gene expression programs between species in human-chimpanzee tetraploid neurons5,6, which provide a controlled environment to isolate the effects of DNA sequence changes on gene expression.",
+   "summary_source": "abstract",
    "title": "FOS binding sites shape evolution of human activity-dependent gene programs"
   },
   "10.1038/s41586-026-11434-2": {
@@ -18283,12 +18670,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11434-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199586",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11434-2/MediaObjects/41586_2026_11434_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce quantitative ribosome-bound mRNA mapping (qRIBOmap), a spatial multi-omics platform that enables co-profiling of the transcriptome and translatome in the same cell at molecular resolution.",
+   "summary_source": "abstract",
    "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain"
   },
   "10.1038/s41586-026-11437-z": {
@@ -18304,12 +18691,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11437-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199590",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11437-z/MediaObjects/41586_2026_11437_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report evidence of near-room-temperature superconductivity in an La-Sc-H system with Tc onset above 270 K (the maximum Tczero ≈ 236 K) in the pressure range of 187-272 GPa, breaking the previous record held by F m 3 ¯ m -LaH 10 (ref.",
+   "summary_source": "abstract",
    "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H"
   },
   "10.1038/s41586-026-11438-y": {
@@ -18325,12 +18712,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11438-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199571",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report the synthesis of a high-temperature superconductor by compressing a mixture of La-Sc alloy and ammonia borane above two megabars using a laser-heated diamond anvil cell.",
+   "summary_source": "abstract",
    "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H"
   },
   "10.1038/s41586-026-11440-4": {
@@ -18367,12 +18754,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11440-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199585",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11440-4/MediaObjects/41586_2026_11440_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce IDPFold2, a generative framework that models the protein conformational heterogeneity by integrating a mixture-of-experts architecture into the flow-matching framework.",
+   "summary_source": "abstract",
    "title": "Conformational ensemble prediction for multidomain proteins and complexes"
   },
   "10.1038/s41586-026-11441-3": {
@@ -18435,12 +18822,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11443-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199584",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11443-1/MediaObjects/41586_2026_11443_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Together, our work identifies a direct cellular and physiological function for the NAD+-derived by-product OAADPr as an amplified metabolic signal to suppress MCFA oxidation through a metabolite-protein interaction.",
+   "summary_source": "abstract",
    "title": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition"
   },
   "10.1038/s41586-026-11444-0": {
@@ -18498,12 +18885,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11446-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199577",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that, in eddy-permitting climate change simulations with the FESOM and MITgcm ocean models4,5, 60% to 80% of the projected twenty-first-century AMOC weakening is associated with a reduction in numerical mixing, whereas the total physical contribution remains relatively stable.",
+   "summary_source": "abstract",
    "title": "Projected AMOC weakening linked to numerical rather than physical mixing"
   },
   "10.1038/s41586-026-11448-w": {
@@ -18587,12 +18974,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11450-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199582",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11450-2/MediaObjects/41586_2026_11450_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we use a nationwide prospective birth cohort, the Japan Environment and Children's Study, to conduct a large-scale population-based genetic study using biannual questionnaire surveys and biological and physical measurements collected from parents and their children from pregnancy through to 4…",
+   "summary_source": "abstract",
    "title": "Genome-wide association study of child health and development in Japan"
   },
   "10.1038/s41586-026-11458-8": {
@@ -20745,12 +21132,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03300-w",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199594",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03300-w/MediaObjects/41592_2026_3300_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we developed the Extracellular Vesicle Online Knowledge Explorer (EVOKE) to address this-a resource designed to assist researchers in evaluating and comparing EV preparation methods.",
+   "summary_source": "abstract",
    "title": "EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids"
   },
   "10.1038/s41592-026-03301-9": {
@@ -21536,6 +21923,27 @@
    "summary_source": "abstract",
    "title": "Scalable electron tomography for connectomics"
   },
+  "10.1038/s41592-026-03353-x": {
+   "abstract": null,
+   "article_type": "Analysis",
+   "doi": "10.1038/s41592-026-03353-x",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nature.com/articles/s41592-026-03353-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03353-x/MediaObjects/41592_2026_3353_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": null,
+   "summary_source": null,
+   "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
+  },
   "10.1038/s41592-026-03354-w": {
    "abstract": null,
    "article_type": "Article",
@@ -21622,12 +22030,12 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03360-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199592",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03360-y/MediaObjects/41592_2026_3360_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that CAP-seq enables scalable single-cell long-read sequencing using permeable capsules that retain individual genomes while allowing reagents to pass through, enabling multistep biochemical processing in bulk with only two microfluidic steps.",
+   "summary_source": "abstract",
    "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling"
   },
   "10.1038/s41592-026-03364-8": {
@@ -21780,6 +22188,58 @@
    "summary": "We demonstrate that RNA colocalization patterns dynamically reorganize during embryonic development and adaptively rewire upon physiological perturbations.",
    "summary_source": "abstract",
    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data"
+  },
+  "10.1038/s41592-026-03373-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03373-7",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nature.com/articles/s41592-026-03373-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": null,
+   "summary_source": null,
+   "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes"
   },
   "10.1038/s41592-026-03376-4": {
    "abstract": null,
@@ -22056,13 +22516,55 @@
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41592-026-03394-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43199593",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03394-2/MediaObjects/41592_2026_3394_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-16",
+   "summary": "Here we developed and validated caged analogs of oxytocin, which are stable and functionally inert until cage release is triggered by ultraviolet light.",
+   "summary_source": "abstract",
+   "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery"
+  },
+  "10.1038/s41592-026-03395-1": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03395-1",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nature.com/articles/s41592-026-03395-1",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03395-1/MediaObjects/41592_2026_3395_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-17",
    "summary": null,
    "summary_source": null,
-   "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery"
+   "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling"
+  },
+  "10.1038/s41592-026-03409-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03409-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nature.com/articles/s41592-026-03409-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03409-y/MediaObjects/41592_2026_3409_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": null,
+   "summary_source": null,
+   "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context"
   },
   "10.1038/s41592-026-03410-5": {
    "abstract": null,
@@ -23471,6 +23973,27 @@
    "summary": "In this phase 3 trial, adding ivosidenib to intensive chemotherapy improved event-free survival and overall survival among patients with newly diagnosed IDH1-mutant AML or MDS with excess blasts 2.",
    "summary_source": "abstract",
    "title": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia"
+  },
+  "10.1056/nejmoa2612603": {
+   "abstract": null,
+   "article_type": null,
+   "doi": "10.1056/nejmoa2612603",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "New England Journal of Medicine",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
+   "pmcid": null,
+   "pmid": "43198042",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "Sevabertinib was associated with antitumor activity in previously untreated patients with advanced HER2-mutant NSCLC.",
+   "summary_source": "abstract",
+   "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer"
   },
   "10.1056/nejmoa2612757": {
    "abstract": null,
@@ -29850,15 +30373,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag865",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Workflow of the scPriorDiff model.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873562.1/btag865f1.webp"
+    },
+    {
+     "caption": "Evaluation of cross-modal translation performance across multiple datasets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873562.1/btag865f2.webp"
+    },
+    {
+     "caption": "Evaluation of cross-batch generalization performance in cross-modal translation.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873562.1/btag865f3.webp"
+    },
+    {
+     "caption": "Evaluation of cross-cell-type generalization in cross-modal translation.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873562.1/btag865f4.webp"
+    },
+    {
+     "caption": "Biological fidelity and functional relevance of cross-modal predictions.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873562.1/btag865f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-25",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-25",
    "link": "https://doi.org/10.1093/bioinformatics/btag865",
-   "pmcid": null,
+   "pmcid": "PMC13873562",
    "pmid": "43081916",
    "preview": null,
    "preview_tried": true,
@@ -29918,15 +30467,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag867",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Motivation for incorporating RNA dynamics and spatial context in gene-enhancer interaction identification.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877237.1/btag867f1.webp"
+    },
+    {
+     "caption": "Simulation framework, quality assessment, and benchmark evaluation.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877237.1/btag867f2.webp"
+    },
+    {
+     "caption": "SAVI performance on observed datasets.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877237.1/btag867f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag867",
-   "pmcid": null,
+   "pmcid": "PMC13877237",
    "pmid": "43109737",
    "preview": null,
    "preview_tried": true,
@@ -29960,15 +30525,46 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag869",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of VGICs-pred.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f1.webp"
+    },
+    {
+     "caption": "t-SNE projections of ProtT5 embeddings (A) and MLP hidden-layer representations (B, layer 1; C, layer 2; D, layer 3) for VGICs and non-VGICs, showing progressive class separation.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f2.webp"
+    },
+    {
+     "caption": "Benchmarking of VGICs-pred against BLAST.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f3.webp"
+    },
+    {
+     "caption": "Effect of model-driven data augmentation on CKSAAP feature discovery.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f4.webp"
+    },
+    {
+     "caption": "CKSAAP features associated with VGIC and non-VGIC classes.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f5.webp"
+    },
+    {
+     "caption": "CKSAAP feature correlation network for the augmented CD-HIT 0.6 dataset.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877183.1/btag869f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag869",
-   "pmcid": null,
+   "pmcid": "PMC13877183",
    "pmid": "43108465",
    "preview": null,
    "preview_tried": true,
@@ -30386,15 +30982,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag888",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Research motivation.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f1.webp"
+    },
+    {
+     "caption": "Overview of the proposed framework.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f2.webp"
+    },
+    {
+     "caption": "Construction of pocket-residue features.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f3.webp"
+    },
+    {
+     "caption": "Training and inference workflow for structure-grounded interaction summaries.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f4.webp"
+    },
+    {
+     "caption": "Ensemble-averaged predictions versus measured affinity across four evaluation sets.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f5.webp"
+    },
+    {
+     "caption": "RMSE of IMEGN and its ablated variants across four test sets.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f6.webp"
+    },
+    {
+     "caption": "Target-dependent redistribution of ligand-atom cross-attention for identical ligands in different protein pockets.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f7.webp"
+    },
+    {
+     "caption": "Case-level structural inspection of 6OXU and 6Q74.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13876953.1/btag888f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-17",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag888",
-   "pmcid": null,
+   "pmcid": "PMC13876953",
    "pmid": "43108453",
    "preview": null,
    "preview_tried": true,
@@ -30677,6 +31314,27 @@
    "summary": "REMAG provides an automated eukaryotic binning method that scales effectively with the increasing size and sequencing depth of metagenomic datasets.",
    "summary_source": "abstract",
    "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning"
+  },
+  "10.1093/bioinformatics/btag902": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag902",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag902",
+   "pmcid": null,
+   "pmid": "43199355",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "The quick brown fox jumps over the lazy dog.",
+   "summary_source": "abstract",
+   "title": "Bioinformatics, machine learning, and in vitro experiments elucidate the comorbid mechanisms of the aqueous extract of Flueggea virosa in osteoarthritis and rheumatoid arthritis: TNF and STAT3 are key target proteins"
   },
   "10.1093/bioinformatics/btag903": {
    "abstract": null,
@@ -31104,6 +31762,27 @@
    "summary_source": "abstract",
    "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies"
   },
+  "10.1093/bioinformatics/btag931": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag931",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag931",
+   "pmcid": null,
+   "pmid": "43199787",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "We present Trimole-Hybrid, a task-wise model-selection framework that addresses ADMET heterogeneity by selecting or combining predictors built from complementary molecular representations.",
+   "summary_source": "abstract",
+   "title": "Task-wise model selection for heterogeneous ADMET prediction"
+  },
   "10.1093/bioinformatics/btag932": {
    "abstract": null,
    "article_type": "journal-article",
@@ -31188,6 +31867,48 @@
    "summary_source": "abstract",
    "title": "RPcontact: improving RNA-protein contact prediction using language models"
   },
+  "10.1093/bioinformatics/btag936": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag936",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag936",
+   "pmcid": null,
+   "pmid": "43199788",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "We propose IDPGeno, a deep learning framework that integrates genome-wide variants with baseline brain Imaging-Derived Phenotypes (IDPs).",
+   "summary_source": "abstract",
+   "title": "Modelling the Brain Structural Modulation on Genetic Predisposition Enables Personalised Ischaemic Stroke Risk Prediction"
+  },
+  "10.1093/bioinformatics/btag937": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag937",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag937",
+   "pmcid": null,
+   "pmid": "43199798",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "ISOTRYX offers an open-source user-friendly alternative for comprehensive stable isotope metabolomics data processing without requiring advanced bioinformatics skills.",
+   "summary_source": "abstract",
+   "title": "ISOTRYX: a user friendly tool for extraction and correction of stable isotope labelling data from LC-MS data"
+  },
   "10.1093/bioinformatics/btag939": {
    "abstract": null,
    "article_type": "journal-article",
@@ -31229,6 +31950,69 @@
    "summary": "We present ToxKAN, an adverse outcome pathway (AOP)-guided Kolmogorov-Arnold framework that integrates chemical structures and gene expression profiles for mechanistic drug toxicity prediction.",
    "summary_source": "abstract",
    "title": "ToxKAN: A Knowledge-Guided Kolmogorov-Arnold Framework for Mechanistic Drug Toxicity Prediction"
+  },
+  "10.1093/bioinformatics/btag941": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag941",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag941",
+   "pmcid": null,
+   "pmid": "43199797",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "Here, we present kaleidoCell, a GPU-accelerated Python framework for consensus non-negative matrix factorization that identifies reproducible meta-programs across independent samples.",
+   "summary_source": "abstract",
+   "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell"
+  },
+  "10.1093/bioinformatics/btag942": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag942",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag942",
+   "pmcid": null,
+   "pmid": "43199357",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "Results include ranked target tables and global and local pathway visualizations.",
+   "summary_source": "abstract",
+   "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets"
+  },
+  "10.1093/bioinformatics/btag949": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag949",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-17",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-17",
+   "link": "https://doi.org/10.1093/bioinformatics/btag949",
+   "pmcid": null,
+   "pmid": "43199359",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-16",
+   "summary": "We present Phi-HDB, a physics-informed heterogeneous dual-branch framework for continuous promoter strength prediction.",
+   "summary_source": "abstract",
+   "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation"
   },
   "10.1126/science.adq6530": {
    "abstract": null,
