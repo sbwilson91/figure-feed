@@ -848,6 +848,7 @@
   "10.1038/d41586-026-03775-9": "2026-11-19",
   "10.1038/d41586-026-03776-8": "2026-11-20",
   "10.1038/d41586-026-03777-7": "2026-11-19",
+  "10.1038/d41586-026-03778-6": "2026-12-18",
   "10.1038/d41586-026-03780-y": "2026-11-19",
   "10.1038/d41586-026-03783-9": "2026-11-20",
   "10.1038/d41586-026-03784-8": "2026-11-19",
@@ -1006,6 +1007,7 @@
   "10.1038/d41586-026-04042-7": "2026-12-10",
   "10.1038/d41586-026-04043-6": "2026-12-16",
   "10.1038/d41586-026-04044-5": "2026-12-16",
+  "10.1038/d41586-026-04046-3": "2026-12-18",
   "10.1038/d41586-026-04047-2": "2026-12-16",
   "10.1038/d41586-026-04049-0": "2026-12-10",
   "10.1038/d41586-026-04052-5": "2026-12-16",
@@ -1040,6 +1042,8 @@
   "10.1038/d41586-026-04138-0": "2026-12-16",
   "10.1038/d41586-026-04156-y": "2026-12-17",
   "10.1038/d41586-026-04158-w": "2026-12-17",
+  "10.1038/d41586-026-04159-9": "2026-12-18",
+  "10.1038/d41586-026-04168-8": "2026-12-18",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -1067,6 +1071,7 @@
   "10.1038/s41563-026-02804-2": "2026-12-01",
   "10.1038/s41563-026-02807-z": "2026-12-05",
   "10.1038/s41563-026-02808-y": "2026-11-20",
+  "10.1038/s41563-026-02811-3": "2026-12-18",
   "10.1038/s41563-026-02820-2": "2026-12-08",
   "10.1038/s41563-026-02825-x": "2026-12-11",
   "10.1038/s41563-026-02827-9": "2026-11-25",
@@ -1076,6 +1081,7 @@
   "10.1038/s41563-026-02837-7": "2026-12-16",
   "10.1038/s41563-026-02839-5": "2026-12-04",
   "10.1038/s41563-026-02844-8": "2026-12-17",
+  "10.1038/s41563-026-02845-7": "2026-12-18",
   "10.1038/s41586-026-10955-0": "2026-10-27",
   "10.1038/s41586-026-10966-x": "2026-11-07",
   "10.1038/s41586-026-10974-x": "2026-11-20",
@@ -1211,6 +1217,7 @@
   "10.1038/s41592-026-03324-2": "2026-12-08",
   "10.1038/s41592-026-03325-1": "2026-11-07",
   "10.1038/s41592-026-03327-z": "2026-11-20",
+  "10.1038/s41592-026-03331-3": "2026-12-18",
   "10.1038/s41592-026-03335-z": "2026-11-09",
   "10.1038/s41592-026-03336-y": "2026-11-07",
   "10.1038/s41592-026-03338-w": "2026-11-07",
@@ -1233,6 +1240,7 @@
   "10.1038/s41592-026-03404-3": "2026-12-05",
   "10.1038/s41592-026-03405-2": "2026-12-10",
   "10.1038/s41592-026-03406-1": "2026-11-23",
+  "10.1038/s41592-026-03411-4": "2026-12-18",
   "10.1038/s41592-026-03412-3": "2026-12-07",
   "10.1038/s41592-026-03416-z": "2026-11-24",
   "10.1038/s41592-026-03417-y": "2026-12-09",
@@ -4619,6 +4627,27 @@
    "summary_source": "abstract",
    "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction"
   },
+  "10.1016/j.cell.2026.11.030": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1016/j.cell.2026.11.030",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "Cell",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "licence_checked": "2026-12-18",
+   "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01444-3?rss=yes",
+   "pmcid": null,
+   "pmid": null,
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": null,
+   "summary_source": null,
+   "title": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking"
+  },
   "10.1016/j.cell.2026.11.031": {
    "abstract": null,
    "article_type": "Article",
@@ -6416,12 +6445,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00383-8?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205380",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These findings identify the DOT1L-BCOR axis as a regulator of DE differentiation and provide a strategy to overcome differentiation resistance.",
+   "summary_source": "abstract",
    "title": "DOT1L-BCOR axis impedes definitive endoderm differentiation in hPSCs through a polycomb-mediated barrier"
   },
   "10.1016/j.stemcr.2026.103173": {
@@ -6437,12 +6466,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00384-X?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205385",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we map scRNA-seq data from 12 stem cell-based axial organoids to stage-matched human and cynomolgus monkey embryo references.",
+   "summary_source": "abstract",
    "title": "Comparative embryo-mapping reveals neural bias of neuromesodermal progenitors in human stem cell axial elongation models"
   },
   "10.1016/j.stemcr.2026.103174": {
@@ -6458,12 +6487,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00385-1?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205379",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we investigated XACT, an X-linked lncRNA transiently expressed during early human embryogenesis.",
+   "summary_source": "abstract",
    "title": "Upregulated lncRNA XACT rewires pluripotency and blocks developmental program in human stem cells"
   },
   "10.1016/j.stemcr.2026.103175": {
@@ -6479,12 +6508,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00386-3?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205383",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Together, this knowledge may enable tailored protocols for segment-specific disease modeling.",
+   "summary_source": "abstract",
    "title": "Early nephron polarity and distal identity vary in response to WNT duration and FGF ligand in kidney organoids"
   },
   "10.1016/j.stemcr.2026.103177": {
@@ -6500,12 +6529,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00388-7?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205382",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We demonstrate the generation of functional adult hearts in acardiac Mesp1 and Mesp2 homozygous double-knockout (Mesp1/2-/-) mice via blastocyst complementation.",
+   "summary_source": "abstract",
    "title": "Heart generation via blastocyst complementation in Mesp1/2-deficient rodents"
   },
   "10.1016/j.stemcr.2026.103178": {
@@ -6521,12 +6550,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00389-9?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205384",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we show that deficiency of YTHDC1, a nuclear m6A reader, selectively triggers apoptosis and impairs self-renewal in undifferentiated hESCs, but not in differentiated derivatives.",
+   "summary_source": "abstract",
    "title": "YTHDC1 safeguards human embryonic stem cell viability via transcriptional control of survival genes"
   },
   "10.1016/s0140-6736(26)00754-3": {
@@ -6650,6 +6679,27 @@
    "summary_source": "abstract",
    "title": "Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial"
   },
+  "10.1016/s0140-6736(26)01424-8": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)01424-8",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "The Lancet",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01424-8/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "42785338",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-09-24",
+   "summary": "The trial did not show a clinical benefit of faecal microbiota transplantation in patients with IBS.",
+   "summary_source": "abstract",
+   "title": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial"
+  },
   "10.1016/s0140-6736(26)01480-7": {
    "abstract": null,
    "article_type": "Articles",
@@ -6670,6 +6720,27 @@
    "summary": "Mitapivat, an oral pyruvate kinase activator, with a novel mechanism that ameliorates haemolytic anaemia, has the potential to be an effective and convenient disease-modifying treatment for people with sickle cell disease.",
    "summary_source": "abstract",
    "title": "Efficacy and safety of mitapivat in patients with sickle cell disease (RISE UP): a phase 3, double-blind, global, randomised, placebo-controlled trial"
+  },
+  "10.1016/s0140-6736(26)01499-6": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)01499-6",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "The Lancet",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "43112881",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-30",
+   "summary": "Amlitelimab given every 4 weeks or 12 weeks showed improvements across efficacy endpoints over time and was well tolerated in participants with moderate-to-severe atopic dermatitis.",
+   "summary_source": "abstract",
+   "title": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials"
   },
   "10.1016/s0140-6736(26)01535-7": {
    "abstract": null,
@@ -6944,6 +7015,27 @@
    "summary_source": "abstract",
    "title": "14-day versus 28-day trifluridine–tipiracil plus bevacizumab for refractory metastatic colorectal cancer (PRABITAS): a pragmatic, multicentre, open-label, randomised, phase 3, non-inferiority trial in Japan"
   },
+  "10.1016/s0140-6736(26)01806-4": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)01806-4",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "The Lancet",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01806-4/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "43044617",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-17",
+   "summary": "TriPRIL showed a favourable safety profile and warrants further investigation in patients with relapsed or refractory multiple myeloma, including those previously treated with BCMA-directed CAR T-cell therapy.",
+   "summary_source": "abstract",
+   "title": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial"
+  },
   "10.1016/s0140-6736(26)01818-0": {
    "abstract": null,
    "article_type": null,
@@ -7069,6 +7161,27 @@
    "summary": "We found no evidence to support prone positioning or HFOV as first-line strategies to improve ventilator-free days in patients with early, moderate-to-severe PARDS.",
    "summary_source": "abstract",
    "title": "Prone positioning and high-frequency oscillatory ventilation in early paediatric acute respiratory distress syndrome (PROSpect): an international, two-by-two factorial, response-adaptive, phase 3, randomised controlled trial"
+  },
+  "10.1016/s0140-6736(26)01953-7": {
+   "abstract": null,
+   "article_type": "Articles",
+   "doi": "10.1016/s0140-6736(26)01953-7",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "The Lancet",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/fulltext?rss=yes",
+   "pmcid": null,
+   "pmid": "43014326",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-11-11",
+   "summary": "This study establishes proof of concept for GDF8 inhibition by trevogrumab alone as a generally well tolerated strategy to preserve lean mass during GLP-1 receptor agonist-induced weight loss.",
+   "summary_source": "abstract",
+   "title": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial"
   },
   "10.1016/s0140-6736(26)02026-x": {
    "abstract": null,
@@ -8259,6 +8372,27 @@
    "summary_source": "abstract",
    "title": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis"
   },
+  "10.1038/s41563-026-02824-y": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02824-y",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.nature.com/articles/s41563-026-02824-y",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02824-y/MediaObjects/41563_2026_2824_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-18",
+   "summary": null,
+   "summary_source": null,
+   "title": "Supercurrent confined to edges in bulk-conducting SnTe(111) films"
+  },
   "10.1038/s41563-026-02826-w": {
    "abstract": null,
    "article_type": "Article",
@@ -8293,12 +8427,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41563-026-02828-8",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43206519",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report an anti-swelling and vacuum-processable organohydrogel that enables the direct vacuum deposition of metals onto soft, water-containing substrates.",
+   "summary_source": "abstract",
    "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors"
   },
   "10.1038/s41563-026-02832-y": {
@@ -8321,6 +8455,27 @@
    "summary": "Here we show a multimodal cell membrane-coated lipid nanoparticle formulation with modular enzymatic functionalization for messenger RNA therapy to treat acute respiratory distress syndrome.",
    "summary_source": "abstract",
    "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome"
+  },
+  "10.1038/s41563-026-02833-x": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02833-x",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://www.nature.com/articles/s41563-026-02833-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02833-x/MediaObjects/41563_2026_2833_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-18",
+   "summary": null,
+   "summary_source": null,
+   "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor"
   },
   "10.1038/s41586-025-09064-1": {
    "abstract": null,
@@ -13505,15 +13660,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11230-y",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Epigenetic-focused CyTOF analysis of human breast tumours reveals intertumour and intratumour heterogeneity.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Luminal breast tumours contain basal-like cells associated with distinct epigenetic signature and pro-oncogenic features.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig2_HTML.webp"
+    },
+    {
+     "caption": "DNA methylation and single-cell chromatin mapping support basal-like and luminal cell states.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Expanded EPINUC analysis enables the detection of early-stage luminal breast cancer from blood samples.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig4_HTML.webp"
+    },
+    {
+     "caption": "EPINUC reveals differences in PTMs associated with basal-like cells in the plasma of patients who developed recurrent disease.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Tumor cell classification into Cycling, basal-like and luminal subpopulations.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig6_ESM.webp"
+    },
+    {
+     "caption": "CyTOF analysis of MCF7 cells and luminal PDX models confirms cell-intrinsic epigenetic states.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Machine-learning-based classification of epigenetic distinct sub-populations within luminal breast tumors.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877482.1/41586_2026_11230_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-11-12",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
    "licence_checked": "2026-11-12",
    "link": "https://www.nature.com/articles/s41586-026-11230-y",
-   "pmcid": null,
+   "pmcid": "PMC13877482",
    "pmid": "43015472",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11230-y/MediaObjects/41586_2026_11230_Fig1_HTML.png",
    "preview_tried": true,
@@ -13850,15 +14046,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11240-w",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Distinct mechanical alteration of nuclei at the two-cell embryonic stage in mice.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Embryos with stiff two-cell nuclei often fail in preimplantation development.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig2_HTML.webp"
+    },
+    {
+     "caption": "The autophagy factor LC3 clears lamin B1 from the two-cell nuclear envelope.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Deformable two-cell nuclei facilitate major ZGA.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig4_HTML.webp"
+    },
+    {
+     "caption": "The deformable nuclei ensure active Pol II accumulation and ZGA gene loci positioning.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Nuclear shape dynamics at the earliest embryonic stages.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Validation of the nanocapillary-based mechanical measurement.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Additional data for the relationship between 2-cell nuclear stiffness and preimplantation development.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877467.1/41586_2026_11240_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-11-12",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
    "licence_checked": "2026-11-12",
    "link": "https://www.nature.com/articles/s41586-026-11240-w",
-   "pmcid": null,
+   "pmcid": "PMC13877467",
    "pmid": "43015476",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11240-w/MediaObjects/41586_2026_11240_Fig1_HTML.png",
    "preview_tried": true,
@@ -14285,15 +14522,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11259-z",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "NVR1 generates 2′,3′-cAMP/cGMP and ApG>p.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig1_HTML.webp"
+    },
+    {
+     "caption": "NIB1 senses 2′,3′-cNMP and ApG>p.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig2_HTML.webp"
+    },
+    {
+     "caption": "NIB1 enhances 2′,3′-cAMP/cGMP and ApG>p production by NVR1.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig3_HTML.webp"
+    },
+    {
+     "caption": "NIB1 regulates rice defence against insect herbivory.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig4_HTML.webp"
+    },
+    {
+     "caption": "NIB1 absorbs EDS1 into nuclear condensates.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Insect oral secretory RNaseT2 induces plant cell death.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig6_ESM.webp"
+    },
+    {
+     "caption": "NVR1 elicits plant defense responses.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig7_ESM.webp"
+    },
+    {
+     "caption": "The RNaseT2-GRP interaction is general.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877614.1/41586_2026_11259_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-11-12",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
    "licence_checked": "2026-11-12",
    "link": "https://www.nature.com/articles/s41586-026-11259-z",
-   "pmcid": null,
+   "pmcid": "PMC13877614",
    "pmid": "43015460",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11259-z/MediaObjects/41586_2026_11259_Fig1_HTML.png",
    "preview_tried": true,
@@ -17402,15 +17680,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11372-z",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "BAF and lignin characterization.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Lignin monomer yields, delignification and solubility.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Mass balance of BAF fractionation and lignin hydrogenolysis.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Material properties of BAF pulp and lignin.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig4_HTML.webp"
+    },
+    {
+     "caption": "The 1H-13C HSQC NMR spectra of.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig5_ESM.webp"
+    },
+    {
+     "caption": "Protection agent screening.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Mass balance of the BAF and Kraft processes.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Process flow diagrams showing the BAF process and the conventional Kraft process without lignin recovery in continuous production.",
+     "label": "Extended Data Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877617.1/41586_2026_11372_Fig8_ESM.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-16",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11372-z",
-   "pmcid": null,
+   "pmcid": "PMC13877617",
    "pmid": "43199642",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11372-z/MediaObjects/41586_2026_11372_Fig1_HTML.png",
    "preview_tried": true,
@@ -17538,15 +17857,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11381-y",
-   "figure_source": null,
-   "figures": [],
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Multiscale circuit architecture of the mouse brain and its collaborative mapping in the BICCN anatomy and morphology working group.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Single-neuron reconstructions.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig2_HTML.webp"
+    },
+    {
+     "caption": "BICCN neuron tracing, analysis and visualization platforms.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig3_HTML.webp"
+    },
+    {
+     "caption": "3D cell type density mapping in adult and postnatally developing mouse brains.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Next-generation reference atlases.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Examples of BICCN anatomy and morphology findings.",
+     "label": "Fig. 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig6_HTML.webp"
+    },
+    {
+     "caption": "Anatomy and morphology BICCN resources.",
+     "label": "Fig. 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig7_HTML.webp"
+    },
+    {
+     "caption": "3D visualization of whole-brain cell-type distributions.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877620.1/41586_2026_11381_Fig8_ESM.webp"
+    }
+   ],
    "figures_added": null,
    "first_seen": "2026-12-16",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11381-y",
-   "pmcid": null,
+   "pmcid": "PMC13877620",
    "pmid": "43199644",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11381-y/MediaObjects/41586_2026_11381_Fig1_HTML.png",
    "preview_tried": true,
@@ -18135,15 +18495,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11402-w",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Fabrication of a display unit by the FSA of 18-µm-sized square GaN microLEDs.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig1_HTML.webp"
+    },
+    {
+     "caption": "FSA yield comparison in three different oxidative process media, characterized as M1, M2 and M3.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Media-dependent receptor stability.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig3_HTML.webp"
+    },
+    {
+     "caption": "MicroLED display unit depicting top contact, cross-section, electrical and optical characterization and operation.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Temperature-dependent viscosity of the self-assembly solution.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig5_ESM.webp"
+    },
+    {
+     "caption": "FSA of 18-µm-sized square GaN LEDs on 10-µm-sized square solder-coated binding sites on 8.5 × 20.0-mm2 Si substrate with busbar electrical connections.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Dip versus dispense coating process and 10-µm solder topographic characterization.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig7_ESM.webp"
+    },
+    {
+     "caption": "FSA agitation dynamics and time-resolved assembly kinetics.",
+     "label": "Extended Data Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13877492.1/41586_2026_11402_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-12-09",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-09",
    "link": "https://www.nature.com/articles/s41586-026-11402-w",
-   "pmcid": null,
+   "pmcid": "PMC13877492",
    "pmid": "43161484",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png",
    "preview_tried": true,
@@ -19297,12 +19698,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41586-026-11536-x",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43205905",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we develop an experimentally calibrated, descriptor-guided machine-learning framework identifying Lewis-base additives that regulate perovskite crystallization on heterogeneous CIGS substrates.",
+   "summary_source": "abstract",
    "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems"
   },
   "10.1038/s41587-026-03284-0": {
@@ -22091,12 +22492,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41592-026-03353-x",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43206566",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03353-x/MediaObjects/41592_2026_3353_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present LongBench, a matched, multiplatform reference dataset spanning bulk, single-cell and single-nucleus transcriptomics across eight human lung cancer cell lines with synthetic spike-in controls.",
+   "summary_source": "abstract",
    "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
   },
   "10.1038/s41592-026-03354-w": {
@@ -22388,12 +22789,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41592-026-03373-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43206568",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03373-7/MediaObjects/41592_2026_3373_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present a systematic evaluation of diploid donor-specific assemblies (DSAs)-generated based on hybrid long-read sequencing data-as the reference genome for detecting somatic SVs.",
+   "summary_source": "abstract",
    "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes"
   },
   "10.1038/s41592-026-03376-4": {
@@ -22692,12 +23093,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41592-026-03395-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43206567",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03395-1/MediaObjects/41592_2026_3395_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present muSim, a modular framework for integrating user-defined musculoskeletal models, training algorithms, tasks and constraints with analysis modules that quantify the alignment between the trained RNN and recorded neural data at the population and single-unit levels.",
+   "summary_source": "abstract",
    "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling"
   },
   "10.1038/s41592-026-03409-y": {
@@ -22713,12 +23114,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.nature.com/articles/s41592-026-03409-y",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43206569",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03409-y/MediaObjects/41592_2026_3409_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we address these limitations by generating training data with a simulator.",
+   "summary_source": "abstract",
    "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context"
   },
   "10.1038/s41592-026-03410-5": {
@@ -31304,15 +31705,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag895",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of VeCoS.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f1.webp"
+    },
+    {
+     "caption": "Protein-wise median Vina Scores across 100 test targets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f2.webp"
+    },
+    {
+     "caption": "Target-level comparison across 12 locally evaluated methods.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f3.webp"
+    },
+    {
+     "caption": "Inter-step displacement during ligand sampling with PAFlow and VeCoS.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f4.webp"
+    },
+    {
+     "caption": "Pocket-relative trajectory and terminal geometry metrics for PAFlow and VeCoS.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f5.webp"
+    },
+    {
+     "caption": "VeCoR modifies intermediate sampling trajectories.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f6.webp"
+    },
+    {
+     "caption": "SMILES semantic conditioning shifts the QED distribution while retaining a favorable Vina-score profile.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f7.webp"
+    },
+    {
+     "caption": "Spatial distribution of generated ligand atoms relative to the reference-ligand region.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881380.1/btag895f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag895",
-   "pmcid": null,
+   "pmcid": "PMC13881380",
    "pmid": "43109728",
    "preview": null,
    "preview_tried": true,
@@ -31325,15 +31767,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag896",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "MIMOSA system architecture, data flow, and evaluation using publicly available datasets.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879895.1/btag896f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag896",
-   "pmcid": null,
+   "pmcid": "PMC13879895",
    "pmid": "43109752",
    "preview": null,
    "preview_tried": true,
@@ -31543,15 +31991,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag905",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overall architecture of HIVPep-Mamba.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879894.1/btag905f1.webp"
+    },
+    {
+     "caption": "Evaluation of peptides generated by HIVPep-Generator.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879894.1/btag905f2.webp"
+    },
+    {
+     "caption": "Discriminative performance of HIVPep-Classifier.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879894.1/btag905f3.webp"
+    },
+    {
+     "caption": "Feature-space visualization and interpretability analysis of HIVPep-Classifier.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879894.1/btag905f4.webp"
+    },
+    {
+     "caption": "ADCP docking comparison of the C34 reference peptide and candidate_0002 with the HIV-1 gp41 NHR trimer.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13879894.1/btag905f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-18",
    "first_seen": "2026-12-04",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-04",
    "link": "https://doi.org/10.1093/bioinformatics/btag905",
-   "pmcid": null,
+   "pmcid": "PMC13879894",
    "pmid": "43127685",
    "preview": null,
    "preview_tried": true,
@@ -32169,6 +32643,27 @@
    "summary_source": "abstract",
    "title": "Leakage-Free Evaluation of Layer Choice in Protein Language Models for Mutation Effect Prediction"
   },
+  "10.1093/bioinformatics/btag946": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag946",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-18",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-18",
+   "link": "https://doi.org/10.1093/bioinformatics/btag946",
+   "pmcid": null,
+   "pmid": "43207336",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-17",
+   "summary": "We present the first tool that constructs a Burrows-Wheeler Transform with guaranteed minimum number of runs (optBWT), by combining i) an algorithm that builds the BWT from a string collection (either SAIS-based [Boucher et al., SPIRE 2021] or BCR [Bauer et al., TCS 2013]); ii) the SAP-array data…",
+   "summary_source": "abstract",
+   "title": "Computing the optimal BWT and r-index of very large string collections"
+  },
   "10.1093/bioinformatics/btag948": {
    "abstract": null,
    "article_type": "journal-article",
@@ -32182,12 +32677,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://doi.org/10.1093/bioinformatics/btag948",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204444",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We present TEDlm, pretrained on domain segments with a masked-language training objective, and TEDlm3D, which adds a Cα distance-guided contact loss obtained from the AlphaFold models.",
+   "summary_source": "abstract",
    "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction"
   },
   "10.1093/bioinformatics/btag949": {
@@ -32518,12 +33013,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204695",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These experiments serve as a benchmark for the theory of van Hove systems and anomalous metals.",
+   "summary_source": "abstract",
    "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4"
   },
   "10.1126/science.adx4170": {
@@ -32770,12 +33265,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204666",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our study addresses the long-standing δ13C paradox in secondary microbial gas by revealing a previously unrecognized mechanism for 13C-enriched microbial methane formation in subsurface environments.",
+   "summary_source": "abstract",
    "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane"
   },
   "10.1126/science.adz4600": {
@@ -33043,12 +33538,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204686",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our results instead imply that convergent life-history changes, including smaller body size and fewer but larger eggs, can rapidly reshape mutation rates.",
+   "summary_source": "abstract",
    "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders"
   },
   "10.1126/science.aeb4554": {
@@ -33253,12 +33748,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204696",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This versatile method is extendable to electron beam-sensitive metal-organic frameworks, providing atomic-scale insights for rational adsorbent design.",
+   "summary_source": "abstract",
    "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites"
   },
   "10.1126/science.aec7662": {
@@ -33316,12 +33811,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204701",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "It supports effective therapy across six gastrointestinal scenarios and gastrointestinal-adjacent vital organs, holding promise for an incision-free, sustainable power supply paradigm for next-generation devices.",
+   "summary_source": "abstract",
    "title": "Eating battery noodles for in-body power"
   },
   "10.1126/science.aed1271": {
@@ -33694,12 +34189,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204699",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We identify extracellular matrix-integrin-YAP1/TEAD signaling as a critical brake on this lineage transition.",
+   "summary_source": "abstract",
    "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD"
   },
   "10.1126/science.aee1827": {
@@ -33841,12 +34336,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204667",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we identify an unrecognized synergy between oxidative and nonoxidative neutrophil defenses.",
+   "summary_source": "abstract",
    "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators"
   },
   "10.1126/science.aee6967": {
@@ -34030,12 +34525,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204700",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we describe a form of mRNA processing that adds uridine or adenosine nucleotides to the 5' end of mRNAs during transcription initiation, which we refer to as 5' expansion.",
+   "summary_source": "abstract",
    "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations"
   },
   "10.1126/science.aef0940": {
@@ -34282,12 +34777,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204674",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These findings reveal an unexpected link between cellular metabolism and the molecular action of antiseizure drugs and show how metabolic changes can render an established therapeutic target drug resistant.",
+   "summary_source": "abstract",
    "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications"
   },
   "10.1126/science.aef6372": {
@@ -34555,12 +35050,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204678",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we report supramolecular plastics (SPs⊃CO2) using CO2 as a monomer, where a mixture of multitopic amines and guanidines can not only stably capture pure CO2 but also dilute CO2 from the air, affording a salt-bridged guanidinium carbamate supramolecular polymer.",
+   "summary_source": "abstract",
    "title": "Supramolecular plastics from carbon dioxide"
   },
   "10.1126/science.aeg3800": {
@@ -34786,12 +35281,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204680",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levant (approximately 110,000 to 80,000 years ago).",
+   "summary_source": "abstract",
    "title": "A stalled 100,000-year-old human expansion wave out of Africa"
   },
   "10.1126/science.aeg9760": {
@@ -35605,12 +36100,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204691",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "These findings define a type III-E defense pathway that converts RNA-guided proteolysis into pore-forming abortive infection, highlighting the functional diversity of type III-E CRISPR proteases.",
+   "summary_source": "abstract",
    "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense"
   },
   "10.1126/science.aej0828": {
@@ -35731,12 +36226,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204672",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This work paves the way for simultaneous spectroscopy and transport measurements of cavity-matter hybrid systems at millikelvin temperatures.",
+   "summary_source": "abstract",
    "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures"
   },
   "10.1126/science.aej9101": {
@@ -35773,12 +36268,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204694",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our approach provides a route for coherently controlling solid-state nuclear spin ensembles.",
+   "summary_source": "abstract",
    "title": "Phase locking nuclear spins in silicon with spin-orbit coupling"
   },
   "10.1126/science.aek2102": {
@@ -35815,12 +36310,12 @@
    "licence_checked": "2026-12-17",
    "link": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43204684",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-17",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we report a nonlinear pyroelectric generator based on lead-free (Ba0.65Sr0.35)TiO3 multilayer capacitors that achieves a continuous active specific power of 87 watts per kilogram, nearly twice that of the lead-based benchmark.",
+   "summary_source": "abstract",
    "title": "High-specific-power lead-free nonlinear pyroelectric generator"
   },
   "10.1126/science.aek5696": {
