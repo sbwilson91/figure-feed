@@ -1257,6 +1257,7 @@
   "10.1038/s41592-026-03417-y": "2026-12-09",
   "10.1038/s41592-026-03418-x": "2026-12-08",
   "10.1038/s41592-026-03419-w": "2026-12-09",
+  "10.1038/s41592-026-03425-y": "2026-12-20",
   "10.1056/nejmc2514812": "2026-10-29",
   "10.1056/nejmc2516395": "2026-10-27",
   "10.1056/nejmc2517823": "2026-11-19",
@@ -18707,7 +18708,7 @@
    "licence": null,
    "licence_checked": "2026-12-09",
    "link": "https://www.nature.com/articles/s41586-026-11408-4",
-   "pmcid": null,
+   "pmcid": "PMC13888352",
    "pmid": "43161473",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11408-4/MediaObjects/41586_2026_11408_Fig1_HTML.png",
    "preview_tried": true,
@@ -31345,15 +31346,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag875",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Architecture and pipeline of CLASP.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881490.1/btag875f1.webp"
+    },
+    {
+     "caption": "Cross-modal alignment, parameter efficiency, and sequence retrieval performance.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881490.1/btag875f2.webp"
+    },
+    {
+     "caption": "Protein-family organization in CLASP structure and sequence embeddings.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881490.1/btag875f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag875",
-   "pmcid": null,
+   "pmcid": "PMC13881490",
    "pmid": "43108457",
    "preview": null,
    "preview_tried": true,
@@ -31366,15 +31383,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag880",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "The input structure is transformed into a prior, with the scheduler-controlled interpolation mixing the noise and the true residue sequence, combined with time-step embedding.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881496.1/btag880f1.webp"
+    },
+    {
+     "caption": "Performance on different protein lengths.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881496.1/btag880f2.webp"
+    },
+    {
+     "caption": "Folding comparison of our designed sequences (pallid) and the native sequences (cyan).",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881496.1/btag880f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag880",
-   "pmcid": null,
+   "pmcid": "PMC13881496",
    "pmid": "43108763",
    "preview": null,
    "preview_tried": true,
@@ -31481,15 +31514,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag884",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of mETHYLotest workflows and visualization options for DNA methylation analysis.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881495.1/btag884f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag884",
-   "pmcid": null,
+   "pmcid": "PMC13881495",
    "pmid": "43108742",
    "preview": null,
    "preview_tried": true,
@@ -31502,15 +31541,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag885",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "MetaCube applied to a pre-aggregated CZ CELLxGENE Census metadata snapshot, drilling from general-tissue-level coverage into the human brain.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881487.1/btag885f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag885",
-   "pmcid": null,
+   "pmcid": "PMC13881487",
    "pmid": "43108764",
    "preview": null,
    "preview_tried": true,
@@ -31523,15 +31568,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag886",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Workflow of the OvFilter algorithm.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885932.1/btag886f1.webp"
+    },
+    {
+     "caption": "Comparison of resource usage on simulated datasets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885932.1/btag886f2.webp"
+    },
+    {
+     "caption": "Parameter sensitivity analysis of OvFilter on Chr1 and Chr8 HiFi simulated data.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885932.1/btag886f3.webp"
+    },
+    {
+     "caption": "Downstream assembly performance comparison in the subtelomeric regions of Chr8 and ChrX.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885932.1/btag886f4.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag886",
-   "pmcid": null,
+   "pmcid": "PMC13885932",
    "pmid": "43109754",
    "preview": null,
    "preview_tried": true,
@@ -31996,15 +32062,51 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag903",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of SpLin.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f1.webp"
+    },
+    {
+     "caption": "Spatial ageing distribution characteristics in different tissues of male mice.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f2.webp"
+    },
+    {
+     "caption": "Ageing patterns in the T&B WP region of mouse spleen.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f3.webp"
+    },
+    {
+     "caption": "MCS analysis based on NACGs related to the leading-edge area identifies two candidate heterogeneous tumour invasion hotspot regions.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f4.webp"
+    },
+    {
+     "caption": "Intestinal segment partitioning and function in mouse intestine.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f5.webp"
+    },
+    {
+     "caption": "SpLin supports candidate localization of lymph node structural domains through spatial colocalization analysis and defines 35 genes associated with lymph nodes.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f6.webp"
+    },
+    {
+     "caption": "Candidate IBD-related MCSR and its GO enrichment results.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13881488.1/btag903f7.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-12-03",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-03",
    "link": "https://doi.org/10.1093/bioinformatics/btag903",
-   "pmcid": null,
+   "pmcid": "PMC13881488",
    "pmid": "43119893",
    "preview": null,
    "preview_tried": true,
@@ -32112,15 +32214,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag907",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of TRACE.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887400.1/btag907f1.webp"
+    },
+    {
+     "caption": "Spatial recovery of representative marker-gene expression.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887400.1/btag907f2.webp"
+    },
+    {
+     "caption": "Recovery of pathology-associated tissue compartments and the HER2/17q12 boundary programme on the HER2ST test section SPA148.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887400.1/btag907f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-12-03",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-03",
    "link": "https://doi.org/10.1093/bioinformatics/btag907",
-   "pmcid": null,
+   "pmcid": "PMC13887400",
    "pmid": "43122954",
    "preview": null,
    "preview_tried": true,
@@ -32196,15 +32314,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag911",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the scHetGTL framework.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885936.1/btag911f1.webp"
+    },
+    {
+     "caption": "Label transfer performance of scHetGTL in closed-set and cell-type inconsistency settings.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885936.1/btag911f2.webp"
+    },
+    {
+     "caption": "Open-set annotation performance on the CITE-ASAP dataset.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885936.1/btag911f3.webp"
+    },
+    {
+     "caption": "Application of scHetGTL to GBM scATAC-seq annotation and downstream analysis.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885936.1/btag911f4.webp"
+    },
+    {
+     "caption": "Ablation and parameter sensitivity analysis results.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885936.1/btag911f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-20",
    "first_seen": "2026-12-09",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-09",
    "link": "https://doi.org/10.1093/bioinformatics/btag911",
-   "pmcid": null,
+   "pmcid": "PMC13885936",
    "pmid": "43155423",
    "preview": null,
    "preview_tried": true,
