@@ -1008,6 +1008,7 @@
   "10.1038/d41586-026-04042-7": "2026-12-10",
   "10.1038/d41586-026-04043-6": "2026-12-16",
   "10.1038/d41586-026-04044-5": "2026-12-16",
+  "10.1038/d41586-026-04045-4": "2026-12-21",
   "10.1038/d41586-026-04046-3": "2026-12-18",
   "10.1038/d41586-026-04047-2": "2026-12-16",
   "10.1038/d41586-026-04049-0": "2026-12-10",
@@ -1070,6 +1071,7 @@
   "10.1038/s41563-026-02785-2": "2026-11-07",
   "10.1038/s41563-026-02788-z": "2026-11-07",
   "10.1038/s41563-026-02790-5": "2026-11-09",
+  "10.1038/s41563-026-02791-4": "2026-12-21",
   "10.1038/s41563-026-02794-1": "2026-11-07",
   "10.1038/s41563-026-02796-z": "2026-11-25",
   "10.1038/s41563-026-02797-y": "2026-11-10",
@@ -1089,6 +1091,7 @@
   "10.1038/s41563-026-02836-8": "2026-12-05",
   "10.1038/s41563-026-02837-7": "2026-12-16",
   "10.1038/s41563-026-02839-5": "2026-12-04",
+  "10.1038/s41563-026-02843-9": "2026-12-21",
   "10.1038/s41563-026-02844-8": "2026-12-17",
   "10.1038/s41563-026-02845-7": "2026-12-18",
   "10.1038/s41586-026-10955-0": "2026-10-27",
@@ -1150,6 +1153,8 @@
   "10.1038/s41586-026-11527-y": "2026-12-14",
   "10.1038/s41586-026-11528-x": "2026-12-11",
   "10.1038/s41586-026-11529-w": "2026-12-10",
+  "10.1038/s41586-026-11551-y": "2026-12-21",
+  "10.1038/s41586-026-11555-8": "2026-12-21",
   "10.1038/s41587-026-03297-9": "2026-10-27",
   "10.1038/s41587-026-03317-8": "2026-10-27",
   "10.1038/s41587-026-03324-9": "2026-10-27",
@@ -1223,6 +1228,7 @@
   "10.1038/s41592-026-03307-3": "2026-11-30",
   "10.1038/s41592-026-03309-1": "2026-11-20",
   "10.1038/s41592-026-03315-3": "2026-11-30",
+  "10.1038/s41592-026-03316-2": "2026-12-21",
   "10.1038/s41592-026-03317-1": "2026-11-26",
   "10.1038/s41592-026-03320-6": "2026-11-11",
   "10.1038/s41592-026-03324-2": "2026-12-08",
@@ -1242,6 +1248,7 @@
   "10.1038/s41592-026-03377-3": "2026-11-30",
   "10.1038/s41592-026-03379-1": "2026-12-20",
   "10.1038/s41592-026-03387-1": "2026-11-27",
+  "10.1038/s41592-026-03396-0": "2026-12-21",
   "10.1038/s41592-026-03397-z": "2026-12-05",
   "10.1038/s41592-026-03398-y": "2026-12-05",
   "10.1038/s41592-026-03399-x": "2026-12-05",
@@ -1252,6 +1259,7 @@
   "10.1038/s41592-026-03404-3": "2026-12-05",
   "10.1038/s41592-026-03405-2": "2026-12-10",
   "10.1038/s41592-026-03406-1": "2026-11-23",
+  "10.1038/s41592-026-03407-0": "2026-12-21",
   "10.1038/s41592-026-03411-4": "2026-12-18",
   "10.1038/s41592-026-03412-3": "2026-12-07",
   "10.1038/s41592-026-03416-z": "2026-11-24",
@@ -8279,6 +8287,27 @@
    "summary": "This work highlights the power of interfacial control within composite cathodes, and demonstrates another approach for designing high-energy-density all-solid-state lithium-sulfur batteries for next-generation energy storage.",
    "summary_source": "abstract",
    "title": "High-loading all-solid-state lithium–sulfur batteries enabled by tailored sulfur–sulfide and sulfur–carbon interfaces"
+  },
+  "10.1038/s41563-026-02814-0": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41563-026-02814-0",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Materials",
+   "licence": null,
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41563-026-02814-0",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02814-0/MediaObjects/41563_2026_2814_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries"
   },
   "10.1038/s41563-026-02815-z": {
    "abstract": null,
@@ -21615,6 +21644,43 @@
    "summary_source": "abstract",
    "title": "Spatial single-cell mapping of transcriptional differences across genetic backgrounds in mouse brains"
   },
+  "10.1038/s41592-026-03293-6": {
+   "abstract": null,
+   "article_type": "Analysis",
+   "doi": "10.1038/s41592-026-03293-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03293-6/MediaObjects/41592_2026_3293_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03293-6/MediaObjects/41592_2026_3293_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03293-6/MediaObjects/41592_2026_3293_Fig3_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41592-026-03293-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03293-6/MediaObjects/41592_2026_3293_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "Template-based RNA structure prediction advanced through a blind code competition"
+  },
   "10.1038/s41592-026-03295-4": {
    "abstract": null,
    "article_type": "Resource",
@@ -22288,6 +22354,27 @@
    "summary_source": "abstract",
    "title": "Characterizing the solution space of migration histories of metastatic cancers with MACH2"
   },
+  "10.1038/s41592-026-03322-4": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03322-4",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41592-026-03322-4",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03322-4/MediaObjects/41592_2026_3322_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "An agentic AI spatial molecular foundation model of the brain"
+  },
   "10.1038/s41592-026-03326-0": {
    "abstract": null,
    "article_type": "Brief Communication",
@@ -22899,6 +22986,33 @@
    "summary_source": "abstract",
    "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry"
   },
+  "10.1038/s41592-026-03381-7": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03381-7",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03381-7/MediaObjects/41592_2026_3381_Fig1_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41592-026-03381-7",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03381-7/MediaObjects/41592_2026_3381_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "Precise calcium-to-spike inference using biophysical generative models"
+  },
   "10.1038/s41592-026-03382-6": {
    "abstract": null,
    "article_type": "Article",
@@ -22998,6 +23112,79 @@
    "summary": "Here we introduce deep learning-enabled label-free multimodal volumetric imaging (DL-LMVI), which concurrently maps motion, redox metabolism and molecular composition in three dimensions.",
    "summary_source": "abstract",
    "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells"
+  },
+  "10.1038/s41592-026-03389-z": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03389-z",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41592-026-03389-z",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03389-z/MediaObjects/41592_2026_3389_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "Boltz-1: democratizing biomolecular interaction modeling"
+  },
+  "10.1038/s41592-026-03390-6": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03390-6",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig5_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 6",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig6_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-21",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41592-026-03390-6",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": null,
+   "summary_source": null,
+   "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM"
   },
   "10.1038/s41592-026-03392-4": {
    "abstract": null,
@@ -31720,15 +31907,46 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag890",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "HiCInterpolate architecture.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f1.webp"
+    },
+    {
+     "caption": "Comparative visualization of interpolated Hi-C contact matrix.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f2.webp"
+    },
+    {
+     "caption": "Similarity and reproducibility comparison across unseen cross-organism and cross-resolution analysis.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f3.webp"
+    },
+    {
+     "caption": "HiCInterpolate clearly segregates A/B compartments and recovered a substantial proportion of ChIP-seq validated chromatin loops present in ground truth compared with three baseline methods.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f4.webp"
+    },
+    {
+     "caption": "HiCInterpolate preserves TADs and yields reproducible 3D structures.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f5.webp"
+    },
+    {
+     "caption": "HiCInterpolate explains early mammalian development.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888834.1/btag890f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-21",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag890",
-   "pmcid": null,
+   "pmcid": "PMC13888834",
    "pmid": "43108472",
    "preview": null,
    "preview_tried": true,
@@ -31741,15 +31959,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag891",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "(A) nf-hlamajority workflow diagram.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888831.1/btag891f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-21",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag891",
-   "pmcid": null,
+   "pmcid": "PMC13888831",
    "pmid": "43108739",
    "preview": null,
    "preview_tried": true,
@@ -31914,15 +32138,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag897",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Schematic overview of DIGEX-Curve.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f1.webp"
+    },
+    {
+     "caption": "Comparison between DIGEX-Curve, Pert-LDM, PRnet, CSG2A, a baseline MLP (yellow) model, Ridge Regression, and Partial Least Squares Regression (PLS).",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f2.webp"
+    },
+    {
+     "caption": "Performance assessment of continuous dose–response modelling.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f3.webp"
+    },
+    {
+     "caption": "(a) Histogram of the per gene correlations for DIGEX-Curve and CSG2A (P-value < 0.01) from the Wilcoxon signed-rank test.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f4.webp"
+    },
+    {
+     "caption": "(a) Conceptual overview of the qualitative analysis of predicted DIGEX-Profiles.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f5.webp"
+    },
+    {
+     "caption": "(a) Conceptual overview of the DIGEX-guided MoA analysis.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f6.webp"
+    },
+    {
+     "caption": "Pre-ranked GSEA of (a) the topoisomerase II inhibitor Etoposide, (b) the CDK4/6 inhibitor Palbociclib, (c) the FGFR/VEGFR/PDGFR inhibitor Dovitinib, and (d) the ER antagonist Fulvestrant.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f7.webp"
+    },
+    {
+     "caption": "The performance of cancer drug response prediction using three different ML models and five feature sets: three derived from the predicted DIGEX-Profiles, one derived from CSG2A, and one baseline feature set.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888829.1/btag897f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-21",
    "first_seen": "2026-12-03",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-03",
    "link": "https://doi.org/10.1093/bioinformatics/btag897",
-   "pmcid": null,
+   "pmcid": "PMC13888829",
    "pmid": "43122934",
    "preview": null,
    "preview_tried": true,
@@ -32467,15 +32732,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag920",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "(a) Flowchart of the command-line workflow of the muat software, from the download, preprocess, predict, predict-ensemble, and train commands to predictions, ensemble predictions, and trained checkpoints.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13888828.1/btag920f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-21",
    "first_seen": "2026-12-11",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-11",
    "link": "https://doi.org/10.1093/bioinformatics/btag920",
-   "pmcid": null,
+   "pmcid": "PMC13888828",
    "pmid": "43170656",
    "preview": null,
    "preview_tried": true,
