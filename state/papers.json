@@ -1037,6 +1037,7 @@
   "10.1038/d41586-026-04090-z": "2026-12-14",
   "10.1038/d41586-026-04091-y": "2026-12-18",
   "10.1038/d41586-026-04094-9": "2026-12-18",
+  "10.1038/d41586-026-04097-6": "2026-12-22",
   "10.1038/d41586-026-04102-y": "2026-12-16",
   "10.1038/d41586-026-04104-w": "2026-12-16",
   "10.1038/d41586-026-04106-8": "2026-12-18",
@@ -1060,6 +1061,10 @@
   "10.1038/d41586-026-04168-8": "2026-12-18",
   "10.1038/d41586-026-04172-y": "2026-12-18",
   "10.1038/d41586-026-04177-7": "2026-12-21",
+  "10.1038/d41586-026-04182-w": "2026-12-22",
+  "10.1038/d41586-026-04183-9": "2026-12-22",
+  "10.1038/d41586-026-04184-8": "2026-12-22",
+  "10.1038/d41586-026-04185-7": "2026-12-22",
   "10.1038/s41563-026-02742-z": "2026-11-19",
   "10.1038/s41563-026-02758-5": "2026-11-07",
   "10.1038/s41563-026-02760-x": "2026-10-27",
@@ -4415,7 +4420,7 @@
    "licence": "http://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-05",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01392-9?rss=yes",
-   "pmcid": null,
+   "pmcid": "PMC13893359",
    "pmid": "43139034",
    "preview": null,
    "preview_tried": true,
@@ -8308,12 +8313,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41563-026-02814-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224087",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02814-0/MediaObjects/41563_2026_2814_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we enable reversible fluorine intercalation and deintercalation in graphite-based all-solid-state batteries using Br and I as redox mediators.",
+   "summary_source": "abstract",
    "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries"
   },
   "10.1038/s41563-026-02815-z": {
@@ -21130,6 +21135,53 @@
    "summary_source": "abstract",
    "title": "Near-infrared photochromic miniprotein enables photoacoustic molecular imaging of acute inflammation and intracellular antigens"
   },
+  "10.1038/s41592-026-03256-x": {
+   "abstract": null,
+   "article_type": "Analysis",
+   "doi": "10.1038/s41592-026-03256-x",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-22",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "licence_checked": "2026-12-22",
+   "link": "https://www.nature.com/articles/s41592-026-03256-x",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03256-x/MediaObjects/41592_2026_3256_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-22",
+   "summary": null,
+   "summary_source": null,
+   "title": "Evaluating variant effect prediction across viruses"
+  },
   "10.1038/s41592-026-03262-z": {
    "abstract": null,
    "article_type": "Article",
@@ -21609,6 +21661,53 @@
    "summary_source": "abstract",
    "title": "Integration and annotation of spatial multi-omic data with DIRAC"
   },
+  "10.1038/s41592-026-03283-8": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03283-8",
+   "figure_source": "springer",
+   "figures": [
+    {
+     "caption": null,
+     "label": "Figure 1",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig1_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 2",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig2_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 3",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig3_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 4",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig4_HTML.png"
+    },
+    {
+     "caption": null,
+     "label": "Figure 5",
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig5_HTML.png"
+    }
+   ],
+   "figures_added": null,
+   "first_seen": "2026-12-22",
+   "journal": "Nature Methods",
+   "licence": "https://creativecommons.org/licenses/by/4.0",
+   "licence_checked": "2026-12-22",
+   "link": "https://www.nature.com/articles/s41592-026-03283-8",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03283-8/MediaObjects/41592_2026_3283_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-22",
+   "summary": null,
+   "summary_source": null,
+   "title": "Cellpose4: improved generalization for biological segmentation"
+  },
   "10.1038/s41592-026-03284-7": {
    "abstract": null,
    "article_type": "Article",
@@ -21680,12 +21779,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41592-026-03293-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224073",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03293-6/MediaObjects/41592_2026_3293_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we describe a Kaggle code competition engaging over 1,700 teams and 43 previously unreleased structures to tackle this challenge.",
+   "summary_source": "abstract",
    "title": "Template-based RNA structure prediction advanced through a blind code competition"
   },
   "10.1038/s41592-026-03295-4": {
@@ -22374,12 +22473,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41592-026-03322-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224071",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03322-4/MediaObjects/41592_2026_3322_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce FuseMap, a self-supervised deep learning framework that generates a foundation model of spatial gene expression in the mouse brain by integrating seven large-scale mouse brain atlases spanning 18.6 million cells/spots, 26,665 genes and 434 sections.",
+   "summary_source": "abstract",
    "title": "An agentic AI spatial molecular foundation model of the brain"
   },
   "10.1038/s41592-026-03326-0": {
@@ -22743,6 +22842,27 @@
    "summary_source": "abstract",
    "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling"
   },
+  "10.1038/s41592-026-03363-9": {
+   "abstract": null,
+   "article_type": "Article",
+   "doi": "10.1038/s41592-026-03363-9",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-22",
+   "journal": "Nature Methods",
+   "licence": null,
+   "licence_checked": "2026-12-22",
+   "link": "https://www.nature.com/articles/s41592-026-03363-9",
+   "pmcid": null,
+   "pmid": null,
+   "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03363-9/MediaObjects/41592_2026_3363_Fig1_HTML.png",
+   "preview_tried": true,
+   "published": "2026-12-22",
+   "summary": null,
+   "summary_source": null,
+   "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events"
+  },
   "10.1038/s41592-026-03364-8": {
    "abstract": null,
    "article_type": "Article",
@@ -23012,12 +23132,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41592-026-03381-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224074",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03381-7/MediaObjects/41592_2026_3381_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce calcium spike processing using integrated kinetic estimation and simulation (C-SPIKES), a biophysical-model-based inference framework.",
+   "summary_source": "abstract",
    "title": "Precise calcium-to-spike inference using biophysical generative models"
   },
   "10.1038/s41592-026-03382-6": {
@@ -23133,12 +23253,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41592-026-03389-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224072",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03389-z/MediaObjects/41592_2026_3389_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we introduce Boltz-1, an open-source deep learning model incorporating innovations in model architecture, speed optimization and data processing, which approaches (and in many cases matches) the accuracy of AlphaFold3 in predicting the three-dimensional structures of biomolecular complexes.",
+   "summary_source": "abstract",
    "title": "Boltz-1: democratizing biomolecular interaction modeling"
   },
   "10.1038/s41592-026-03390-6": {
@@ -23185,12 +23305,12 @@
    "licence_checked": "2026-12-21",
    "link": "https://www.nature.com/articles/s41592-026-03390-6",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43224069",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03390-6/MediaObjects/41592_2026_3390_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-21",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We show this in application to kinetochore-microtubule attachment and virus-membrane interactions.",
+   "summary_source": "abstract",
    "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM"
   },
   "10.1038/s41592-026-03392-4": {
@@ -24989,15 +25109,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag703",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Visual references to the MSA independence pipeline.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13890583.1/btag703f1.webp"
+    },
+    {
+     "caption": "Comparative Analysis of Prediction Accuracy for MHC–Peptide Complex 8FJB: Green—true structure; Yellow—MHC-Fine; Orange—MHC-Fine Light 50 blocks; Blue—MHC-Fine Light 22 blocks; Cyan—MHC-Fine Light 3 blocks.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13890583.1/btag703f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-12-16",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-16",
    "link": "https://doi.org/10.1093/bioinformatics/btag703",
-   "pmcid": null,
+   "pmcid": "PMC13890583",
    "pmid": "43194320",
    "preview": null,
    "preview_tried": true,
@@ -31615,15 +31746,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag881",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Bar chart showing CRC recurrence status (upper left), and violin plot (bottom right) indicating the expression levels of 30 genes, comparing patients with tumor recurrence (red) and to those without recurrence (green).",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892890.1/btag881f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag881",
-   "pmcid": null,
+   "pmcid": "PMC13892890",
    "pmid": "43108473",
    "preview": null,
    "preview_tried": true,
@@ -31688,15 +31825,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag883",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "scSAGA workflow.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13890573.1/btag883f1.webp"
+    },
+    {
+     "caption": "Runtime and memory consumption of various multimodal integration methods on single-cell datasets with cells ranging from 600 to 1 million.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13890573.1/btag883f2.webp"
+    },
+    {
+     "caption": "Downstream clustering and annotation performance.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13890573.1/btag883f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-12-07",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-07",
    "link": "https://doi.org/10.1093/bioinformatics/btag883",
-   "pmcid": null,
+   "pmcid": "PMC13890573",
    "pmid": "43146817",
    "preview": null,
    "preview_tried": true,
@@ -32524,15 +32677,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag908",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Medical Knowledge Graph Completion and Its Challenges.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f1.webp"
+    },
+    {
+     "caption": "TRKG overview: shared-encoder contrastive retrieval (left) and TRKG-GRPO multiple-choice reranking (right).",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f2.webp"
+    },
+    {
+     "caption": "Stage 1 full-graph filtered Hits@k against SimKGC and RotatE.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f3.webp"
+    },
+    {
+     "caption": "Effect of KL regularization (Qwen2.5-7B-Instruct).",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f4.webp"
+    },
+    {
+     "caption": "Full-graph filtered Hits@1 before and after Stage-2 training.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f5.webp"
+    },
+    {
+     "caption": "Final test metrics for the β and K sweeps.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f6.webp"
+    },
+    {
+     "caption": "Stage 1 PrimeKG scores by relation and direction (Qwen2.5-7B).",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f7.webp"
+    },
+    {
+     "caption": "Four PrimeKG Stage 1 retrieval cases.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892887.1/btag908f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-12-04",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-04",
    "link": "https://doi.org/10.1093/bioinformatics/btag908",
-   "pmcid": null,
+   "pmcid": "PMC13892887",
    "pmid": "43133589",
    "preview": null,
    "preview_tried": true,
@@ -32787,15 +32981,46 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag922",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of RBP-FAM.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f1.webp"
+    },
+    {
+     "caption": "RBP-FAM performance for RBP’s RNA-binding residues determination.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f2.webp"
+    },
+    {
+     "caption": "RBP-FAM performance for protein–RNA binding affinity prediction.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f3.webp"
+    },
+    {
+     "caption": "Influence of AlphaFold3 predicted structures on RBP-FAM performance.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f4.webp"
+    },
+    {
+     "caption": "RBP-FAM interpretability.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f5.webp"
+    },
+    {
+     "caption": "RBP-FAM prediction results on MERS-CoV ExoN and its RNA binders.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892888.1/btag922f6.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-12-08",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-08",
    "link": "https://doi.org/10.1093/bioinformatics/btag922",
-   "pmcid": null,
+   "pmcid": "PMC13892888",
    "pmid": "43152659",
    "preview": null,
    "preview_tried": true,
@@ -32850,15 +33075,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag927",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Recommended DGE strategies by study design.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892886.1/btag927f1.webp"
+    },
+    {
+     "caption": "Null and power simulations under subject-level assignment (Scenario 1) in the Reed et al.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892886.1/btag927f2.webp"
+    },
+    {
+     "caption": "Null and power simulations under cell-level assignment (Scenario 2) in the Reed et al.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892886.1/btag927f3.webp"
+    },
+    {
+     "caption": "Rejection of the null hypothesis and P-value rank concordance in public perturbation datasets.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13892886.1/btag927f4.webp"
+    }
+   ],
+   "figures_added": "2026-12-22",
    "first_seen": "2026-12-11",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-11",
    "link": "https://doi.org/10.1093/bioinformatics/btag927",
-   "pmcid": null,
+   "pmcid": "PMC13892886",
    "pmid": "43168465",
    "preview": null,
    "preview_tried": true,
@@ -33244,6 +33490,27 @@
    "summary": "We present Phi-HDB, a physics-informed heterogeneous dual-branch framework for continuous promoter strength prediction.",
    "summary_source": "abstract",
    "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation"
+  },
+  "10.1093/bioinformatics/btag950": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag950",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-22",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-22",
+   "link": "https://doi.org/10.1093/bioinformatics/btag950",
+   "pmcid": null,
+   "pmid": "43224612",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-21",
+   "summary": "Overall, this study can provide deeper insight into the intricate relationship between scRNA-seq and TCR sequencing data and facilitate a forward step toward rational, data-driven TCR design.",
+   "summary_source": "abstract",
+   "title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome"
   },
   "10.1093/bioinformatics/btag951": {
    "abstract": null,
