@@ -4779,12 +4779,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01449-2?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43233975",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we develop a clade-aware discovery strategy that identifies nearly 2,000 NEOs spanning 22 bacterial phyla and defines the architectural principles governing RNA-templated gene synthesis.",
+   "summary_source": "abstract",
    "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense"
   },
   "10.1016/j.cell.2026.11.035": {
@@ -4800,12 +4800,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01450-9?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43233976",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we developed Synapse-seq, an image-enabled cell interaction sorting and transcriptomic profiling approach, to characterize CD4+ T-B cell interactions in human spleen organoids.",
+   "summary_source": "abstract",
    "title": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses"
   },
   "10.1016/j.cell.2026.11.036": {
@@ -4821,12 +4821,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01451-0?rss=yes",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43233977",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we present a strategy to optimize T cell antigen receptor (TCR) signaling by systematically engineering the diverse signaling modules of the CD3ζ chain, including immunoreceptor tyrosine-based activation motifs (ITAMs), basic-rich sequences (BRSs), and ubiquitination sites.",
+   "summary_source": "abstract",
    "title": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling"
   },
   "10.1016/j.stem.2026.09.005": {
@@ -16779,12 +16779,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11327-4",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234965",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11327-4/MediaObjects/41586_2026_11327_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that layer 5 pyramidal neurons in primary visual cortex of awake adult mice exhibit highly prevalent dendritic plateau potentials that drive single-shot changes in sensory representations.",
+   "summary_source": "abstract",
    "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex"
   },
   "10.1038/s41586-026-11328-3": {
@@ -19156,12 +19156,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11420-8",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234966",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11420-8/MediaObjects/41586_2026_11420_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We show that RNA length tunes the material properties of N protein condensates, with vgRNA imparting enhanced elasticity.",
+   "summary_source": "abstract",
    "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate"
   },
   "10.1038/s41586-026-11422-6": {
@@ -19355,12 +19355,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11429-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234961",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11429-z/MediaObjects/41586_2026_11429_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we reveal a fundamentally distinct mechanism of translation inhibition.",
+   "summary_source": "abstract",
    "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome"
   },
   "10.1038/s41586-026-11430-6": {
@@ -19512,12 +19512,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11435-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234969",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11435-1/MediaObjects/41586_2026_11435_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our findings suggest that the deep layers of higher-order visual cortex possess a rapid learning mechanism mediated by plateau-induced synaptic plasticity.",
+   "summary_source": "abstract",
    "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity"
   },
   "10.1038/s41586-026-11437-z": {
@@ -19638,12 +19638,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11442-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234960",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11442-2/MediaObjects/41586_2026_11442_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show that in active MCR, the axial glutamine oxygen and coenzyme M thiolate Ni(I) ligands are replaced by a single water molecule, rotating the β-lactam ring of F430 to initiate a domino-like protein quake that propagates through second-sphere residues, inter-subunit contacts and the…",
+   "summary_source": "abstract",
    "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer"
   },
   "10.1038/s41586-026-11443-1": {
@@ -19858,12 +19858,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11451-1",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234970",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11451-1/MediaObjects/41586_2026_11451_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we identify a signalling pathway that is activated by perturbation of endosomal trafficking, a pathology associated with Alzheimer's disease.",
+   "summary_source": "abstract",
    "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis"
   },
   "10.1038/s41586-026-11456-w": {
@@ -19879,12 +19879,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11456-w",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234963",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11456-w/MediaObjects/41586_2026_11456_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "This integration of local cognitive-map learning and memristive in-memory computing provides a hardware-efficient framework for adaptive on-chip learning and planning in edge devices such as wearables, drones and robots.",
+   "summary_source": "abstract",
    "title": "On-chip training and planning with cognitive maps on a memristive chip"
   },
   "10.1038/s41586-026-11457-9": {
@@ -19900,12 +19900,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11457-9",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234968",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show, using four scientific corpora encompassing 5.5 million papers (arXiv, bioRxiv, SSRN and PubMed Central), that references to non-existent articles rose sharply following widespread adoption of LLMs, corresponding to an estimate of more than 100,000 hallucinated citations in 2025 alone.",
+   "summary_source": "abstract",
    "title": "Large language model use distorts the scientific record with hallucinated citations"
   },
   "10.1038/s41586-026-11458-8": {
@@ -19942,12 +19942,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11460-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234971",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11460-0/MediaObjects/41586_2026_11460_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we show in a human retrospective cohort that T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguish lesions that progress from those that do not.",
+   "summary_source": "abstract",
    "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer"
   },
   "10.1038/s41586-026-11465-9": {
@@ -19984,12 +19984,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11469-5",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234962",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11469-5/MediaObjects/41586_2026_11469_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we propose that HVC also acts as a clock for this auditory memory11-14.",
+   "summary_source": "abstract",
    "title": "A neural clock underlying an auditory memory"
   },
   "10.1038/s41586-026-11481-9": {
@@ -20005,12 +20005,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11481-9",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234967",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11481-9/MediaObjects/41586_2026_11481_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report the observation of a class of these states-spin-squeezed states12,13-in polar CaF molecules trapped in an optical tweezer array14,15.",
+   "summary_source": "abstract",
    "title": "Creating spin-squeezed states of molecules trapped in optical tweezers"
   },
   "10.1038/s41586-026-11486-4": {
@@ -20047,12 +20047,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11487-3",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234964",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11487-3/MediaObjects/41586_2026_11487_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we describe the integration of precision stabilized lasers in the low-loss silicon nitride photonic platform, combining feedback-resilient core laser designs with a modulation-free stabilization architecture.",
+   "summary_source": "abstract",
    "title": "Versatile photonic integration of modulation-free stabilized lasers"
   },
   "10.1038/s41586-026-11500-9": {
@@ -20194,12 +20194,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11564-7",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234365",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here, we created a series of homozygous HOX cluster deletions in a human pluripotent stem cell line, including a complete deletion of all HOX clusters (HOXKO).",
+   "summary_source": "abstract",
    "title": "Defective human somitogenesis in the absence of HOX genes"
   },
   "10.1038/s41586-026-11569-2": {
@@ -20215,12 +20215,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41586-026-11569-2",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234364",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we report a molecule of cyano-substituted ethyl ferulate (denoted as cEF) is able to stabilize the work function of these metal oxides at low values (3.6 - 3.8 eV).",
+   "summary_source": "abstract",
    "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics"
   },
   "10.1038/s41587-026-03284-0": {
@@ -23161,12 +23161,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41592-026-03350-0",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234937",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03350-0/MediaObjects/41592_2026_3350_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Our comprehensive three-dimensional viral interactomes provide a resource at unprecedented scale, enabling researchers to explore how variation shapes viral interactions and disease and generate testable hypotheses about viral pathogenesis.",
+   "summary_source": "abstract",
    "title": "Comprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis"
   },
   "10.1038/s41592-026-03351-z": {
@@ -23182,12 +23182,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://www.nature.com/articles/s41592-026-03351-z",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43234936",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03351-z/MediaObjects/41592_2026_3351_Fig1_HTML.png",
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "Here we present an integrated anatomical, molecular and functional reference brain for adult D. cerebrum.",
+   "summary_source": "abstract",
    "title": "Multimodal reference brain atlas of adult Danionella cerebrum"
   },
   "10.1038/s41592-026-03353-x": {
@@ -31177,15 +31177,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag848",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "The MaldiSuite ecosystem and its demonstration on the DRIAMS multisite cohort.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13896464.1/btag848f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-11-23",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-23",
    "link": "https://doi.org/10.1093/bioinformatics/btag848",
-   "pmcid": null,
+   "pmcid": "PMC13896464",
    "pmid": "43069450",
    "preview": null,
    "preview_tried": true,
@@ -31487,15 +31493,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag857",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of GLAND framework.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898706.1/btag857f1.webp"
+    },
+    {
+     "caption": "GLAND outperforms competing methods on 10× Visium and MERFISH datasets.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898706.1/btag857f2.webp"
+    },
+    {
+     "caption": "GLAND outperforms competing methods in identifying non-continuous portal vein domains within hepatic lobular architectures.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898706.1/btag857f3.webp"
+    },
+    {
+     "caption": "GLAND resolves small lymphoid aggregates and heterogeneous tumor domains within human cancer datasets.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898706.1/btag857f4.webp"
+    },
+    {
+     "caption": "GLAND resolves the spatial heterogeneity and small immune aggregates in human breast cancer (HBC) data.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898706.1/btag857f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-11-24",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-24",
    "link": "https://doi.org/10.1093/bioinformatics/btag857",
-   "pmcid": null,
+   "pmcid": "PMC13898706",
    "pmid": "43074184",
    "preview": null,
    "preview_tried": true,
@@ -32630,15 +32662,26 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag893",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the proposed HGNDC framework.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898696.1/btag893f1.webp"
+    },
+    {
+     "caption": "Qualitative visualization on multiple histopathology cases.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898696.1/btag893f2.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-11-30",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-11-30",
    "link": "https://doi.org/10.1093/bioinformatics/btag893",
-   "pmcid": null,
+   "pmcid": "PMC13898696",
    "pmid": "43108762",
    "preview": null,
    "preview_tried": true,
@@ -33260,15 +33303,41 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag910",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "The workflow of CyclicBoltz1.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898697.1/btag910f1.webp"
+    },
+    {
+     "caption": "Relative encoding illustrations.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898697.1/btag910f2.webp"
+    },
+    {
+     "caption": "Cyclic peptide monomer structure prediction.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898697.1/btag910f3.webp"
+    },
+    {
+     "caption": "Design benchmark results for CyclicBoltz1.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898697.1/btag910f4.webp"
+    },
+    {
+     "caption": "Modeling the 3D structure of the novel cyclic-peptide design bound to the MDM2 protein.",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898697.1/btag910f5.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-12-11",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-11",
    "link": "https://doi.org/10.1093/bioinformatics/btag910",
-   "pmcid": null,
+   "pmcid": "PMC13898697",
    "pmid": "43168463",
    "preview": null,
    "preview_tried": true,
@@ -33328,15 +33397,36 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag914",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of CAMPP’s benchmarking platform for human phenotype prediction.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898702.1/btag914f1.webp"
+    },
+    {
+     "caption": "Performance of baseline tools.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898702.1/btag914f2.webp"
+    },
+    {
+     "caption": "Performance across taxonomic and metabolic pathway features.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898702.1/btag914f3.webp"
+    },
+    {
+     "caption": "Training time and usability evaluation of baseline prediction tools.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898702.1/btag914f4.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-12-05",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-05",
    "link": "https://doi.org/10.1093/bioinformatics/btag914",
-   "pmcid": null,
+   "pmcid": "PMC13898702",
    "pmid": "43137477",
    "preview": null,
    "preview_tried": true,
@@ -33391,15 +33481,21 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag917",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Overview of the PVminerLLM2 training pipeline.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898713.1/btag917f1.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-12-16",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-16",
    "link": "https://doi.org/10.1093/bioinformatics/btag917",
-   "pmcid": null,
+   "pmcid": "PMC13898713",
    "pmid": "43191799",
    "preview": null,
    "preview_tried": true,
@@ -33460,15 +33556,56 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag921",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "FIBRA+ architecture.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f1.webp"
+    },
+    {
+     "caption": "Pruned wavelet tree construction.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f2.webp"
+    },
+    {
+     "caption": "Decoupled hybrid index structure.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f3.webp"
+    },
+    {
+     "caption": "Three-stage funnel filtration for pattern matching.",
+     "label": "Figure 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f4.webp"
+    },
+    {
+     "caption": "Compression performance of ten tools on eleven datasets (DS1 to DS11, ordered by increasing file size): (A) compression ratio (%), (B) compression speed (MB/s), (C) decompression speed (MB/s), and (D) peak memory (MB).",
+     "label": "Figure 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f5.webp"
+    },
+    {
+     "caption": "Random-access performance across eleven datasets, ordered by increasing file size.",
+     "label": "Figure 6",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f6.webp"
+    },
+    {
+     "caption": "Pattern-matching performance on six datasets for pattern lengths (A) 16 and (B) 32, with datasets ordered by increasing file size.",
+     "label": "Figure 7",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f7.webp"
+    },
+    {
+     "caption": "Pattern-matching ablation: w/o BF, w/o CSR, and w/o BV remove the Bloom filter, CSR dictionary, and bit-slice verification, respectively.",
+     "label": "Figure 8",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898699.1/btag921f8.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-12-09",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-09",
    "link": "https://doi.org/10.1093/bioinformatics/btag921",
-   "pmcid": null,
+   "pmcid": "PMC13898699",
    "pmid": "43158327",
    "preview": null,
    "preview_tried": true,
@@ -33533,15 +33670,31 @@
    "abstract": null,
    "article_type": "journal-article",
    "doi": "10.1093/bioinformatics/btag923",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "TopK latent activations (blue) and hidden neuron activations (red) for CDRH3.",
+     "label": "Figure 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898700.1/btag923f1.webp"
+    },
+    {
+     "caption": "IGHJ6 steering in p-IgGen with (a) Batch TopK latent 733, ranked first by F1 for IGHJ6, and (b) TopK latent 5141, ranked first by output selection for IGHJ6.",
+     "label": "Figure 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898700.1/btag923f2.webp"
+    },
+    {
+     "caption": "(a) IGHJ5 steering in IgLM with Ordered latent 3431 and (b) IGHJ3 steering in ProGen2-OAS with TopK latent 6919.",
+     "label": "Figure 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898700.1/btag923f3.webp"
+    }
+   ],
+   "figures_added": "2026-12-24",
    "first_seen": "2026-12-11",
    "journal": "Bioinformatics",
-   "licence": null,
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
    "licence_checked": "2026-12-11",
    "link": "https://doi.org/10.1093/bioinformatics/btag923",
-   "pmcid": null,
+   "pmcid": "PMC13898700",
    "pmid": "43170664",
    "preview": null,
    "preview_tried": true,
@@ -33794,12 +33947,12 @@
    "licence_checked": "2026-12-23",
    "link": "https://doi.org/10.1093/bioinformatics/btag938",
    "pmcid": null,
-   "pmid": null,
+   "pmid": "43231592",
    "preview": null,
    "preview_tried": true,
    "published": "2026-12-23",
-   "summary": null,
-   "summary_source": null,
+   "summary": "We present OptimJV3, an open-source framework using metameric genetic algorithms to optimize JARVIS3 configurations combining finite-context and repeat models, targeting compression efficiency and optionally runtime.",
+   "summary_source": "abstract",
    "title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression"
   },
   "10.1093/bioinformatics/btag939": {
@@ -33970,6 +34123,27 @@
    "summary_source": "abstract",
    "title": "Computing the optimal BWT and r-index of very large string collections"
   },
+  "10.1093/bioinformatics/btag947": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag947",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-24",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-24",
+   "link": "https://doi.org/10.1093/bioinformatics/btag947",
+   "pmcid": null,
+   "pmid": "43235460",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-23",
+   "summary": "We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads are isotropic, and which requires no imaging or calibration data.",
+   "summary_source": "abstract",
+   "title": "Computational array reconstruction with accumap for spatial transcriptomics"
+  },
   "10.1093/bioinformatics/btag948": {
    "abstract": null,
    "article_type": "journal-article",
@@ -34095,6 +34269,69 @@
    "summary": "Here, we present Neretva, a new framework that models the genotyping problem as a probabilistic latent variable model and employs auto-encoding variational Bayes (AEVB) for inference.",
    "summary_source": "abstract",
    "title": "Neretva: Neural Variational Inference for Allele-level Genotyping of Highly Polymorphic Genes"
+  },
+  "10.1093/bioinformatics/btag957": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag957",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-24",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-24",
+   "link": "https://doi.org/10.1093/bioinformatics/btag957",
+   "pmcid": null,
+   "pmid": "43235470",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-23",
+   "summary": "We propose FusStatGRA-MLoc, a multi-label framework for miRNA subcellular localization prediction that integrates heterogeneous biological relations and enhanced statistical features.",
+   "summary_source": "abstract",
+   "title": "FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction"
+  },
+  "10.1093/bioinformatics/btag959": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag959",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-24",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-24",
+   "link": "https://doi.org/10.1093/bioinformatics/btag959",
+   "pmcid": null,
+   "pmid": "43235480",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-23",
+   "summary": "Here, we present an ontology-driven approach using large language models to create user-facing software libraries for knowledge graphs.",
+   "summary_source": "abstract",
+   "title": "Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology"
+  },
+  "10.1093/bioinformatics/btag964": {
+   "abstract": null,
+   "article_type": "journal-article",
+   "doi": "10.1093/bioinformatics/btag964",
+   "figure_source": null,
+   "figures": [],
+   "figures_added": null,
+   "first_seen": "2026-12-24",
+   "journal": "Bioinformatics",
+   "licence": null,
+   "licence_checked": "2026-12-24",
+   "link": "https://doi.org/10.1093/bioinformatics/btag964",
+   "pmcid": null,
+   "pmid": "43235447",
+   "preview": null,
+   "preview_tried": true,
+   "published": "2026-12-23",
+   "summary": "We report optimal site-calling parameters for m6A and pseU and provide practical recommendations for applying ModkitOpt.",
+   "summary_source": "abstract",
+   "title": "ModkitOpt: Accurate RNA modification site calling from nanopore sequencing"
   },
   "10.1126/science.adq6530": {
    "abstract": null,
