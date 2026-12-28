@@ -207,13 +207,9 @@
   "10.1038/d41586-026-03380-w": "2026-11-24",
   "10.1038/d41586-026-03381-9": "2026-11-24",
   "10.1038/d41586-026-03382-8": "2026-11-26",
-  "10.1038/d41586-026-03385-5": "2026-10-28",
   "10.1038/d41586-026-03386-4": "2026-10-30",
   "10.1038/d41586-026-03387-3": "2026-11-03",
-  "10.1038/d41586-026-03388-2": "2026-10-28",
-  "10.1038/d41586-026-03391-7": "2026-10-28",
   "10.1038/d41586-026-03397-1": "2026-11-03",
-  "10.1038/d41586-026-03402-7": "2026-10-28",
   "10.1038/d41586-026-03409-0": "2026-11-12",
   "10.1038/d41586-026-03412-5": "2026-11-12",
   "10.1038/d41586-026-03413-4": "2026-11-07",
@@ -227,9 +223,7 @@
   "10.1038/d41586-026-03441-0": "2026-11-12",
   "10.1038/d41586-026-03442-z": "2026-11-07",
   "10.1038/d41586-026-03444-x": "2026-10-29",
-  "10.1038/d41586-026-03445-w": "2026-10-28",
   "10.1038/d41586-026-03448-7": "2026-11-11",
-  "10.1038/d41586-026-03449-6": "2026-10-28",
   "10.1038/d41586-026-03450-z": "2026-11-07",
   "10.1038/d41586-026-03453-w": "2026-11-07",
   "10.1038/d41586-026-03455-8": "2026-10-31",
@@ -237,7 +231,6 @@
   "10.1038/d41586-026-03457-6": "2026-12-09",
   "10.1038/d41586-026-03458-5": "2026-12-14",
   "10.1038/d41586-026-03460-x": "2026-12-09",
-  "10.1038/d41586-026-03461-w": "2026-10-28",
   "10.1038/d41586-026-03465-6": "2026-11-20",
   "10.1038/d41586-026-03466-5": "2026-11-25",
   "10.1038/d41586-026-03467-4": "2026-11-25",
@@ -15142,15 +15135,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11292-y",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "Bioengineered intestinal epithelium with biomimetic tissue topography, luminal access and region specificity.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Formation of a mucus layer with in vivo-like region-specific properties.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig2_HTML.webp"
+    },
+    {
+     "caption": "S.Tm infection reveals cell-type-specific regulatory remodelling and virulence-dependent epithelial responses.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Engineered human intestine with autologous TRM cells.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Epithelial-derived IL-18 orchestrates non-cognate TRM cell response upon acute S.Tm infection.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Generation and assessment of engineered intestinal epithelium using high-throughput histology.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Region-specific patterned differentiation recapitulates physiological maturation of the organ of origin.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Differentiation assessment over time reveals robust spatiotemporal patterning in engineered intestines.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899407.1/41586_2026_11292_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-28",
    "first_seen": "2026-11-19",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
    "licence_checked": "2026-11-19",
    "link": "https://www.nature.com/articles/s41586-026-11292-y",
-   "pmcid": null,
+   "pmcid": "PMC13899407",
    "pmid": "43052451",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11292-y/MediaObjects/41586_2026_11292_Fig1_HTML.png",
    "preview_tried": true,
@@ -15778,15 +15812,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11311-y",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "A compact heterochromatin domain containing Pcdh genes forms as the genes become activated during OSN development.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Pcdh transcription occurs in H3K9me3-marked nuclear territories without disrupting heterochromatin domain compaction.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Pcdh transcription reads through downstream genes and is associated with enhancer–promoter contact.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Pcdh genes transcribe from the heterochromatin domain and enhancers approach the domain to contact promoters.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Loop extrusion and heterochromatin compaction cooperate to shape Pcdh locus architecture and stochastic Pcdh gene choice.",
+     "label": "Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig5_HTML.webp"
+    },
+    {
+     "caption": "Cluster-specific Pcdh expression and enhancer–promoter contact frequencies across OSN development.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Validation of ORCA labelling of Pcdh DNA structure.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig7_ESM.webp"
+    },
+    {
+     "caption": "3D cell segmentation of OSNs and classification of Pcdh DNA loci into OSN developmental stages.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899409.1/41586_2026_11311_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-28",
    "first_seen": "2026-11-26",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-11-26",
    "link": "https://www.nature.com/articles/s41586-026-11311-y",
-   "pmcid": null,
+   "pmcid": "PMC13899409",
    "pmid": "43086444",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11311-y/MediaObjects/41586_2026_11311_Fig1_HTML.png",
    "preview_tried": true,
@@ -17235,15 +17310,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11367-w",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "FIB-assisted hands-free loading of La–Sc alloy and high-pressure synthesis of La–Sc hydride.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Superconducting transitions of La–Sc hydrides.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Magnetoresistance hysteresis arising from flux trapping.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig3_HTML.webp"
+    },
+    {
+     "caption": "XRD analysis.",
+     "label": "Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig4_HTML.webp"
+    },
+    {
+     "caption": "Comparison of Cernox and PPMS temperature sensors in temperature-dependent resistance measurements.",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig5_ESM.webp"
+    },
+    {
+     "caption": "Comparison of four-probe (red) and two-probe (black) resistance measurements.",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Superconducting transitions of additional synthesized La–Sc hydride samples S3–S5.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Superconducting transitions of synthesized binary LaH10 samples S6–S9.",
+     "label": "Extended Data Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899408.1/41586_2026_11367_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-28",
    "first_seen": "2026-12-16",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11367-w",
-   "pmcid": null,
+   "pmcid": "PMC13899408",
    "pmid": "43199576",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png",
    "preview_tried": true,
@@ -19181,15 +19297,56 @@
    "abstract": null,
    "article_type": "Article",
    "doi": "10.1038/s41586-026-11446-y",
-   "figure_source": null,
-   "figures": [],
-   "figures_added": null,
+   "figure_source": "pmc",
+   "figures": [
+    {
+     "caption": "How mixing shapes the AMOC.",
+     "label": "Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig1_HTML.webp"
+    },
+    {
+     "caption": "Decomposition of the AMOC in density space in AWICM3.",
+     "label": "Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig2_HTML.webp"
+    },
+    {
+     "caption": "Time evolution of AMOC indices and their physical and numerical components in AWICM3.",
+     "label": "Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig3_HTML.webp"
+    },
+    {
+     "caption": "Decomposition of the Atlantic Meridional Overturning Circulation in density space and its time evolution in MITgcm (third-order advection scheme).",
+     "label": "Extended Data Fig. 1",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig4_ESM.webp"
+    },
+    {
+     "caption": "Decomposition of the Atlantic Meridional Overturning Circulation in density space and its time evolution in MITgcm (seventh-order advection scheme).",
+     "label": "Extended Data Fig. 2",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig5_ESM.webp"
+    },
+    {
+     "caption": "Present-day diapycnal velocity decomposition on key density surfaces in AWICM3.",
+     "label": "Extended Data Fig. 3",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig6_ESM.webp"
+    },
+    {
+     "caption": "Warm climate diapycnal velocity decomposition highlights persistent numerical hotspots and density shifts in AWICM3.",
+     "label": "Extended Data Fig. 4",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig7_ESM.webp"
+    },
+    {
+     "caption": "Winter mixed layer depth in the present-day climate, the future warm climate, and their difference in AWICM3.",
+     "label": "Extended Data Fig. 5",
+     "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13899396.1/41586_2026_11446_Fig8_ESM.webp"
+    }
+   ],
+   "figures_added": "2026-12-28",
    "first_seen": "2026-12-16",
    "journal": "Nature",
    "licence": "https://creativecommons.org/licenses/by/4.0",
    "licence_checked": "2026-12-16",
    "link": "https://www.nature.com/articles/s41586-026-11446-y",
-   "pmcid": null,
+   "pmcid": "PMC13899396",
    "pmid": "43199577",
    "preview": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
    "preview_tried": true,
